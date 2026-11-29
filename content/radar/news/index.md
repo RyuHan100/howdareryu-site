@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-11-29
-modified: 2026-11-29T10:24+09:00
+modified: 2026-11-29T10:56+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **11-29 10:24 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **11-29 10:56 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/11-29|11-29 클리핑]] — 기사 **70건** (국내 31 · 해외 39)
+> [!example] [[radar/news/2026/11-29|11-29 클리핑]] — 기사 **72건** (국내 33 · 해외 39)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -19,8 +19,10 @@ modified: 2026-11-29T10:24+09:00
 
 ## 탄소시장 / carbon market
 
-### 국내 · 3건
+### 국내 · 4건
 
+- [국제 탄소시장 확대와 기후테크 사업화…“시너지효과 거둘 수 있어”](https://www.ekn.kr/web/view.php?key=20261129021376083) — **에너지경제신문** · 11-29 10:30 · 국제감축 / Article 6 · 자발적 탄소시장 / VCM
+  - 국제 탄소시장이 국가 간 온실가스 감축실적 거래와 고품질 탄소크레딧 확보를 중심으로 재편되면서 탄소시장이 기후기술(기후테크)의 시험대인 동시에 시장 진입을 촉진할 무대가 될 수 있다는 지적이 나오고…
 - [\[인터뷰\] 이상미 슈나이더 일렉트릭 팀장 “항공사, 노선 늘릴 때 탄소 크레딧도 계산해야](https://www.ekn.kr/web/view.php?key=20261129028126063) — **에너지경제신문** · 11-29 09:18 · 국제감축 / Article 6 · 자발적 탄소시장 / VCM
   - 이행 기한이 가까워져 여러 항공사가 동시에 구매에 나서면 전체 탄소 시장에서 거래가 활발하더라도 해당 기간에 쓸 수 있는 크레딧은 부족할 수 있다. 이 팀장이 탄소 비용 역시 연료비나 전력비처럼 중…
 - [알제리, 태양광 760MWp 가동…내년 2.44GWp 규모 발전소 추가 가동 추진](https://www.aitimes.com/news/articleView.html?idxno=217853) — **AI타임스** · 11-29 09:16
@@ -106,8 +108,10 @@ modified: 2026-11-29T10:24+09:00
 
 ## ESS
 
-### 국내 · 8건
+### 국내 · 9건
 
+- [3차 ESS 1194MW 수주전 윤곽..삼성SDI 63%·SK온 37% 나눠](https://kpenews.com/View.aspx?No=4334308) — **한국정경신문** · 11-29 10:54
+  - 한국정경신문 정아람 기­자 ottokaeee@gmail.com \[한국정경신문\=정아람 기자\] 역대 최대 규모로 치러진 정부 에너지저장장치(ESS) 3차 수주전의 윤곽이 드러났다.29일 기후에너지환경부…
 - [판 커진 3차 ESS, 삼성SDI 웃었다…SK온도 물량 확대 \[위클리배터리\]](https://www.ddaily.co.kr/page/view/2026112901580022012) — **디지털데일리** · 11-29 10:22
   - \<편집자주\> 역대 최대 규모로 열린 제3차 에너지저장장치(ESS) 중앙계약시장에서 삼성SDI가 전체 물량의 60% 이상을 확보했습니다. SK온 역시 직전 입찰보다 공급 물량을 크게 늘리며 국내 ES…
 - [아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증](https://www.aitimes.com/news/articleView.html?idxno=217861) — **AI타임스** · 11-29 09:20
@@ -127,17 +131,17 @@ modified: 2026-11-29T10:24+09:00
 ### 해외 · 12건
 
 - [Magat BESS Ruling Sets Connection-Asset Rules](https://news.google.com/rss/articles/CBMicEFVX3lxTE1kS3BxUXp4OGxsUmQzdVI0SXZhQ1RseDJBOGZQUkE2ckYyenotWjlZN29VSkpkckVVaEd3T1RWRXN1Zm4xSW9lSERyWHBKNVd1ZlRrams2TEN6dVVELXFnZGowRkFlRjhxS09ZbzV0YTM?oc=5) — **Microgrid Media** · 11-29 09:34
+- [PCL approaches SIFC over duty exemption denial on BESS](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PVmIzTUdXNkRWNUdaT1lKUWxQekd3dGlkanA4RVlGNGFtNkozazBnYUIzakhTT2VoTUdtNXJtSmpIR21qWTFGbnNESnRtbnpX0gFWQVVfeXFMUE5UaFNmYmcxanNCN3JFMHlXSUFUeEJKeG4xSjM3Qm44aHZuYWRXbzllbTc2cTI3UTNGUk5pcEdmMWdlLVRNR1dqQU91R095TW1qb1kxRXc?oc=5) — **Business Recorder** · 11-29 06:20
 - [Kitsap County meeting planned on Battery Energy Storage Systems](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWVlV3lrOWVYM1c3Tm9SdGJicVRMa1BianBTUzE2b3NTa19XTnUtVWlyWDhTVkZDM2dJWEtSZENiT1ZoSVJFb1JGdGgzaTE5eTFCZHdhTGJISl9nQWhUSlZuX3BVSTRWVm5RVTVvUWFaVWlXNnB1MERjMTZId0JRTTVCTGVVZEhzRHk0dXBhTmltQ2RPYzNTbTc1T2M4LTM3SVhGNmhVYkk3b3JmeWxMZjRkTHJnazR5V1padmJuOGtfOUpHalZQNQ?oc=5) — **Kitsap Sun** · 11-29 03:14
 - [HEXA secures initial loan disbursements for 90 MW BESS in Japan](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNVUtOEdGeVJZMThpNDBvZE5rZy0yMXdSc1ZuTk5NUmxjSUo2UTNfSjJwS292eEMtQncxeHRyVm1KZ0RXYktNVHNrVUl1djZmRFhRaXlsWTl3YWRFaUFlZ051b3hpX3V2dGhHQUV2bG1udXF4emxrS2ZEX0xmaVJOemptNFFKa2s4QU84WWtZWVpWaVBWbUMxNjY1WmtWYXdHMDhGV2NRNWpZOGNjTzNWeDM1OFVmQk5YS3ZPMGNwMXJBMEpaVXpxbXA5UzlBb2RsaXB6NGEteGk?oc=5) — **Solarbytes** · 11-28 22:13
 - [Alpiq seeks approval for 1.2 GWh BESS project in Switzerland](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbnNBcm9tc2ZaY2RVTGxNeUxuMUd2VGdNTHNEZnJhS2loeEpnMHpnNm1obDZObzlVUmtPbVpjZUhsSUdzNkpLcXV2c0t0bkFVNENpeXlPdTZfdC1SdGlxSVNkOUF4dEJXWXJabWF1elpuTmhmNlBOWTRZUjJsUUEyT2x4WXVSMGc2SmhJSWE0ZHhVYkR1ZzBsbGNRYjYtbU9IaktBMWppNm56T2FvdUFUM0NpT3BlWkVVVktzUWFTckVfN0FfOFVtMkhqQklFTEdv?oc=5) — **Solarbytes** · 11-28 22:01
+- [China Develops 600 MW Compressed Air Energy Storage System to Challenge Lithium-Ion Batteries](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVEYySDZWcXd1ZGttNzViUjNPWVZzbXhlbzFzSU5zTFdWNkZIZGN6QTFvTkVsYVJyMUN4Q2E1ZWpBRzNFWUFWRnNlbF9yVVkzdWItdVp6VDVDbXZQU0xqNVNzVW4yM291SFpPMVJRMGEtcWFETGh3T18yVlM3R3oxdkhvZXB0QktXVU9mMjhNdmpGMk5jSDRsS0N5Z0M4ejRkSVBOYnFtUTBfX2piUGFVZmdScjRmZ9IBuwFBVV95cUxQUUR3OGg4aUxXS1lDdmV5MDZfbDZGWnctQ3d5Z3dacmluQTlWX3BMX2xlclhDZzU3SklSSWJKZGZac05rbEZjeExfT2FBN0lsZVFwdF9GZno2b0Vva0swX3ZmSTJJbG9CVnVTa0xYLWFMN1IyTC1ZWXZiM0UyREc5U2poWGJBclVvYm1WSnBrWVdoTm5RNmtxYS0zVUVDdlAyc0FaZmFGUk1FbUhWSlp3ZzBERDF2XzFvVWZR?oc=5) — **Inkorr** · 11-28 21:21
 - [NTPC Awards EPC Contracts for 3,300 MWh Battery Energy Storage Project at Khavda Solar Plant in Gujarat](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeUhzaWJZM3cwWWxXUnBFUENEZWxpRVhpVjVEaGNIWmtadjVLRlRoVk1ESFU3TW1FYmFFTmZ1cXVDWGM0aTBuanQ3T0JJeWtfRjRsbm5SV3Y3OV9NckNyaVFiZ2VEaHFRZDNhSU5kTzdKNWJheWdhbDM0VEpmTXBic05oelk5LXBSU0F0cF9raS1ZMFRtV3llVDF1M2dzVXNiNFFIYw?oc=5) — **Indian Masterminds** · 11-28 21:01
 - [Niagara Falls City Council gives OK to construction of four battery storage sites](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSXBSQVY1dUZiUVFXXzdYakQ4M1gtSEREV2VrVWlxekhmZXU1ZVlyUzZvSWo3MF9nek9Ec3FpQWRhT0FnMXdjcGUtM0o0X0JuZFNUdmRnX0RZcWFIdUxXYlZJZ1d2N21DdmlNMVI0MU1nXzJBMFd3UTd6OU9xYzZsSC0xUEktY2lUZnc?oc=5) — **cnhinews.com** · 11-28 19:30
 - [L&T Bags 300 MW Battery Storage Order For Gujarat Project](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT21UQkwyV0xGQTRZNm5mWGF5T0ZxaTFxeTJ0N2syTnZsZmJFejZXbGlWVWFCZEhCZkZ0aTJ2OVpmbDZCdkVSTGVEUnNFUlJBeW9ELXJTQlk1UDlKc2VMVFpESFh4VVl6U2hRVVhnTnZCMmdOSkRwNmRPLW0wYnI1NXBIZGlNQS1ETDBLMW05WFlpY1huaEwzejQ3clR1NGZERExzRkRSaWFTZTJlbTVSaDVITDg?oc=5) — **TradingView** · 11-28 16:31
 - [KSEB's 125 MW Mylatti BESS slips to February as batteries run late](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZWVZYUkwSWF3Z01HQlpKbVdWNkM4SW10NjlSY1RZMWxRaDFlYjhEM25tMFdUazVUXy0tZ3ExSmk3bzhwdmRJWlNpbmx6OWR5NU5mSDRrNXU0b0NOSF8wdml1eWNXYzg2aVp4VVNKMnR2ZEgtTUhqd01vYm5TSXlOSERWQUhfTVNndDZJYVo1WUVXY1hLN1hYbi1wUkF3VGtwY0xWSWFpcUJOMmZNMEgwYXQwdlFJeng0amJlVUpsUGZBNjVfR21WWi1xMA?oc=5) — **Solarbytes** · 11-28 15:54
+- [ACME Solar Holdings Ltd group commissions BESS component of projects](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTk5lNS1vN2lhMnJwUHZfUmtJTDFjUmFPdDhTSG9wRFBRNGRWbDdCemtMTmZjbWRydDNhRmxMekhfNEtPZzg5V2Z4TWpfUnVtMWoxbEFieER5S2Z1ZGtITGhLODZSZXdrVTN1dk5PLU40VV9lRGVYRXdYQnVBYXozNWtGOVlpSi1fRkt6TEJTN2ppRTRmcDA4U2Eza2I?oc=5) — **EquityBulls** · 11-28 15:10
 - [ACME Solar Commissions 70.19 MW BESS Capacity Across Two Rajasthan Sites](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnJPeDhRRWdaa2VvQlItS1ZtRUF0SVdxUzdtTUFZNkV0ZmJEVFB3dEh2UllhYWlzTEJPUWRHcm8zdWoyaWk0WkZFaWNOaGlMRDVycmhXTnFTdW1UQXEwVVY3TGdMMTE4aGpoaENvZk42V2NnaXVIWEtyM3pvVHNIeXY4UFo2Q201VGUxb1dmRnN4dTFPOEc1YUJ2bDFsVTA?oc=5) — **Sahi** · 11-28 14:32
-- [TERI Organises BESS Training Programme for Bihar Power Officials](https://news.google.com/rss/articles/CBMikgFBVV95cUxOb01KLURTOGVCY0Z0VlVLOUM1RTNkOHh4bkVONVR5cjltQmNOSlNYRFdnZHZqdU05Rm4xNUh2YnNuNDNvTlBQd19NZFNzWlZocnpsOUZrUC1yMWpJdm5vNllGUjU0dFJ3czZ0N2hobWhtdzFtMGwxNkFxa3pYb2FUWmR5SU5aOTlHSUU1b05nb2lMQdIBkgFBVV95cUxOb01KLURTOGVCY0Z0VlVLOUM1RTNkOHh4bkVONVR5cjltQmNOSlNYRFdnZHZqdU05Rm4xNUh2YnNuNDNvTlBQd19NZFNzWlZocnpsOUZrUC1yMWpJdm5vNllGUjU0dFJ3czZ0N2hobWhtdzFtMGwxNkFxa3pYb2FUWmR5SU5aOTlHSUU1b05nb2lMQQ?oc=5) — **SMEStreet** · 11-28 13:36
-- [Rallying together against quarry, BESS](https://news.google.com/rss/articles/CBMinAFBVV95cUxOejBuTVlxQkRGdnF4b2x4dWcyTjFkX2NNV19sMnVJa3ZKbHFNeVR6ZHZsaGlvR21kVjNqdGRRZlNsMVZwXzMwdDNQQnlJb3I3WmpGbkVUYVBRWG1NVTJkdGRCWldSU2hCNmNGRUJJVERZaG1OeUNYa0pDQ2VLTnJ5emRfcmZyVVhZZ21XZmNWX09taHd1dzd5LXlRRlc?oc=5) — **Pakenham Officer Star News** · 11-28 07:05
-- [China to Areekode! BESS projects to become fully operational in Kerala - KERALA - GENERAL](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaTdtR0VCa011Mmd0M3V3MGFjVXdQbk5ETkJKMWlNa0pLM1ZNRTQ4OV91d1pJanU0bjNOdzdrZFY3cVFWWlphYTFOSTVSS2lWTHFsTG5mWkNTM2J0R0pMSVdyWVVJT1c5ZHFzckFJTDBvd3MySGtERHZscFBLZEs3SmZWSDVoRENCRUFMUGlYVHNBb0FzMHZpcTkzMTh6Q0NEY25B?oc=5) — **Kerala Kaumudi** · 11-28 03:41
 
 ---
 
@@ -173,12 +177,12 @@ modified: 2026-11-29T10:24+09:00
 - [Data centre backlash puts renewable energy transition to the test](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdC1JTGlVWGl6MURvS2RKb0hsV2xubC01d2dsNlhYdTJJUkdrZUlJWlNzaXRZOHFNRmJxVWNjU3hDQ1otdlU3ZWlNNFRJczBaSWxNS2F0S2pKQmFZZThpS3RlN0VkOFFqSEFucDB5YnIycm5OcTZ1NjBNaXhYb3ptMEJLSXEzbkNQTFQ5YnJGbktraTBJTUhPS0RFUlFMNXd6RHBrNkM3ZmRzMndqNW1MZW5JRWFLT0VwcVJnNUdBUFRXSjhL0gFaQVVfeXFMTzdPd09SZkdwVldZdmFRWkFxcnBkY3pnQkNDU2xhNzNwY3ZyWlVZTnlfZkNuY3JFbXN3U1hEenBIcER0SS13LVFfYUpCUVhKd0dEWW0wb2RJWXBn?oc=5) — **Oman Observer** · 11-29 00:22
 - [AI and the Energy Transition: Implications for U.S. Economic Growth and Inequality](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcU1Vb2pndW9kN3U5ZldEbDFvX3J2SWdlMHBoWWhaakJLQ3JwVllxZ045RkF1SWxfQjVMTlM4dTRtWVV5YWxVdDFKQlJWeEM1RXF6R1lCY25ON21aWExicEV3alctZVh4UExqNGwyOE1QR3MyUy1DbmY3QVNmZGtRYnpsbEJpMTJqQ0lwTGQtTnR3TnlINFJJUDhXeHdQb0JyUVZOeng5YWF0OEgwNVhxNFdEc2xGNlJsWk9YcA?oc=5) — **Equitable Growth** · 11-28 20:14
 - [Producer Countries Cannot Wait for Global Support to Plan Energy Transitions — NRGI](https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDJWU05DcXF2aG5DdHZXZ0tDdE1SZkJqSGJINFVDMTI2b2tXcldJWk0wRlhyajhtNFdqanZIa0ttb09OcjRrV01rbzNnMFhjU1ctaHlSWWxPZFUtUzNYbWtjMHpOa2pLSDlZSHdkZEJ3OXZTdk02TURHTkphX2NRLTd0UEJVTTlKQWlNYUxTbHV3MlY2ZU9yUDVveldEbVljYm91ZjFMVjBuTF9G?oc=5) — **CediRates** · 11-28 19:24
+- [The failure of COP31 exposes Latin America’s tensions regarding the energy transition](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjZzbkh2SUZXbkJXd3NYTnZMRS1SSmF5OTdTY1NybGE5YzFGN0o4bUdtZmZ6Q0xrMmRCcVNOSTBSaXhwX1pFRkpvR2s2aHV1R1BaV2pENExLclJnYmxxeFZPYkpvMkktbDlPU2FYTDRSMEhpc25DdUQxeW8wdDZVbXBPVmJnY3lBYkVzSnpGcUZFVXlabUw5MDBQMGhLcDUta2ZZcUtlb2pmT2NPZ3N6cUdRV0h1T1dTLVVVSi1VVUVwUdIBxwFBVV95cUxOSExJX3hwZ1FYTnJ6Nkdtd0xCd1dwX3NIeVZkY1Vwa2dPaXBMa3FiMEc3bjExYlEtYkRRc0MwZUxoLS01X1FvMFhJSDZnZ1U3ME5oc3EtWWhmTUJYdEV6dWkzaVhDZm51cFRaRk5yWHg1Ny1jQ05QbmVLMzhpNHAybXFKcU5rdFY1Y181c0NzZ3ZMSE8zLUwtQTQ3ZG50eVo2QVFZck1DanZVVFU5UUxObkJYTHF5Wm9fbHN0Ui1kam5paklmZXNF?oc=5) — **Noticias Ambientales** · 11-28 19:05
 - [Leading the energy transition: stereotypes, AI and what stays human](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWZTOW9VSl9CZFpYNjQydllQdEpzOHRGRkEweEk0eDFhRWkwLXk4M3hxQWkyTm1ZZjJNa3RxbTI3TTBlV3VBc1NtTGxsbmNObUpsdVozOFRYZEtiU01KZnlhMjVCV2UweDhZU2ZWLWtxakFxaWdEYVlrbFRmd2dxbXZmUUt6aWVnRVFhZm5IVzlVejZaT2RULXpuUFVzbGxhQzdSNURSVnM?oc=5) — **pv magazine Global** · 11-28 17:53
 - [Call For Papers: Two-Day International Seminar On India's Energy Transition-Law, Policy, Market...](https://news.google.com/rss/articles/CBMihgJBVV95cUxPR01heDM1aF9IUC1kNVZsN1RWTGxWeGVqUWxDdUVIM21fQTlRdmZsWFIweDVlOEdpOXBpb2llbDlZcVJXV1J0RS1vdDJIOHVVd1dFWVppUlNRa29kNmJnWjh6dTAxSms4TEZuOFBxWjV3b2xTeVNvMVV6cFNoendGNkVmbllJdWJkWUNXbUdUUWlmRTNBSFd4YXpRTm5lWmJpaGtRTTdKS2tYMGRVbXhiaTctU284U2NyaW9FTkxHZFdENEdsVEhLcFp0TFB5bWJydDZLSi16Q0hzNTY4c2Q0SnR2eXV3VkY1ZkFXY3RBU2QwN3VhS245UUpnSm9vaWFzWHRSMTR30gGLAkFVX3lxTE1nZ09GX1YyMW9rS1B0VEdVSUdqOU8wYjdvdWhyakRuOVhfSUtRVTZ6UHlIbFhzd2xvYkhJbERZRWZhVk03YUpnX2xaenJmMnZXUFphcWpSb3FGdTUwd3pwemczNGVVODFsbTBtbS1QcE14WHZIdFliS3JMTlNOUmt4RVBuZjl1aW1ZMG9ZYVJxT1RpMlNsOVBtTUxSMnZvUlVlSF8yQVVHTTFaNUFoUzFPeEJtWmYwZ1hJcjF5djRHZDNMZlNSMkZvUGRzVEVEbUFvRGhvT0NnVVRWY0RsSVZXZTNYaU5ydU5wdnhCVTRxWC1KOHB0S19COUp1VlhaXy1LVG53UWUxWHo1OA?oc=5) — **Live Law** · 11-28 17:08
 - [ADB Approves \$500 Million for Indonesia’s Second Phase of Sustainable Energy Transition Programme](https://news.google.com/rss/articles/CBMizAFBVV95cUxOU082ZjA5RFh1MzN3djlKdVlnWVJFTTM5dTZRWnhkVWVsVFdFVW5UUjV2cHB1a1hfZllVb2JubUE4MGpMcjBVR1VjUjJtdkEyVDVrNVhOSkd6S0UyaEw0cnFCOGd6Q05zR0VOR0hITWMyWDU1UnlxYWtjXzE3Nnl4d1hoOEJ2Wnh3SDZQSTBRMEw1QVE3TGlaM19XWlBsWHJBY1A5UUNMaG11Tk14anZ5aGx3cTYtWVNjcDhKMXR2UmhJaXcyXzRaUU55eFQ?oc=5) — **SolarQuarter** · 11-28 14:55
-- [Operating cash flow per share of ENERGY TRANSITION MINERALS LTD. – OTC:ETMMF](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSy1WN1YwNkt1bUpSbXloVzZoXzJoeU5hWVlKYW1UMF8wSmhKbmtIWXA2SEl0MlFoU3JBNFoyUTFfZkZ2eW9WcHZDejZHNXdmdm45RmdLRHN1Z1RDbGY5dm92ekdaamxXRlBEa2hiMUJFNTRTcjNEYUxBa1kyeEFSVUhQY3BZbFRWdGNnOGQ2NlF0QnljZ04yRWFfU0xwU2ZabllyX0c5eFVIeDlWYUE?oc=5) — **TradingView** · 11-28 03:43
-- [Asia-Pacific energy transition discussed at Hong Kong forum](https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0p2OXNRNnloTC1fd0VWSlNKLUZzRFJQU2lQYnRrTmZsWnhxSEUyaFFGSVFyYlJKSlBsSDF3dGdISWRBaW9MZzY1VjBGMFZZOGQzSElrRURDUmdtZkRFa29EcEdzeld6LXVlT21nYjh0MEwxeWRPdWtoYXpqdWUxU1VqeDVQR0xEbTV4dU5ldHN4M1lCOXlNdXBZV0c5NGhBVXZXcXNNZ00ycUNtT0YzclJpUUNCcE0?oc=5) — **CGTN** · 11-27 15:53
-- ['No energy transition agenda visible'](https://news.google.com/rss/articles/CBMifkFVX3lxTE0wX3RJUlVuOHJ0aXl6MWxQZnFSQkgxTnEyajNyNDFweTRZcmlZbGJTRHJRc3ZmQUlzSWFKdV9DSl9XNjZ0VGtYRlVJR2xiTlY3VFdjRVdFc0k2V1N6R0x5TmQxd1haMDdPM3VIb2l1YWVwU0NVR1YydnNiMXBmdw?oc=5) — **https://dailyasianage.com/** · 11-27 15:03
+- [Kenya Seeks Private Investment To Accelerate Africa’s Clean Energy Transition](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSDA1REljcmF1UUtkZlRyWi1BemQ0TTJiVHpPVE1pVHdEVzdPUzE5SzRYZlludFk0azBKUWxuM3JrdWpkQ0JEMWx1WXpjMTc4VnVISWFzclljdzUtUkFER29xNXNSeXlQd3pFY091RUcxWWpDOGN3bldOT2F6c1JnMVlrb29xMXBzZlBEM3UzZ2F6VTNfV2FIdGE5X011ak42OFpMSVhn0gGuAUFVX3lxTE9COFFHdXpYREEyMWNkN2ltaV9wOWNhTG9aZ29DZXdkbHpVdnhhbXhjejZhZHV1MkN4QXB1UHNhN3ROUkxfTFQyUi1RTTVMWXNHRDF4NGt2VTBTdHc2eURiUTJIRUsxUjJ5ZGNJSElQMk1QTnJKdjMwZlVJLTJOQlNfZmdfNDdqWVpEdkVOTE1vZy1SclVCeFFJX0IwX2dLaHNSM3hBU3p0V3gtNE9SUQ?oc=5) — **Trendsnafrica** · 11-28 13:33
+- [How electrification can help South-east Asia's energy transition \| The Straits Times - newspaper](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdElSSXNhLVRZQkVSNk1hLUNYQUxLQ2hUQTlPZnA0VzFiMWFhNG1nZGhFLXQxQWdlV0tyWjlCZDFzQkJXXzdHUVFvV2daNUk2cGdwWXZFdmR6MDhKaXdFZWYyYjRua0dnQ2hoTDJ4SGtfQUtWbUczc0xIYnBOT2h6bUp4X0twelV4cm55c3BLYzJLdVE2Y2I1QkQ3TnFNb1JNX1lWR0xjejR3c1JWdGRTNkhoczFsVnRpeTdVZlV0MA?oc=5) — **Magzter** · 11-28 13:14
 
 ## 지난 클리핑
 
