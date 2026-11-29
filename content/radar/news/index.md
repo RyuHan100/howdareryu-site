@@ -3,9 +3,9 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-11-29
-modified: 2026-11-29T11:33+09:00
+modified: 2026-11-29T12:05+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **11-29 11:33 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **11-29 12:05 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
 > [!example] [[radar/news/2026/11-29|11-29 클리핑]] — 기사 **78건** (국내 39 · 해외 39)
@@ -147,9 +147,9 @@ modified: 2026-11-29T11:33+09:00
 - [NTPC Awards EPC Contracts for 3,300 MWh Battery Energy Storage Project at Khavda Solar Plant in Gujarat](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeUhzaWJZM3cwWWxXUnBFUENEZWxpRVhpVjVEaGNIWmtadjVLRlRoVk1ESFU3TW1FYmFFTmZ1cXVDWGM0aTBuanQ3T0JJeWtfRjRsbm5SV3Y3OV9NckNyaVFiZ2VEaHFRZDNhSU5kTzdKNWJheWdhbDM0VEpmTXBic05oelk5LXBSU0F0cF9raS1ZMFRtV3llVDF1M2dzVXNiNFFIYw?oc=5) — **Indian Masterminds** · 11-28 21:01
 - [Niagara Falls City Council gives OK to construction of four battery storage sites](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSXBSQVY1dUZiUVFXXzdYakQ4M1gtSEREV2VrVWlxekhmZXU1ZVlyUzZvSWo3MF9nek9Ec3FpQWRhT0FnMXdjcGUtM0o0X0JuZFNUdmRnX0RZcWFIdUxXYlZJZ1d2N21DdmlNMVI0MU1nXzJBMFd3UTd6OU9xYzZsSC0xUEktY2lUZnc?oc=5) — **cnhinews.com** · 11-28 19:30
 - [L&T Bags 300 MW Battery Storage Order For Gujarat Project](https://news.google.com/rss/articles/CBMitAFBVV95cUxOT21UQkwyV0xGQTRZNm5mWGF5T0ZxaTFxeTJ0N2syTnZsZmJFejZXbGlWVWFCZEhCZkZ0aTJ2OVpmbDZCdkVSTGVEUnNFUlJBeW9ELXJTQlk1UDlKc2VMVFpESFh4VVl6U2hRVVhnTnZCMmdOSkRwNmRPLW0wYnI1NXBIZGlNQS1ETDBLMW05WFlpY1huaEwzejQ3clR1NGZERExzRkRSaWFTZTJlbTVSaDVITDg?oc=5) — **TradingView** · 11-28 16:31
+- [Pace Digitek secures ₹179.4 cr BESS order from BSES Rajdhani](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmxKVFlrSlpjQ3hYLUg3cjBCdVoxM0tRMUhUSXl4WTYyTlo2T0dTUnF5TDBiZ25ZZ2RuR1JCRkhqc1pWaXB1dU5Xb28xRWM5M1pDLUNCYUpIcXA0aFAyWG5wZFpqbk10Ym5DVkNyX3FuMDVUOGdvOE9NcHdRWDkxTFZILXJqbk9LNHhrZmk1dDVyVWpjRVFMZks4WnRnRmtaazZFWV9Sdzl4X3E2bUN4ZVBxOG5RZUxRVG1XX3VFY2syb0U?oc=5) — **scanx.trade** · 11-28 16:08
 - [KSEB's 125 MW Mylatti BESS slips to February as batteries run late](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZWVZYUkwSWF3Z01HQlpKbVdWNkM4SW10NjlSY1RZMWxRaDFlYjhEM25tMFdUazVUXy0tZ3ExSmk3bzhwdmRJWlNpbmx6OWR5NU5mSDRrNXU0b0NOSF8wdml1eWNXYzg2aVp4VVNKMnR2ZEgtTUhqd01vYm5TSXlOSERWQUhfTVNndDZJYVo1WUVXY1hLN1hYbi1wUkF3VGtwY0xWSWFpcUJOMmZNMEgwYXQwdlFJeng0amJlVUpsUGZBNjVfR21WWi1xMA?oc=5) — **Solarbytes** · 11-28 15:54
 - [ACME Solar Holdings Ltd group commissions BESS component of projects](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTk5lNS1vN2lhMnJwUHZfUmtJTDFjUmFPdDhTSG9wRFBRNGRWbDdCemtMTmZjbWRydDNhRmxMekhfNEtPZzg5V2Z4TWpfUnVtMWoxbEFieER5S2Z1ZGtITGhLODZSZXdrVTN1dk5PLU40VV9lRGVYRXdYQnVBYXozNWtGOVlpSi1fRkt6TEJTN2ppRTRmcDA4U2Eza2I?oc=5) — **EquityBulls** · 11-28 15:10
-- [ACME Solar Commissions 70.19 MW BESS Capacity Across Two Rajasthan Sites](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnJPeDhRRWdaa2VvQlItS1ZtRUF0SVdxUzdtTUFZNkV0ZmJEVFB3dEh2UllhYWlzTEJPUWRHcm8zdWoyaWk0WkZFaWNOaGlMRDVycmhXTnFTdW1UQXEwVVY3TGdMMTE4aGpoaENvZk42V2NnaXVIWEtyM3pvVHNIeXY4UFo2Q201VGUxb1dmRnN4dTFPOEc1YUJ2bDFsVTA?oc=5) — **Sahi** · 11-28 14:32
 
 ---
 
