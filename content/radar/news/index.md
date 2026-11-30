@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-11-30
-modified: 2026-11-30T11:54+09:00
+modified: 2026-11-30T12:29+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **11-30 11:54 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **11-30 12:29 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/11-30|11-30 클리핑]] — 기사 **121건** (국내 83 · 해외 38)
+> [!example] [[radar/news/2026/11-30|11-30 클리핑]] — 기사 **141건** (국내 103 · 해외 38)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -76,11 +76,13 @@ modified: 2026-11-30T11:54+09:00
 
 ## NDC
 
-### 국내 · 12건
+### 국내 · 13건
 
 - [한국부동산원, 건설사 4곳과 온실가스 감축 협약 체결](https://www.pointdaily.co.kr/news/articleView.html?idxno=327908) — **포인트데일리** · 11-29 13:58
   - 한국부동산원은 국토교통부로부터 제도 운영 실무 대행 기관으로 지정받아 2016년부터 건설업 부문 관리업체의 온실가스 감축 목표 설정과 이행 관리를 지원하고 있다. 건설업은 건설기계 운영과 현장 에너…
   - 관련 보도 1건: [대경일보](https://www.dkilbo.com/news/articleView.html?idxno=562529)
+- [기후변화재단, 전기화 실현 실질 방안·과제 논의](https://www.todayenergy.kr/news/articleView.html?idxno=306243) — **투데이에너지** · 11-30 11:58
+  - 청정전력 기반의 전기화는 온실가스 감축뿐 아니라 미래 산업경쟁력과도 직결되는 과제로, 정부의 한국형... 전기화 목표나 구속력 있는 이행 의무를 부과하지 않는다고 설명했다. 김민규 연구위원은 이어…
 - [제주농기원, 삼나무 바이오차로 온실가스 최대 79.2% 감축](https://www.farmnmarket.com/news/article.html?no=28867) — **farmnmarket.com** · 11-30 11:30
   - 제주도는 ‘2035 탄소중립’ 비전에 따라 농축수산 부문 온실가스 배출량을 2018년 33만 5,000톤에서 2030년 29만 5,000톤으로 약 12% 감축한다는 목표를 세우고 있다. 이번 연구는…
 - [기후변화재단 정부의 '전기화 서약' 동참 지지, "산업경쟁력 유지한 탄...](https://www.businesspost.co.kr/BP?command=article_view&num=453227) — **비즈니스포스트** · 11-30 11:00
@@ -178,6 +180,10 @@ modified: 2026-11-30T11:54+09:00
 - [동서발전, ESS 입찰 물량 672㎿ 확보…누적 용량 국내 1위](https://www.iusm.co.kr/news/articleView.html?idxno=1071153) — **울산매일 - 울산최초, 최고의 조간신문** · 11-29 16:50
   - 한국동서발전이 2026년 3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 전남 강진 등 7개 사업의 우선협상대상자로 선정돼 672㎿ 규모의 물량을 확보했다고 27일 밝혔다. 동서발전은 이번 선정…
   - 관련 보도 1건: [경상일보](https://www.ksilbo.co.kr/news/articleView.html?idxno=1073888)
+- [“육지 전체 선정용량 26% 확보”…서부발전, 에너지저장장치 중앙계약...](https://www.mk.co.kr/article/12221560) — **매일경제** · 11-30 12:19
+  - 전남·전북·충남서 대규모 에너지저장장치 사업 추진 이정복 사장 “전력계통 포화 완화 등 기여할 것” 한국서부발전이 전남 신안, 전북 무주, 충남 논산 내 대규모 에너지저장장치(ESS) 사업 수주에…
+- [펌프킨, 양방향 전력전송·AI ESS 국책과제 2건 수행](https://www.donga.com/news/Economy/article/all/20261130/135113984/1) — **동아일보** · 11-30 11:56
+  - 전기버스 충전 인프라 기업 펌프킨이 양방향 전력전송과 AI 기반 에너지저장장치(ESS) 관련 정부 연구개발(R&D) 과제 2건을 수행하고 있다고 30일 밝혔다. 전기버스 차고지 중심의 충전 인프라…
 - [서부발전, 신안·무주·논산서 대규모 ESS 사업 수주](https://daily.hankooki.com/news/articleView.html?idxno=1430315) — **데일리한국** · 11-30 11:36
   - ⓒ한국서부발전 제공 재생에너지 확대에 따른 전력계통 포화 문제를 해소할 대규모 에너지저장장치(ESS) 구축 사업에서 한국서부발전이 두각을 나타냈다. 서부발전은 기후에너지환경부와 전력거래소가 발표한.…
 - [서부발전, 육지 ESS 26% 따냈다…신안·무주·논산 ‘찜’](https://news.google.com/rss/articles/CBMibEFVX3lxTE83eGFScEVYaVk4ZFVOREhuazAxekNqV1gzdmhJMWhKN0tVdnRlc1d0Nk16VFVpRUlxbUxXUEI3UVExRzFuMWdHRHlJOFFULVVRTm1EVmQ0S29BcVlMQThTU2pJQmU5RTBlTHBwNtIBcEFVX3lxTE83dkJBSHNFbHVxbFBraUZhVEVBYlNZaHFUWDcxOWpGRlE1SXJVRHp5bXhpVTFLOTh4WWdLdHFTMUdxNFQyQ0VDZVJJUkRiVmtRSXRrTnI1aWFTcnYxTDN0cVlPWUtQSzdrWlpBelUzT24?oc=5) — **전기신문** · 11-30 11:31
@@ -189,10 +195,6 @@ modified: 2026-11-30T11:54+09:00
   - 미국 대규모 감세법(OBBBA)이 규정하는 Non-PFE 요건(중국계 지분 25% 미만)을 선제적으로 갖추는 동시에 포항에서 생산할 리튬인산철(LFP) 양극재를 미국 에너지저장장치(ESS)용 배터리…
 - [고려아연, 호주 태양광·ESS 4006억원 증자 납입 7개월 연기…착공도 내...](https://sateconomy.co.kr/news/view/1065573916469324) — **토요경제** · 11-30 10:30
   - \[Ark Energy\] 고려아연이 호주 리치몬드밸리 태양광·에너지저장장치(ESS) 사업의 착공 일정과 약 4006억원 규모의 유상증자 납입일은 7개월 늦췄다. 30일 금융감독원 전자공시시스템에 따르…
-- ['ESS 본격 생산' 삼성SDI·스텔란티스 북미 합작사, HR역량 강화…최고인사책임자 임명](https://www.theguru.co.kr/news/article.html?no=110358) — **더구루** · 11-30 10:00
-  - 에너지저장장치(ESS) 배터리 양산 본격화와 2공장 가동을 앞두고 현장 제조 운영과 노조 단체교섭 경험을 두루 갖춘 전문가를 배치해 안정적 생산·조직 체계를 구축하려는 포석으로 풀이된다. 30일..…
-- [인천 2호선 회생전력, 열차가 먼저 쓰고 ESS에 저장](https://www.vegannews.co.kr/news/article.html?no=413731) — **비건뉴스** · 11-30 09:48
-  - 인천교통공사 전력설비 자료에 따르면 2호선 6개 변전소에 회생에너지 저장장치(ESS)가 운영 중이며, 2개 변전소에는 회생인버터가 설치돼 있다. 열차가 제동하면 운동에너지가 전기에너지로 바뀌면서 회…
 
 ### 해외 · 11건
 
@@ -214,6 +216,8 @@ modified: 2026-11-30T11:54+09:00
 
 ### 국내 · 12건
 
+- [정부, 공공기관 AI R&D 224억원 투자 권고 “전력망·시설 안전관리 실증...](https://www.ddaily.co.kr/page/view/2026113009162889510) — **디지털데일리** · 11-30 12:00
+  - 발전소와 전력망, 도로, 철도 등 국가 기반시설을 활용한 AI 기술 실증과 구매를 유도한다는 방침이다.... AI 분야 대표적인 투자 대상으로는 AI 기반 전력망 제어와 기반시설 안전관리 등이 꼽혔…
 - [\[산경초대석\] 정영춘 SNI 대표 “수서역 새 실링팬, 전력망 난제 풀 최소비용·최대효율 해법”](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ERWRtV2QzeEhtdFN0NW1DbEp4Z3NJRnlqZUd1aERIVVYxTDBkNTRMUm93RWsyT2xsZVdINVRHTjRWTVZCTzNRZU9KUV9WMmVHZUY0M01nalRPeW4tZjA2cDV5aWdrOTQ?oc=5) — **산경e뉴스** · 11-30 11:08
 - [AI 데이터센터·전력망 현대화 맞물려 전력주 들썩… LS ELECTRIC·일진전...](https://www.pinpointnews.co.kr/news/articleView.html?idxno=509494) — **핀포인트뉴스** · 11-30 10:48
   - 스마트그리드(지능형 전력망) 테마가 30일 상승세를 나타내고 있다. 스마트그리드는 기존 전력망에 정보통신기술(ICT)과 양방향 데이터 통신을 접목해 전력 생산부터 송·배전, 소비까지 전 과정을 효율…
@@ -232,8 +236,6 @@ modified: 2026-11-30T11:54+09:00
 - [기후변화재단, 산업 전기화 위한 청정전력 공급·전력망 확충 논의](https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Tzl1elpkb1k4MXYtYmxnMkp6b0RkbkNPWWNPV19heXR6aE9FUE9CSkpWUWpLdmRsbG1hbXItZW03d2Y3cVF5eHlCemcwdHF6b1M0YWx3dHJndTg?oc=5) — **경기일보** · 11-30 09:13
 - [기후변화재단, COP31 전기화 세미나…전력망·요금 개선 논의](https://www.gukjenews.com/news/articleView.html?idxno=3766856) — **www.gukjenews.com** · 11-30 09:10
   - 기조발제에 나선 견종호 외교부 기후변화대사는 COP31에서 최상위 결정문 채택이 불발됐지만 전력망·그리드... 부족하다며 전력망 접속 제도 개혁을 촉구했고, 남정임 한국철강협회 기후환경안전실장은 저…
-- [미국 전력망 부족·인허가 벽...외부 인프라 절실 \[여의도 Pick!\]](https://news.mtn.co.kr/article/2026113009035369063) — **MTN 머니투데이방송** · 11-30 09:04
-  - 과거에는 데이터센터를 직접 짓고 소유하는 방식을 선호했지만, 미국 내 전력망 부족과 까다로운 인허가... 송 연구원은 “민간 기업이 고효율 설계와 냉각 기술로 구축 기간을 줄이고, 정부와 지자체가…
 
 ---
 
@@ -253,8 +255,31 @@ modified: 2026-11-30T11:54+09:00
 
 ## 탈석탄
 
-### 국내 · 1건
+### 국내 · 13건
 
+- [석탄발전 폐지에도 일자리 지킨다…정부, '정의로운 전환 협의체' 출범](https://www.etnews.com/20261130000227) — **전자신문** · 11-30 12:01
+  - 2040년 탈석탄을 추진하는 가운데 노동자 업무 재배치와 직무전환 교육, 발전·정비공기업의 역할 강화 등 에너지 전환 과정에서 발생할 고용 충격을 최소화할 방안을 모색한다. 기후에너지환경부는 12월…
+  - 관련 보도 1건: [이데일리](https://www.edaily.co.kr/News/Read?newsId=02318966645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article)
+- [석탄발전 폐지 앞두고 노사정 대화 본격화…정의로운 전환 협의체 출범](https://www.electimes.com/news/articleView.html?idxno=375445) — **전기신문** · 11-30 12:04
+  - 정부는 이번 협의체 논의를 바탕으로 석탄발전 폐지에 따른 노동자 지원과 발전산업 전환 방안을 구체화할 계획이다. 아울러 '석탄화력발전소 노동자 및 폐지지역 지원 특별법'이 2027년 9월 시행될 예…
+- [석탄발전 폐지 따른 고용안정 논의…정의로운 전환 협의체 출범](https://www.dailian.co.kr/news/view/1721144/?sc=Naver) — **데일리안** · 11-30 12:04
+  - 정부가 석탄발전소 폐지에 따른 노동자의 고용안정과 발전산업 전환 방안을 마련하기 위해 사회적 대화 기구를 출범시킨다. 기후에너지환경부는 다음 달 1일 서울 영등포구 한국전력 남서울본부에서 ‘정의로운…
+- [석탄발전 폐지 앞두고 ‘정의로운 전환’ 논의 본격화](https://www.mediapen.com/news/view/1141024) — **미디어펜** · 11-30 12:02
+  - 특히 석탄발전 폐지가 개별 노동자의 고용과 소득은 물론 관련 기업과 지역경제에도 영향을 미칠 수 있다는 점에서 전환 과정의 부담이 특정 노동자나 계층에 집중되지 않도록 하는 데 주력한다. 이해관계자…
+- ['정의로운 전환 협의체' 발족…석탄폐지 노동자 고용안정 등 지원](https://news.tf.co.kr/read/economy/2394856.htm) — **더팩트** · 11-30 12:01
+  - 특히 석탄발전 폐지가 개별 노동자의 고용과 소득, 특정 기업 등에 미치는 영향을 고려해 전환 과정에서 발생하는 부담이 특정 노동자나 계층에 집중되지 않도록 다양한 이해관계자의 의견을 충분히 수렴하고…
+- [석탄발전 폐지 앞서 '정의로운 전환' 논의…기후부, 협의체 발족](https://www.newsis.com/view/NISX20261130_0003888148) — **뉴시스** · 11-30 12:00
+  - 정부는 최근 석탄발전 폐지에 따른 노동자와 지역 지원을 위한 특별법을 제정했으며, 2040년 탈석탄 목표에 맞춘 발전 전환 로드맵도 마련하고 있다. 특별법은 내년 9월 시행 예정이다. 정부 측 공동…
+- [탈석탄 영향 최소화…'정의로운 전환' 협의체 출범](https://www.yna.co.kr/view/AKR20261130057500530?input=1195m) — **연합뉴스** · 11-30 12:00
+  - 특히 탈석탄과 에너지 전환 과정에서 부담이 특정 노동자·기업·계층에 집중되지 않도록 지원 방안도 모색한다. 발전·정비 공기업 역할 강화, 발전산업 구조 개선과 지속가능한 일자리 창출 등도 협의체에서…
+- [기후부, 석탄발전 '정의로운 전환' 첫발…사회적 대화기구 출범](https://www.newspim.com/news/view/20261130000374) — **뉴스핌** · 11-30 12:00
+  - 최영수 선임기자 \= 정부가 오는 2040년 석탄발전 폐지를 위한 이른바 '정의로운 전환'의 첫발을 내딛었다. 기후에너지환경부(장관 김성환)는 12월 1일 오후 서울 영등포구에 위치한 한국전력공사 남…
+- [기후부, 석탄발전소 폐지에 고용대책 논의 … 노사정 협의체 1일 출범](https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050125.html) — **뉴데일리 경제** · 11-30 12:00
+  - 뉴데일리 박철호 \= 정부와 노동계, 발전업계가 석탄발전소 폐지에 따른 노동자 고용안정을 위해 업무 재배치와 직무전환 교육 등을 논의할 협의체를 꾸린다. 기후에너지환경부는 내달 1일 오후 서울 영등포…
+- [석탄발전 줄이는데 노동자는 어디로…정의로운 전환 협의체 출범](https://www.news1.kr/economy/env-policy/6370022) — **뉴스1** · 11-30 12:00
+  - 석탄 발전 폐지에 따른 부담이 특정 노동자나 기업에 집중되지 않도록 하는 것도 주요 과제다. 발전소 폐지가 개별 노동자의 고용과 소득에 미치는 영향을 고려해 지원 방안을 마련할 방침이다. 다만 이번…
+- [2040년까지 모든 석탄발전 폐지…고용불안 해소 '노사정 대화기구' 출범](https://www.mt.co.kr/economy/2026/11/30/2026113009492669488) — **머니투데이** · 11-30 12:00
+  - 석탄발전 폐지가 개별 노동자의 고용과 소득, 특정 기업 등에 미치는 영향을 고려해 전환 과정에서 발생하는 부담이 특정 노동자나 계층에 집중되지 않도록 실효성있는 지원 방안을 모색할 계획이다. 기후부…
 - ['소똥' 태워 '석탄' 대체.. '친환경'일까?](http://www.jmbc.co.kr/news/view/70130) — **jmbc.co.kr** · 11-29 19:40
   - " \[최인규 / 전주김제완주축협 우분연료화추진단장\] “신재생 에너지원으로 쓰이기 때문에 지금 과잉되고 있는 가축 분뇨 투입량도 줄이고, 기존 화석 연료를 줄일 수 있는 (사업이다)” 탈석탄 흐름에…
 
@@ -273,6 +298,7 @@ modified: 2026-11-30T11:54+09:00
 
 ### 해외 · 12건
 
+- [COP31 deadlock leaves Nigeria caught between oil revenues and energy transition](https://news.google.com/rss/articles/CBMitwFBVV95cUxNa3RFZlh0ek5qcW1QRnRjZVZPQXRGcjJBNEVZdkpac1pEb0NzeXNJNmljSXF6c1Z5YklreXVmQ05za3h1ZFZEdnhxelZ3ZUdjZWd0aFlGTHBsS196RDg4dDNlLXdTM3BFMEtKRmNvVU9YUnFPT2ZmdFVCcjBpSHNMVi1vV2cwWjNkdVZidkRFRldBVE4yUnFvNlhIRXdFVDZPc3dlX0Jxakk2bTdGQ2JBek9Sd053ZE0?oc=5) — **Business News Nigeria** · 11-30 12:02
 - [India's energy transition model offers developing economies a path to growth beyond fossil fuels](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQd3oxcXEwNGJQWGNzdW1keHI0Tk5DWUROQnlLc003aXEyRjd5MXE0V0d5Qk9nc2s3aVN1Ukg1aTNULUlkaDQwNEFoNkZFa2lSbzlfOVk0M2V1VlJad2MwRnJ3MGNBbHFKcWdCVk85dElndmlfQzhEZllhd3kyQWgwZzdQS2RYSExSaXdyX0xXeEt0NEhualBKbE9aZ2huSlJVOUFxSy1FRE5MWFRUME9TVXNRZ2NRYXc5WjNXdTVTZHVHUW9SMVJ6amRLZmRZVlliS3pZdWVTRGJnN19ncHo5amdyUGY0OVNGM0NLNGJNaGRSVUFXTTN2V3pTTWllUdIBgwJBVV95cUxNZVV3SmFfRkR6Q3VXNHJ4WjRIR0xXMUgtc0RLeEJPSUs1Q285N1dzeGo4MWU1bHROMm1QNkZpMkJrbkZ0NXBVMm0tUzRiT0tTRVg1Z3VBWlBGRWIxRkNiXzRiM0dyQUV6TkpjeFZNdnNCZFgtbTJ0S2FiOENzYnFENTFNOTk1bXVteTllekVaQy1wbVhUR2tEcjR6UTEwdVhJMUFiUFNRSEpBYVJWeERqUXBVVWxBM1FEbkNWZjBTR1VUOGdZaDE4N0o2UlZwTUpjWGFaSlRCWU80RTJ6TDhYa0hJdmVYUnI2MjVCWnZWb3dneHNMakRrM1JxNWV6MDVYQnpF?oc=5) — **The Economic Times** · 11-30 04:35
 - [Global energy transition advances despite UN COP31 climate stalemate](https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnpfN2pETFZ5T3M2X0JIS1Z3RTAzYmpSUWxvTmdOQ3dOTE0yVm9HUXlTSm1rMk9yMjR3WTRKaDhpcVVzY2hURTVxVmpFMHN1MnJaSEp6dFRNQlNOUVpvZjFFTlJHVnJQRDlJc2htN0Eyd3JOU1VJekFkWW5GaVlKYjFLamFNYTBRMElraDFiVkx5SlVLX3BhY1hYaWFSVEdpOS0zbTJQNXZWSlRIc1E1Vw?oc=5) — **Dosya Haber** · 11-30 03:25
 - [COP31 Failed, but the Energy Transition Keeps Moving Without It](https://news.google.com/rss/articles/CBMikwFBVV95cUxORWZ2SDY3bjJZbUFLU0tIdmNnRHRNeXJnQXJvVGtxZDhjcWtqRDdNNHAwTC1aUG8tcGFYUEtrZVdxbmNGaGxYUm5iblBLajlzV1l1UTFzZUR5bDY4eE9MMUlzSEFiYnpndTF2U1lET2l2cXJQcTRPUVZkWVdsRjhUZk83Q200d0YwZGlnNk5WTTdkLU0?oc=5) — **Discovery Alert** · 11-30 01:58
@@ -284,14 +310,26 @@ modified: 2026-11-30T11:54+09:00
 - [CO2 Energy Transition (NOEM) Stock News](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sczJfYkRWNnR4WVZwWC0zRFFiY3Y2MnRUQ01xODduS3AxSnV4MXRleEZjYUZlRnMtZUdoS1JHTWU2c3E1MjJEY1B2UGFCZw?oc=5) — **Stock Titan** · 11-29 14:40
 - [Việt Nam’s Energy Transition at a Crossroads: \$15.5 Billion Pledged but Justice Remains Underfunded](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNGZqanI4c0RFb3NwLVJJdWNrc21PR19DS2plLV84SFkzMHdmZTlxMDhiSHVWVUpfbDVfcWd0Rl9YdllSbllzbGtYM1pxTjlaNzE4bHJqQUgyNHFaaHhSUlVZelRJRkFuZ2JaVFJCWjZOU3V0TlhjMHE2N1lQMmNYaE52aC1DUDJGODRCLTdHU0tFQndpSGU3RWpGTEh5dnQtUjRRbmhiTTc5MHJ2ejBZWEYxTVJiZ1hOWDI5UG51bDBXVDFNWVB4b1FwVQ?oc=5) — **The Vietnamese Magazine** · 11-29 14:01
 - [Australia’s green energy transition in limbo as Victoria Labor crushed by right-wing political forces](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSGFxY0FQWDBSY1p4a3Q4MUJPaGpqQWU3WTFSUHduSlc4LWlUbkg3b1NNRlRqRG9BRFFITElOODNxQWthcjZKdVd6MmgwZUlCemFTNng0aW82dlJUd2FOanQtdVN1aUNOdlotcUdBQzBmZE8wY1ZxWkVHVXNCckJ6QldyaGxGOXpsenMxR2FuMnZKb3FESWhld1dVbUk0RnZHWmZTYVYtTGxrNUlPNzBxWWUxSjl1Sm9mOHljUW9XcG9ZZUg1QUZCTdIBzgFBVV95cUxQRzE2Slk1dThMVmdRTDZ3aFYwR2F6ZXlqOHRBY3RiMWYzV084YWEwSXFxaFI4WU5lMTI2cEVONWVmcjYxcUo2a3NrbWlmd1h5Qm1STHJvRHNZMGlzWUlZeGxWWHpYYXlJV3YtdEM5NmpSbExBRFh4NXJfMEpPWjJQaGJKTHhEYy1fNk9EY3dYbTRKcVlHd0pYV21MbmttOU1YS0dlZGNWaC1RVjFTN0VVbE5Nd3Z3cElnRF9qa1FOa1lDbDY4SzUycnFpYm05dw?oc=5) — **Renew Economy** · 11-29 13:16
-- [Pipe Reamers Market To 2035: Pipeline Integrity and Energy Transition Drive Growth - News and Statistics](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnpTYjN6NVk1SDVWaWt1RTg3bXg0U1B4eEJYdGRCRmF1dVRzOWlHREY0bExCNEUwdFdmLXl6Q3ZRLXV5em9NYWt1dWRlLWJ2TVVnTDFUTllCVGgwOF82d0RDWF9qY3dKTEhkS0d2TTM2T1NBclNCbGxfNUdqNEIxNmctdUliUmpKRVdJQm44b2RxR3Q2YWVpVXlXTm9jQmhLVXE4dnNNTHByU3RUbHoyQnZUT2V4eS1fVUkxMGhOckFuZw?oc=5) — **IndexBox** · 11-29 13:11
 
 ---
 
 ## 냉매
 
-### 국내 · 1건
+### 국내 · 8건
 
+- [소방청, '불법 냉매' 에어컨 화재 원인 규명한 공무원에 2000만원 포상](https://www.mt.co.kr/policy/2026/11/30/2026113011182860605) — **머니투데이** · 11-30 12:00
+  - 혼합냉매 에어컨 화재원인 최초 규명' 사례가 선정됐다. 해당 사례는 국가화재정보시스템에 등록된 에어컨 화재 1524건을 전수 분석해 냉매와 관련된 36건을 찾아내고, 감정·재현실험을 통해 불법 혼합…
+  - 관련 보도 1건: [머니투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTFBWanV4U1Q4bm53cXEySW0wUFVOQ2JTMUZGbW4xWU9ucnZRS3dLSWF6dkJHQjRwdkR3YnVPZFByNjM4dlNwRkhJbDlldUZaMlFWM3FjNDg1cUxZQTJpaVo4blM5X0xWTDE3b1HSAW9BVV95cUxOM0ZXZG5IQlAweGo3NGxsQTFsb2NON0NEc25PSEM2dFpLTGxyOGh3Q0szVWotZXJYckphdGRKTWQtME5sWmNjVmx3c3BDeUIxZ0w5WjRER1JDWWg4MU1lLXFsS0NrWTZpcVlaQ05jaEU?oc=5)
+- [소방청, 하반기 특별성과 68건 포상…'불법 냉매 화재 규명' 최고 2000만원](https://www.etoday.co.kr/news/view/2654497) — **이투데이** · 11-30 12:02
+  - 최고 포상금(2000만원)은 ‘국가화재 빅데이터 추적으로 불법 혼합냉매 에어컨 화재원인 최초 규명’ 사례가 받았다. 국가화재정보시스템의 에어컨 화재 1524건을 전수 분석해 냉매 관련 36건을 찾아…
+- [소방청, 에어컨 화재 1524건 분석해 불법냉매 판매 차단 2000만원 포상](https://www.fnnews.com/news/202611301017429864) — **파이낸셜뉴스** · 11-30 12:01
+  - 전국 에어컨 화재 1524건을 전수 분석해 불법 혼합냉매의 발화 원인을 처음으로 규명하고 온라인 판매까지... 분석해 냉매 관련 화재 36건을 찾아냈다. 감정과 재현실험을 통해 불법 혼합냉매의 발화…
+- [국가화재 빅데이터로 불법 혼합냉매 발화 규명…소방청 특별성과 포상](https://view.asiae.co.kr/article/2026113011062756369) — **아시아경제** · 11-30 12:00
+  - 국가화재 빅데이터를 전수 분석해 불법 혼합냉매 에어컨의 발화 원인을 최초로 규명한 공적 등 재난 현장과... 최고 포상금인 2000만원 지급 대상으로는 소방청의 '국가화재 빅데이터 추적으로 불법 혼…
+- ['불법 혼합냉매 때문에 에어컨 화재' 규명…소방청 2천만원 포상](https://www.yna.co.kr/view/AKR20261130051600530?input=1195m) — **연합뉴스** · 11-30 12:00
+  - 최고 포상금인 2천만원은 불법 혼합냉매로 인한 에어컨 화재 원인을 최초로 규명한 소방청 사례에 돌아갔다. 소방청은 국가화재정보시스템에 등록된 에어컨 화재 1천524건을 전수 분석해 냉매 관련 화재…
+- [에어컨 불법 냉매 화재 원인 밝혀낸 소방청…포상금 2000만원](https://www.news1.kr/local/moi/6369775) — **뉴스1** · 11-30 12:00
+  - 에어컨 화재 1524건을 전수 분석해 불법 혼합냉매의 발화 원인을 밝혀낸 소방청 사례가 올해 하반기 소방... 최고 포상금인 2000만 원은 불법 혼합냉매로 인한 에어컨 화재 원인을 최초로 규명한…
 - [\[KHARN칸\] 자연냉매 히트펌프 보급 핵심기술 공유](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBYVZHdEJGYng2U0o1Uk5LdXVuWTdnNW1PZDNsZk1KejNzclVleHl2MVZKTUMwc2ZjYnRzZk5IQk5MWHU1bEJGTnJPZERHZzFQbzhDOUh3?oc=5) — **kharn.kr** · 11-29 23:51
 
 ## 지난 클리핑
