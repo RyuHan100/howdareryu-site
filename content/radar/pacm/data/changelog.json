@@ -78,5 +78,45 @@
       ],
       "reductions": 238748
     }
+  },
+  {
+    "date": "2026-12-01",
+    "event": "added",
+    "key": "PA:9960",
+    "record": {
+      "type": "PA",
+      "ref": "9960",
+      "registered": "2014-05-19",
+      "title": "5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.",
+      "url": "https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61",
+      "host_parties": [
+        "Kenya"
+      ],
+      "other_parties": [],
+      "methodologies": [
+        "AMS-I.D. ver. 17"
+      ],
+      "reductions": 9941
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "event": "added",
+    "key": "PA:9861",
+    "record": {
+      "type": "PA",
+      "ref": "9861",
+      "registered": "2014-01-30",
+      "title": "Semangka Hydro Electric Power Project",
+      "url": "https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79",
+      "host_parties": [
+        "Indonesia"
+      ],
+      "other_parties": [],
+      "methodologies": [
+        "ACM0002 ver. 13"
+      ],
+      "reductions": 207158
+    }
   }
 ]

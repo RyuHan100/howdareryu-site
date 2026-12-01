@@ -2,14 +2,16 @@
 title: PACM
 description: UNFCCC CDM → Article 6.4 (PACM) 전환·등록 승인 활동 목록. 매일 자동 갱신, 최근 30일 변경 하이라이트.
 tags: [PACM, Article6.4, CDM, 탄소시장, 모니터링]
-date: 2026-11-30
-modified: 2026-11-30T09:00+09:00
+date: 2026-12-01
+modified: 2026-12-01T17:30+09:00
 ---
 
 > 출처: [UNFCCC CDM — Activities transitioned to A6.4](https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html) · [UNFCCC 전환 안내](https://unfccc.int/process-and-meetings/the-paris-agreement/paris-agreement-crediting-mechanism/CDM_transition)  
-> 마지막 확인: **2026-11-30 09:00 KST** · 마지막 변경: **2026-11-11** · 총 **40건** (PoA 15 · PA 25) · 연간 추정 감축량 합계 **15,041,973 tCO₂e**
+> 마지막 확인: **2026-12-01 17:30 KST** · 마지막 변경: **2026-12-01** · 총 **42건** (PoA 15 · PA 27) · 연간 추정 감축량 합계 **15,259,072 tCO₂e**
 
-> [!success]+ 최근 30일 내 변경 1건 (신규 1 · 삭제 0 · 수정 0)
+> [!success]+ 최근 30일 내 변경 3건 (신규 3 · 삭제 0 · 수정 0)
+> - **2026-12-01** 🆕 신규 전환 승인 — [PA 9960] [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) (Kenya)
+> - **2026-12-01** 🆕 신규 전환 승인 — [PA 9861] [Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79) (Indonesia)
 > - **2026-11-11** 🆕 신규 전환 승인 — [PA 10690] [102 MW Gulpur Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1630489946.47) (Pakistan)
 
 ## PoA (프로그램 활동) — Article 6.4 전환·등록
@@ -49,6 +51,8 @@ modified: 2026-11-30T09:00+09:00
 | 10345 | 2017-02-07 | [Institutional Improved Cook Stoves for Schools and Institutions in Uganda](https://cdm.unfccc.int/Projects/gotoProj?id=CarbonCheck_Cert1486462226.32) | Uganda | - | AMS-II.G. ver. 8 | 31,286 | 기준선 |
 | 10330 | 2016-10-28 | [Fauji Cement Company Limited Waste Heat Recovery Project](https://cdm.unfccc.int/Projects/gotoProj?id=KBS_Cert1476851159.75) | Pakistan | Germany | AMS-III.Q. ver. 6 | 28,648 | 기준선 |
 | 10077 | 2015-03-17 | [Reducing Gas Leakages within the Titas Gas Distribution Network in Bangladesh](https://cdm.unfccc.int/Projects/gotoProj?id=TUEV-RHEIN1418008670.0) | Bangladesh | Denmark | AM0023 ver. 4 | 4,378,506 | 기준선 |
+| 🆕 ==9960== | 2014-05-19 | ==[5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61)== | Kenya | - | AMS-I.D. ver. 17 | 9,941 | 2026-12-01 |
+| 🆕 ==9861== | 2014-01-30 | ==[Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79)== | Indonesia | - | ACM0002 ver. 13 | 207,158 | 2026-12-01 |
 | 7100 | 2013-01-23 | [Los Cocos II Wind Farm Project](https://cdm.unfccc.int/Projects/gotoProj?id=RWTUV1346067874.54) | Dominican Republic | - | ACM0002 ver. 12 | 112,489 | 기준선 |
 | 6560 | 2012-12-24 | [Patrind Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=KEMCO1340946734.9) | Pakistan | - | ACM0002 ver. 12 | 269,278 | 2026-09-22 |
 | 7093 | 2012-08-27 | [Los Cocos Wind Farm Project](https://cdm.unfccc.int/Projects/gotoProj?id=RWTUV1346059974.32) | Dominican Republic | - | ACM0002 ver. 12 | 54,183 | 기준선 |
@@ -66,6 +70,8 @@ modified: 2026-11-30T09:00+09:00
 
 | 일자 | 구분 | 유형 | Ref | 사업명 | 상세 |
 |---|---|---|---|---|---|
+| 2026-12-01 | 신규 | PA | 9960 | [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) |  |
+| 2026-12-01 | 신규 | PA | 9861 | [Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79) |  |
 | 2026-11-11 | 신규 | PA | 10690 | [102 MW Gulpur Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1630489946.47) |  |
 | 2026-10-13 | 신규 | PA | 10661 | [Methane capture project](https://cdm.unfccc.int/Projects/gotoProj?id=KBS_Cert1614228757.17) |  |
 | 2026-10-01 | 신규 | PA | 10660 | [Methane capture project](https://cdm.unfccc.int/Projects/gotoProj?id=KBS_Cert1614228532.23) |  |
