@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-01
-modified: 2026-12-01T18:50+09:00
+modified: 2026-12-01T19:08+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-01 18:50 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-01 19:08 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-01|12-01 클리핑]] — 기사 **235건** (국내 132 · 해외 103)
+> [!example] [[radar/news/2026/12-01|12-01 클리핑]] — 기사 **236건** (국내 132 · 해외 104)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -147,6 +147,7 @@ modified: 2026-12-01T18:50+09:00
 
 - [Bangladesh secures Tk784cr climate financing opportunities at COP31](https://news.google.com/rss/articles/CBMisAFBVV95cUxPa29yOTBmZ0ZCejE0Mm9RNjRwZHFHclRoZmxZNG80bEtwamtLdkNVM3NXUG1XRzdUVlRvalpXRWR0YnN6Ym9ZZi16SzFfX21Bci1waHRMVVNNZXV0WG1Ka0JKV2lqaUVidG5nN0xLT2h2VzRhWFRUdEw2NnhCVGIzT1haY3pQNkI5dHh3WXNkX0I2Y0hSMmtuenVVREZacUZjb2liZW4wcUh4akNjcjBWYQ?oc=5) — **Daily Sun** · 11-30 21:37
   - 관련 보도 2건: [dhakamagazine.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNEVjUTdKR0ZhZUgtN0ZpclZhSHo0MWV4NnZsNWdJZ0MyUFBHbEJFZFk4dS02OUY3cVhtT1c2cFVnVjRBZlJ5R3lhYURlVHJfbjZLNHlpYlhFajlOWF9RUnJnUU1RMnUyN2JCZUp4TlN5SER2R1lrMGhBclZycmh6VEMwV3hxUU1tVks1d1pkcGw1U2hPZUcwRnlPYnpiMFhKT2lreDYyOFBwNWw4VXdyU3c3R01PSlZhM2F0SU1QTjgzQ1dtVUFJ?oc=5), [The Country Today](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcDdnZU5qRzdRTk9DaU1leU9IMS1SOVVoTXhVNF9tbVEyNTE4MG53cUtxTjBGczRHOUtDaU91V3lCWUhWR0luVmZQbmtMUTBGbGU2Y1JPRUoydnkxR2ZBTGh1cy1OZFVmWllwVEdPU3RUN2JSVDFodnhEb0V0eUFCc2FMaVFwdm5tYVNGYVdySkNjWUZiZ3R3eHU2cDYxSERlSHhsMXRLRGpsaVgtMHVZQzlUMjhVbHdtQU45SkN3dTNWTW53YVAyMG1vVlczNnI5b0E?oc=5)
+- [Africa demands climate finance accountability ahead of COP32 – Zanetor](https://news.google.com/rss/articles/CBMieEFVX3lxTFBXQW83Zl9Zb2JSczZVZ2gxQUxDRHJ5TW9idmNVTnZYUmQyelFOM3FJS1VBZTQwLUJVN0plSlhKVFNuNHVWLUdCS1NUY29pYUF1SnR2UzNFa21MSW5UelRSc3E5REtGaTE4NGR3RTJXVmxNcUFTVmIteg?oc=5) — **GBC Ghana Online** · 12-01 19:01
 - [Bangladesh expects Tk 7.84bn in climate pledges by January, minister says](https://news.google.com/rss/articles/CBMiowFBVV95cUxOU0JXN25oaVFWOWI5RUc3cElkSGhRcnFpcTBnaUs4MmFZYUVKY3dGRlZxcjFxTU1VUGt4N0JkWnlVM2hKZGJmSXdPWGlGclN1eGFfS1ZhR2pRX0RsYkJiUTMwbVVldV80MmtFRG5tbXNsbUxIclZGUHhDcjdKT1BreXFXSlNoeGxsNThqNkZIN2dUVGs4eDJXYlVKZlB0cVJwZ3A0?oc=5) — **The Climate Watch** · 12-01 16:40
 - [Fossil fuel disputes and missing billions sink COP31 talks leaving global climate diplomacy stalled](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtX2VKWlhzUmpUcEV6cVdrczZ5YS1kQXNtQmZtTkpCM2FtY1VZa094bEIxWktIQlZwZnVLdF80NmlRUVhuYTlYLTM0ZkwxbGRDTDBiWkhMM1JNS2c2NHM4WlcyNkc?oc=5) — **prameyanews.com** · 12-01 15:59
 - [Kazakhstan plans investment elevator for climate projects – IGTIC (Interview)](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FT0lGVk80R01SQ19nWDVIWEJ5SFRTaldCR3lyOFczUFQtbXRUMzYwTjBvaUpDYmJqa19CZlRfM1VEdzE1dndrTXJIMVQ5VS11ZWFqTXVoUU5DcjdiRFZB?oc=5) — **Trend News Agency** · 12-01 13:00
@@ -157,7 +158,6 @@ modified: 2026-12-01T18:50+09:00
 - [Nature Food Study Warns Climate Commitments Threatening African Pastoralism Fail Mitigation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOcUpZQ190X2VNbnFKRTlSLWFsSEx6TTM3cDg3d1BYNHJoUTR3RGRFdFhnUE5CMHBNT1lMbzU1Q2tiLU5rVjBSSXpPSkJReFdGc2dVN003S0UyYllfd2V2WllWcG9UT2p0cGtxVFlubzltY096b2dlWTdzMjMxZDdramNZZmFMdWx1a3k1dVNOSkF3SENaT0x6QXNONHJmZDJCZVU5RnEyMEdmZWJrVXc?oc=5) — **CASRAI** · 11-30 22:58
 - [Beyond COP31: Positioning Somalia for the Global Climate Finance Opportunity](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE8yaWRVQk1yTlBTOXF6eWlJNmJLOFd2ZWFjMnZkb2s3NWREaHZSaklRS2xyNm51dnM1NVhiVHhQcGJMN3NocUt4T2wtNFR2M3RVVWJhTmE1M3dRVzFOeEVLenFRMU9IOFVjTk9kdVBEVXpZRGhpTFJ1R1ZsbTZZNHZqMTU5cUNpMjNqdnhNRUFNQnlQcG5keTE2OWpHTEx1R0hRbA?oc=5) — **Shabelle Media Network** · 11-30 21:22
 - [Reducing Waste and Emissions is the Key to Maintaining Earth's Sustainability](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVld1TmVBMkw1NFhkcl91TmpBVDJEMi1HVTU1cDU1dVl4Mzd3VDlsd09TUU1UM0pRamRPQVlFR0FubzkyTS1kcndWbENKbnp6QTh6cHplVjJCMVVPRlJEdS03SXRZMVQzZ2k0eUxjalhnSDFVY2lQdTZvb19SV2dtVk4wd1hvWjZFTjQ5aHVlUXVoTFpfcHVGU1M1NU9GU3c?oc=5) — **VOI.ID** · 11-30 19:25
-- [Sub-Saharan Africa’s energy CO₂ emissions to rise 13% by 2035 as oil overtakes coal, Fitch Solutions warns](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVXVzWlk0M0xnZmFHN2ZaYm9xS1R6VzVBVVlGX2IxZ2hJMVNDMGVHRjlIZkV2YlhrVGdtWEk5TVdzY01naVE4Z0gwMVphRWVJWEZTTDM5eUdMdlJmbnk0MERTNnJlYlc2M2hDY3l0c1lCb1RWaWd5YlBHdDVTRUF0cVVTTW5keGYxQjhHNzBob3U1TTd5YVlkSzdjVkxVQ1BsNUVuMmYtTkFDN1YwbEQtX0piYmJRUERnTlBrVE9ad2NDRFFEWWxRS2xqQmpjcm9RZmhheU5TdnJ5X19rZUwtSmhGUlhOUlk?oc=5) — **Africa Sustainability Matters** · 11-30 18:48
 
 ---
 
@@ -283,11 +283,11 @@ modified: 2026-12-01T18:50+09:00
   - 관련 보도 1건: [Renewable Watch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXNac2E2UFpIQXVWQ0RGUTF0U0FRYjRZNE5Vc0lHLWRINWFKZDNFRVJHcF8tUmtCcFZtb0dxTGN4ZW5ILUNHWjdhcGJNWUgyVDlBRmNMOEt2SjJNandReEl4ZklIYXFYSzUzU0h6c1BUNU9CcFhqcGwycHY3dDJha2ZQQ19FMHo1ZWRJM1NWZ3J1X1RobTdIRHRnX01TSFpkWktYMU95RzVQOVk?oc=5)
 - [ACME commissions 320.96 MWh BESS in Rajasthan](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVB4elZ6dVRLejh0YjkzNlRkNDU2NjJXcmc3S0lhZ2ZGNnVtZDBoZllhNmJpUDl3SzliQWM1X2J0S20yUzBkYXpxSUZZNG1zaVkzNmw1NU96N2dJSk1RU1NHTUdxaDAwYV9UQTBDLThlWk5qdjhGNHZGWU5DMWJTQnV0VXQwNWZoZzRBVQ?oc=5) — **Renewable Watch** · 11-30 16:28
   - 관련 보도 1건: [Chemical Industry Digest](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNUc2dE5nbVdBRlluQ24yaEt2VGg1Mlp1akZrcVBkcWZWb1JIV0h6TngyVTJmUm5mOUNJMVFiMENGNU5TVUk5LUJHUDBKcEg0Z3BoZGhvMHRaZW1STXE2NGR6NXVNTmZnNHQtT3N3WXA5dzIyUzVJLUUyUXFJSlJWV0w5UGIxR2Y3RkNzaEMzcWo5YVh3OXQtWDNleHY?oc=5)
+- [Huawei BESS gets TÜV SÜD's first L4 grid-forming certification and passes 80-hour sub-array fire test](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOUdlQUFXZnBiLTN2SlN5TzBHN2lyWHJtUmFDbUhBdENZQzlGTTkyUmxNcUwxelhHRWdfRzNKNzdxbWZqZjNZVHF1UHo5SmlUb09fNzl6LUhvZ3pGZjl4U2Q0NURVVWVMRXZEck5wanNKOEE2UlMwNENRZ0F0VUdjeDBUT1B3Q3U4ZDVNNG0yWERScWZvTlI4?oc=5) — **Energy-Storage.News** · 12-01 19:00
 - [EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHdVNEhfcUktZUhxQV9YTURGUWlzSEtDbE9lZTQ2MlNzS293dXA0RDF0R1RELXZLYU9GaFQtaXBQNFo2UTBvcEdNWElNQTJsLUNaa3lQcjE1aC0wck5pWnF4aGRGSERMWVZJcWowUk1XaE0xREVsU1ZDenVfWFhrRzFhTmEzM1BDQVV1VVNySHA5dlNwa0RkLUxWa1R1bmtpRkJPS0FUTkRoeXA2c0ozY25iMUxBN2s?oc=5) — **Energy-Storage.News** · 12-01 18:43
 - [European Energy taps Hybrid Greentech to manage Danish solar-BESS park](https://news.google.com/rss/articles/CBMirwFBVV95cUxNSW5oRnVybnpfbjN2LTJIT2xBeHJDQWxQdE1mLVNGdlQ4WG9yMjhmbUVqTnFLOEx2aTlZTl9fMmVMRU5Rc2NKNXdaa3EwTkNLdFhfd0JlSEVMaTZ3ZEFEbUtYcmI5dnZ6NFh5cmNOUzZXd0FDamI1YXJ0YXc4d2ExdGwtc1M2cVZCREU0QXFXQzhneDRIdm9QeE4wdDBjTWQ4YlBLOTlhQURtLXBXNmxZ?oc=5) — **Renewables Now** · 12-01 18:38
 - [Input sought on solar-BESS plan on state-designated land in Denmark](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNanRvMXdOTjdiMDF0ZndsdWlPeFE0Z3I0YXBHM2NGV1VGSTdkaEJKZ0dYNlNueWd6Q0pEbTRKT09hS0txUDJiU0ZKaUw3bndWVk10d0d0amZRZW9XRWtLZWpGVVBCVkxueXhtLTM5RUZTbzVVU05EM3AyekNyOVUtYUJPYXFzN3ZIeXQzbjFWcEl5MGI3azc2SzhGVnpMZl9zMGNsamw1d1JVVkU?oc=5) — **Renewables Now** · 12-01 18:36
 - [CIP reaches FID on 864 MW solar + 313 MW/1.5 GWh BESS project in Mexico](https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFhzdlRGOVp6a09PaV9kSU9HQzhFajRyaUVOWngxTERRRnpzN0RKb1ByNGtrMVppRk9FWExucV9XWXU5bkhYSVBCUnJ3WldLUjRmaG5MVjN5NTRXem90ZjZaNE91eWhYWU52WWJJRWhkcndleGl4ZndzWUNlNUpNdFZwZVNCel91Rm9obHpWRk8yRDhYWm9LVkkxbVNGejNTZzM2djBmMjhjS2pCdmlTVk9JeXprbjQyUXd3Z0FLNA?oc=5) — **Enerdata** · 12-01 18:06
-- [Readers sound off on more battery storage, parade performers and the job market](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzFNWGlMajZxX2JmeHEzRXZNTmoydEtXQXFQaEo4NUd3T1BrWG9NajJGWEhpeDZLWDl3YVBJcW1UUHRqRG83MXQ1WlctYlMyQTU3OWppM0JycWdxbVM4Yk9VQkJqV1YyTFZ1ckZneFRCNEJ1dEIwT0I1WmdlQkl5Smx2QkMyeUlLN3RHRFdYc3BMZXoyeGZBU0hzYmszQkNnUXY5alllY0NybWF2aE1YQkJqcmZNRl9GM2c?oc=5) — **New York Daily News** · 12-01 17:00
 
 ---
 
@@ -307,6 +307,7 @@ modified: 2026-12-01T18:50+09:00
   - 관련 보도 1건: [The PR 더피알](https://www.the-pr.co.kr/news/articleView.html?idxno=63570)
 - [\[프리즘\] 수출 1조 달러 시대, 세계 전력망 연결하는 경쟁력](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94SFoxcDYzeUh3ZVpTdnFPN2ZLblZyS3BfUS12SENoOWhtZXNvQk1vNVhaWFl2US1YOFdrOE9JTzA0eXQ5VUxBa3pYMkFrZ2tKbjNmelRkNi1Ea1VYZGoySEdn?oc=5) — **미주중앙일보** · 12-01 00:01
   - 관련 보도 1건: [중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaT2Y2VE1jY2R2OURhazZxRUQ0c25TWHMtZDRoUm41SWs3RDdabE1YOE1WZ2I0Q1pyU3c3SHptWllZRFl0NEQtZ202RGRCb2hlYmFZUG1n?oc=5)
+- [추자해상풍력, 사업자 연내 '재공모'...국가 전력망 연계](https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSFpkWFRGMXdDMFFoNHBWZXV3enZjaWlkVFNLQm8xaF9GT2x3ZklJTHQ3a1NIeEYzZnNlUVZuQ0VtdWhJRGdQcGkxX2tUa0o0SV9Ha0lRb3owNkZDZi00M0FKYUFHR3U5SUxqRg?oc=5) — **제주일보** · 12-01 19:00
 - [추자해상풍력 육지 송전 '제동'…한동훈 "대정부 소통 전면 점검해야"](https://www.gukjenews.com/news/articleView.html?idxno=3768416) — **www.gukjenews.com** · 12-01 18:44
   - 37GW의 핵심 후보물량 관리 ▲2035년 추자해상풍력 상업운전 추진 ▲육지 송전을 위한 국가 전력망 확충 등을 공식 요청했다. 그러나 김 장관은 지난 26일 「2035 제주 탄소중립 비전 선포식」…
 - [김구연 경남도의원 "햇빛소득마을 사업 착수 지연…전력망 부족 심각"](https://www.newspim.com/news/view/20261201001262) — **뉴스핌** · 12-01 18:23
@@ -319,8 +320,6 @@ modified: 2026-12-01T18:50+09:00
   - 국가 전력망 구축사업이다. 특히 동해안–신가평 구간은 대규모 전력을 안정적으로 전달하기 위한 핵심... 공사는 주요 전력설비에 대한 전기안전 검사를 지원하며 국가 전력망의 차질 없는 구축을 뒷받침하…
 - [북미 전력망 교체에 AI 데이터센터까지…산일전기·LS ELECTRIC '화력 폭발...](https://www.pinpointnews.co.kr/news/articleView.html?idxno=510052) — **핀포인트뉴스** · 12-01 15:34
   - 글로벌 전력망 교체 수요와 인공지능(AI) 데이터센터 확장에 따른 전력 인프라 투자 확대 기대감이... 이날 강세는 북미와 유럽을 중심으로 노후 전력망 교체 투자가 확대되는 가운데 AI 데이터센터와…
-- [두 차례 유찰된 추자해상풍력 연내 재공모…제주도, 육지 송전 추진](https://www.news1.kr/local/jeju/6372007) — **뉴스1** · 12-01 14:34
-  - 정부가 추자해상풍력 개발에 신중한 입장을 밝힌 가운데 제주도는 육지 전력망에 직접 연결하는 방식으로... 당시 추자해상풍력에서 생산한 전기를 제주 본섬 전력망에 연결해야 하는 조건과 연간 1300억…
 
 ---
 
@@ -392,12 +391,12 @@ modified: 2026-12-01T18:50+09:00
 - [\[철도 에너지 전환, 현장에서 길을 찾다\] ⑦·끝 “전철화 넘어 재생전력 확대로…전력 조달·열차 운행 함께 바꿔야”](https://news.google.com/rss/articles/CBMicEFVX3lxTE1faGFoTjJIX1kyVnJzWVd1NV9RSVRydEg5U2h1TldqNzRkaVk2NEVUcFNkYjBzTzVJbjBlY0p4d1FuS191U1J0QU5ON2U4dWtQTU9UNmFISlgxT08yVHl6MnBkQWlYLVFhdXpZRlotWVXSAXBBVV95cUxNX2hhaE4ySF9ZMlZyc1lXdTVfUUlUcnRIOVNodU5Xajc0ZGlZNjRFVHBTZGIwc081SW4wZWNKeHdRbktfdVNSdEFOTjdlOHVrUE1PVDZhSEpYMU9PMlR5ejJwZEFpWC1RYXV6WUZaLVlV?oc=5) — **전기신문** · 11-30 21:26
 - [밀도 트랜스미터 시장 2035년 전망: 디지털화와 에너지 전환이 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkgwU0JhYUVaZktLSGVrdlFoTUplaGdsM08xRk1JSTAtRlJ2YUpYZnlUSjdOLW1wanZydXJBaHZhQm5jeE1rX0MyQjNlTUJnQlYtU1B1ajlaX3dNbk5DSGpReEpZSUZlX25UZENQNXBDXzl4SDV5N0N4RUZPVml4WEhGcHN6Ym5zbXNFV0J2XzRLQm9JektkbHRXVThvTjhzOVAyYjZpbHFtOS1ZWVNhQTVsZFJqbHpMZFBNMFJGcXhINFpIQ1c1eHRtOUhfUQ?oc=5) — **IndexBox** · 11-30 21:11
 
-### 해외 · 17건
+### 해외 · 18건
 
 - [World Youth Energy Tour 2026: Young Delegates Explore Island Energy Transition](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZVA2YUtTVVlyZEhPdDByaENlRkRINk9kUkJxSDlYME9NTGk0Zy1xczQ5UURVT2w5di1jYmxHMU5oa0FBSnFmRVBCbXhmTENwX1VuNkZIOXZwaWtpVjVWUG9fejhmQjRvaWc2YVA0WFVWNEFJY3pzT25xME5RZ1FGYm1DeEJ2NGtOcGFmVzFTaElBczJLN1lnS1ZOV0VGZmpuSENTOGExUUpkei13Z2w4SElCcjJSVEVxRWZmZHBwa2xuOGYzZDRVVQ?oc=5) — **巴士的報** · 11-30 19:08
   - 관련 보도 3건: [PR Newswire](https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1EtaVlCMXMydUNXb2dRWnpPU2s0S3NGVmNTYm5OeERENXpXa2k1Zkd2MTI4b0FXTnBuNmYtTkpsNWxxZ0RSMFBoQjBjQWxENjgyWFVTdmFNdEFzQ0VXUmRRbnVKdGpSQlZPR1U4QmlTdVBCY1JSckN2NXBIY3ZHaDc0MWJXOVJDU0RRMEM1ek91ZmtwMzJNX0Z0VmJyLTJkYXk0aUlPbmhRTDJLeVFWOFpBU3I3TEstVnhUTjhNdDU5VXhLcmsyTGpwS09JZk9sUnZXNA?oc=5), [The Manila Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa0pDdVc0Y2ZudUNCdU43TFVWNXFYd0xCV29hREJYNEZacnplNHR6WGk3VkJGUUZybUgtT0pxUGZHdXdCSVFaWWVUZENuWHFrZVZKQkFGWU9zYWxVTkRYXzVzeGJwek9TeVVSXzNUMEI3T2pmTFJVREx6b1h0bG1YQ2RPNmVSNjhSM0pITGtvYnQ1cEpzU1k1WlNwNXJHYmFONlBHOWt4bk16cEFXNWQwLWlmZmltT3B4MGdzVHduckRHcF81T3pUb3dMQnpQTGVnbmNpRUI1cVI0S2xDQTFVUjhrZnVmRmRN0gHoAUFVX3lxTE5rSkN1VzRjZm51Q0J1TjdMVVY1cVh3TEJXb2FEQlg0RlpyemU0dHpYaTdWQkZRRnJtSC1PSnFQZkd1d0JJUVpZZVRkQ25YcWtlVkpCQUZZT3NhbFVORFhfNXN4YnB6T1N5VVJfM1QwQjdPamZMUlVETHpvWHRsbVhDZE82ZVI2OFIzSkhMa29idDVwSnNTWTVaU3A1ckdiYU42UEc5a3huTXpwQVc1ZDAtaWZmaW1PcHgwZ3NUd25yREdwXzVPelRvd0xCelBMZWduY2lFQjVxUjRLbENBMVVSOGtmdWZGZE0?oc=5), [Construction & Property News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1BlRmoxRWt4XzBRTE5mS29ZWVFoNEVHUTRIRVhjRkxWaUlFWjQtNnVnVWw1UUwyUkR4VkMzRWZmZDBuZ2syekJFNHZzbEFYMnRiZWQ0V21sUEpxRENRSk9YbnpSOXB2aGh5NUxUdDlBYWZZTkZYSUlFNk5QYVlmcUdtUnVkX05HTk00?oc=5)
 - [Energy Transition](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ucTduTmVBU1MxRkFsRldLQ21paHdud3hxZGtMOUZYaU5jVXh6Q0MybS1JSUpXdGhXVE1kQ1d5VFBOUHVaWE9OQW11bkNPYjFNLVBUU2dPSzl5dHFKcnBKb0lTbkh2ZE5vM2RPaTVuUm5UNzA5SkE?oc=5) — **New Age BD** · 11-30 03:00
-  - 관련 보도 1건: [The Fiji Times](https://news.google.com/rss/articles/CBMickFVX3lxTE5VME5QVnZfNnhJMENuX29PeFBlcEppNndZRVFrM0NROVZ3MEdzV0dqUTNGQ1I0SmFyeTFrTVJEa2x1ZUE1MmhZaUZSRmdFdnhXVkdtRjQ0M2U4X3AtaHE1bWR3T2RxZ19ibWxPZjJCNEZHdw?oc=5)
+  - 관련 보도 2건: [The Fiji Times](https://news.google.com/rss/articles/CBMickFVX3lxTE5VME5QVnZfNnhJMENuX29PeFBlcEppNndZRVFrM0NROVZ3MEdzV0dqUTNGQ1I0SmFyeTFrTVJEa2x1ZUE1MmhZaUZSRmdFdnhXVkdtRjQ0M2U4X3AtaHE1bWR3T2RxZ19ibWxPZjJCNEZHdw?oc=5), [Petromindo](https://news.google.com/rss/articles/CBMiigFBVV95cUxQT21SRHA1VkVvOHFYbUVsY1R1ODM5aTQ3UmZnUEdrb1BUUmNqeFFySGFVb0drSFZBUV95bG10WlpYQkJ1TGVpRTBNVmRUVERIZXBsak9Vd2FqaFdudVVhV1lqbU1QcmNXaDVwZ1JUOTFURGk3emJybzlxOW5scTJ4emRBZXlxTXRQUlE?oc=5)
 - [ADB approves \$500 million for Indonesia's energy transition](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHRPQ2FMVUMwYXhwZk1uU0FsbG9rMGNSRnJnMms2LUQyVkNJWlpiLXI5WjBaYXpCb3ZMV2hyUzlvdFBSTmlnak1kc0dwbHZFS1hiZmxXS0ttUlFFWW45cmxtY1p5UnNQRldxVHRCUEI3cFF0MWdxVGktR2FPaENZUmpCSS15WHpqUEo4MjFaZUczS0pBSm0wYi1nQzY1QQ?oc=5) — **Renewable Watch** · 11-30 16:16
   - 관련 보도 1건: [Solarbytes](https://news.google.com/rss/articles/CBMingFBVV95cUxQRktBR3hheXo2Rl90d0VrM2tIYm1XSjRtTmx0c0IwSFRZRVllMEdxYlU3SnhFaGNxeTNlRHI1YTZKelZrcEtzUG5kNGpsQUw3OE5jay1JMDZjVV9yelY4MWF5R1pOX3VsckFyYjM3ZHpxb3lRTENoWW82bjhnYTkxVzM4VEZlOTMtazBFNnpXRkxjWTVlbVNwd1lMU2txUQ?oc=5)
 - [The Netherlands underinvests €18 billion in energy transition](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEkyUVp1WGgzXzI4eC1YSFVSTEl3VlZaa3ZMenNQYTlsRzFOZ1dNWlU1c014MGFtcFp4UFFrMmNYTVE5RDJULWJEQWdCalhUcE9rMDVRVEpRcEZMODAwU2NEYzIxNjNtb2xIdVYwU0d2WkM0Ymp2bnlOVmdhcTlzNERUcGpPcTVMeVc5UTdNZGw?oc=5) — **IO+** · 12-01 18:46
