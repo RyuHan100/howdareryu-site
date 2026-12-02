@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-03
-modified: 2026-12-03T01:42+09:00
+modified: 2026-12-03T01:58+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-03 01:42 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-03 01:58 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-03|12-03 클리핑]] — 기사 **238건** (국내 156 · 해외 82)
+> [!example] [[radar/news/2026/12-03|12-03 클리핑]] — 기사 **245건** (국내 156 · 해외 89)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -91,8 +91,9 @@ modified: 2026-12-03T01:42+09:00
   - 특히 30여 년간 쌓은 매립장 운영 경험을 중미에 적용하는 사례로 파나마 세로파타곤 매립장 온실가스 국제감축사업을 소개했다. 이 사업은 현지 매립장에서 발생하는 가스를 포집해 소각하거나 발전에 활용…
 - [위성영상·AI기반 디지털 MRV로 산림국제감축사업 신뢰도 높인다 - 국립산림과학원, REDD+ 국제감축사업 품질 고도화 방안 세미나 개최](https://news.google.com/rss/articles/CBMigwFBVV95cUxPQm1YSXJwWi12aUZtQkIyLXFHektOSE9nbE5SaU1iTFRKc0tOR1ZULUF4cWh4b3pwZ1dDZmRtMzRtUThxZU9xbVZ0eDBhVzBtend3VEY5SFVSbnhkNHJYcm52dENiZ2dvbTFFejhPa04xRm9SX3IyMEZxQkJ5QzgxNkM0cw?oc=5) — **서울Pn** · 12-02 07:27
 
-### 해외 · 3건
+### 해외 · 4건
 
+- [BNEF Warns Carbon Credit Prices May Stay Below \$30 as Oversupply Persists](https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1EzZmcwM1VnZVJyYjNJWEZIU3liVl8tX1l6X1BubUJhUk1vMk1TOVVhMXpjNDNGSmdPeTVLbkdOSjNPWDJIdHVxdnNEMElEUXNRMU90RnFmZ3FqQUJaUXJKMjBTdHNZNG90dU8wY3o0VmVQNUhHSzBRQUd5VUhXT0hSVEt1c3pua0wwLQ?oc=5) — **CarbonCredits.com** · 12-03 01:40 · 자발적 탄소시장 / VCM
 - [Kazakhstan Opens Door to International Carbon Credit Trading](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdDlzT1dHRzZQUV8zSU5HN1hkbmNIMVpoRjJFQTlKOXNXUUtjZThDNERZWTY1dzgyajJPNG5CUHZMRXBEdmxHMzluNEw4ZElVel92RzV5bEZaYS0xSnFoYlRYOV9aR0FreWIzUGVHanoxaVplU0kza1ppZXliQzB0clQzc01VUmo0bi1FMURIQ3hNZy1oTGJ5eg?oc=5) — **The Astana Times** · 12-02 20:24
 - [Singapore to launch request for proposal to buy carbon offsets](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcnhsdy1INjJ4MlljRXRZbDNCeHZnT2JBblV1N1Nody1TRzFxNXI3ZmUtQkFIbWRsa3JLb1R6T3NmQy1oVWdxdGR4STk1TUMycFdQeThodnlYdWVDZzFiQVpwWXpvSVU0c3l6MWFVNmJSR3hjN1c0bFU1Zk03YWxvQWg1V0RhdC0tYVRDUmZFcFFsY2x4OTZzSVc2TUI1WmZrWTBCbXl4am5MQQ?oc=5) — **Singapore Economic Development Board (EDB)** · 12-02 16:19 · 자발적 탄소시장 / VCM
 - [Discussion held on attracting carbon financing for projects to reduce air pollution in the capital](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKYzdGY2QtdFUxX3JfV1k4ZGVjdWpKcFdid0NCRElWSFg2ZGhUNHVsQXo1VEZrZ2h6WURoRmtabmM3aGpMVURkc2hfdGFKd1VISFZqZ0FUaXNmVFA0ak5N?oc=5) — **DNN.mn** · 12-01 16:20
@@ -108,6 +109,7 @@ modified: 2026-12-03T01:42+09:00
   - 관련 보도 1건: [경기일보](https://www.kyeonggi.com/article/20261202580301)
 - [탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94MTJCOG14dWlWT2xYbVNQM3VNLW9YTkZpS0lFb201cWhRNldwdEttRWg5bWFqX182MFpORGp4RWR6c2diRl90Tl93c2hSQmhxM3N3UGxVN05WckpnU1h0YzdJamM?oc=5) — **기후에너지경제** · 12-02 21:53
 - [기후부, CCUS·CDR 감축실적 배출권거래제 외부사업서 인정…광물탄산화·바이오차 등 4건 신규 등록](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ycUFLV1E1Wkt6VkFQcjR4dEQ5eG5MZmctQ3BUNzE4ZDBueXNfZGdUUllkUTQ5b3BGMkZzTTlBUEFVN1BvZ0x6a2V1SGJVY09vUVBkZHJHTVZqUVdLODlJ?oc=5) — **kjtimes** · 12-02 20:18
+- [탄소포집 실적 배출권으로 판다…공공조달 단가·ESG 공시도 직격](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2Wm41c0Vuck1ENldXcmlDQzFrSUFwX1lxekRfTzh0QTk4SEhGQWYxeFVGbEpPYjZqNFRrY1pJdjhNWE5lQnhUSmI0Wm94RkNqWVNXQUxDSmZ3dHpwLVNMLTZ6RTN6TG9jbWtaeTRR?oc=5) — **조달경제신문** · 12-02 19:16
 - [탄소포집 배출권 실적 인정…AI 시대 화력발전 탄소감축 대안 부상](https://www.ekn.kr/web/view.php?key=20261202028167819) — **에너지경제신문** · 12-02 18:28 · AI 온실가스
   - 탄소 포집·활용·저장(CCUS) 기술을 통해 줄인 온실가스가 배출권거래제에서 감축실적으로 인정된다. 인공지능(AI) 산업의 전력수요 급증으로 화석연료 발전의 필요성이 커지면서 CCUS가 안정적인 전…
 - [갯벌에 저장한 탄소도 배출권 시장으로… 포집·제거 실적 팔 수 있다](https://www.hani.co.kr/arti/society/environment/1290224.html) — **한겨레** · 12-02 17:34
@@ -124,16 +126,20 @@ modified: 2026-12-03T01:42+09:00
   - 정부는 탄소 감축 신기술에 대한 기업의 투자를 유도하는 동시에 배출권거래제 참여 기업의 감축 부담을 완화한다는 방침이다. 기후에너지환경부는 2일 제72차 배출량 인증위원회에 이 같은 내용의 '배출권…
 - [기후부, 배출권 시장안정화예비분 운영 설명회 개최](https://www.todayenergy.kr/news/articleView.html?idxno=306395) — **투데이에너지** · 12-02 15:16
   - 시장안정화예비분은 배출권거래제도를 운영하는 유럽연합, 미국(캘리포니아) 등에서 이미 시행 중인 제도로, 우리나라도 '제4차 배출권거래제 기본계획'(2024년)과 '제4차 계획기간 국가 배출권 할당계…
-- [태국은행, 탄소배출권 토큰화 개념검증 결과 공개](https://news.google.com/rss/articles/CBMiYEFVX3lxTE02bnEzRTZGaUF1ZG5xRnczNWhLRC1aMDl5a2RUcjNzZHdTUTRBRW1FcE5PaktFa3V0RTV1VWt6M2Vjc05lRHJMclJQdkQtb1h3X2VNTm9tZUJmV1F3dzJHSdIBYEFVX3lxTE02bnEzRTZGaUF1ZG5xRnczNWhLRC1aMDl5a2RUcjNzZHdTUTRBRW1FcE5PaktFa3V0RTV1VWt6M2Vjc05lRHJMclJQdkQtb1h3X2VNTm9tZUJmV1F3dzJHSQ?oc=5) — **토큰포스트** · 12-02 13:37
 
-### 해외 · 6건
+### 해외 · 11건
 
 - [EU court limits Brussels’ authority over industrial carbon allowances](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEJ0NWd0TVZvelN0X1dzOUpDa1lGQVQ5TjI1Qjg0ZTRXOVM5bl9qZ2JBNy1EM1VmMV8wVFlTN3dCQnZfSU5OYjA3TFRxdjdndVZ5Z1A5aTFuQjhQV1lTMmFhVVhySmdOeFI3dV9KTlFCZTJRTDZFRnYwSXRTMl9XeGY0VXgxSGdtMDNBOU9jcnhodTdGeFg1RmZYbE5wOW1GWng0dE5RYw?oc=5) — **Euronews.com** · 12-03 00:00
 - [EU emissions allowance price rises to a record high of more than 70 euros per tonne](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcHY2MXlTOXRfanlicl9ZQkZVRndlOE1GQnhZUzRlQlVjMjJzdzFCMW03WFhPR3VacDdPMS1zSGtndTFfX2g3ZFVkcEg3bTQzcU14Y1NvZENjclJCaHdZbG1wcFU4dVo0UnBWRTZrMVhMbWdOVjg5cHFIcWtvS0J1Wl9PWXF6ZWFqcHJXVnFvalB5MWNGWHFhRnNvSjVscjB3bThiTnBWX2d3cFlkd3ZIUVZva0c3TW00aFk2ZVYzbTQ?oc=5) — **oEnergetice.cz** · 12-02 21:14
+- [EU agrees to extend carbon border mechanism to 417 downstream goods](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObHE3NDJlSlNjT1BkellmSkpuQTBDY0o3ZGI5NlQzRVZ3Nk42RWEzX3Ezei1QbWNKektod01yTzBFQnFtZ1pyZ2hxWHpKS3FmcVBuVEhwbXlYTzVhRzZOb3JfZUxyX0VhRENCTUU4WG5UdVNNZGNGcXBWbnlTbjJTYjRaalJZeEpndFozSXJBbWpjUTJvS2pLTmdyaExtdDFtLWRvTkFHQXZSVWRIQ0wyb1d1OHAza1FOTndHQm5LLVBrTmYwSWFGbUJ6RGNGU3Q2elo4TXk5Z0EwS0EzeUI2MjZTZG9OMTJ5RVRtWV9OTlpBQWpM?oc=5) — **Fibre2Fashion** · 12-02 20:36
+- [Heating and transport allowances remain in Czechia: households could pay thousands more](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUTZGSkZ2R1VfaE5Xa2JmOXZKT1Y5S3dBUk1QVWlBYWNfbmFnbnlvUDhJTTlEcTd2MVdUZFNpV09UenhQNVFadkdpVDRMeTVaT0pHeTJHZXozaXVocWtEUm1zbWdHaWxWX2RKQXB5WkVOMGRKbkJIVVZVQU5lUlZkS1F6Z2JCd2xZQVI1OTRlNzl3cF9BbTRGaDJiSTlnYjI1WkpaX0RoeWtRanQ0eEc5ek5xRWcxZmRZbXh1QVpVSVVmbEM1?oc=5) — **oEnergetice.cz** · 12-02 18:41
 - [Emissions trading system in Ukraine should be introduced in stages – Bondarenko](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUl3S19aMnpPbVQ0QmF4d2RhTXkzYjVKMG1vZEc1QzZfa1Q5Rk0zekRfUlhQNWhTNU1yaW51YXVucEJ5M3dkcUVCWHF3ckJKczQtanBzd3hOY0tVT0thcDVwZW1VdTc1dm40eXdDc3RROE9vV3h4LUFMNnkzTE9zVU8xZjBUSnZXQ1d4Nl9qSlFuN3Nnbk02TFQwTGo5cWVvcVJPSk5NQVRoNldwd3Y5LUl3?oc=5) — **ЭкоПолитика** · 12-02 17:25
 - [Carbon Capture and Storage Credits to Qualify Under Emissions Trading Scheme; Offset Project Scope Expanded](https://news.google.com/rss/articles/CBMiekFVX3lxTE1hLWF4Yy1WeWphOWZ6UWdzNzhndzg1WERCQkV0Q1U3XzJ5ZW5kSGdNRjVrYWJfT3VMMVV3ZWJURGZjQ2ViRlBiLWhVY1R6ZzQ3LVpEWFdSYkRndE9kMUp0VGRRVkhTZW9KaUdmSWdCemxZZVdMOVMxVHZn?oc=5) — **아시아경제** · 12-02 16:00
+- [Morocco raises transport costs and driver visa concerns with EU as carbon rules tighten Morocco](https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWh4NUdHSERpc1lDRzdWajBZSHd2NGNOYWpjVjFNVk0xSkhUVFR4Wi1PVi1XeFJiRUVKNkg2QWgySXhTSDR6WTdTU080VzVaT0NKWXJjamJUZVhwemdBU3VwTTk5dEp4TUNKUEhUMm1KcHlWeFBOM205bzVkcVlCQkE4b3FEamYwV25uTTljb0pIekxoYXd2d3J5N2FkUjV4Qjg2Qmt6Q0dwUC1ud3BjeTROSV9XMlllTHlYektic1YyN2t4X0RMMW5oZw?oc=5) — **HESPRESS English - Morocco News** · 12-02 08:43
 - [UK paper industry calls for decarbonisation funding in ETS link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQm1qenFpLWQwMXNEbVVXRUJqUWJlZkNuTjd2dFRzT2lQMVE2TEdraTJGVDlIeFNkQWlVRXY4eHk4WmdjNHF5LVktdXY0TGpWOUE1ZTlJVjRDc0o2ZEVHbUtYdXc2SVNnU3BhT1ZxU0loZXZNWkV0WU93TGRoSHpqNnhoU25CR0lZ?oc=5) — **Papnews** · 12-02 01:14
 - [10 EU States back Malta declaration on Emissions Trading Scheme](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmdDY0owNHlUVzlQOWxYLVNDLTBNX3VsSl9NeU5Qa25QWWVLLWJvSUtONEd3Y21wa3ZZeFNBNXhGYlR0djBCYVdaYjF3WjZ0SThFM0dYSndkby12dk1NOWJOMGxjNnIxV2RVd28xemxncUpuT2p6cW5zbkpzbkM4T1FSTUhXRnVWci1YbTU4SVI?oc=5) — **BusinessNow.mt** · 12-01 23:17
+- [UK DESNZ Consults on Expanding Emissions Trading Scheme to Maritime and Non-Pipeline CCS](https://news.google.com/rss/articles/CBMingFBVV95cUxOQU03ekxtOVE3SVREMUQ2VDMtV010a2owMGhvYVZBajF4UjRxLTU5cnFUclN4YjVLU20zZmpacXBWWG5TM3FQU002OFI0d0JJbXVTcWNLV3RaeGp1T1VZWDJjUTRGVThlNXpMT3dRT1hxNHVuS3JaMVA2anhRQl9RN0d4Qy1ZcE1ac1pCajN3UWQ1Z3RVR3BnYWRuUEJ1dw?oc=5) — **CASRAI** · 12-01 04:03
+- [UK ETS Consultation on International Maritime Emissions Expansion - News and Statistics](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd1ZmT0xfN0xGWnVscU5BM0RvZ1lWQ1Y2YjJfYWdzQXF4YloycHlReTJZRGppb1lBMlhaRzF4QlZRZUdhMm5kMDdvdmwtbkRWVU9US1h2TW1hQzBsYzVPdDBtckdkZ1V1OHVsTEJNNFctUU9FdkJ3OUhITDY1T0wwYVVhVDNpVkhUWElHYmdGZmgzQnFqN1A1aHRNM3IxMkhjNnNCSXMyaHd6Qi1KeDVRVUR1M0s1Y1pGREVEdENvUnhRM21kaWxhMQ?oc=5) — **IndexBox** · 12-01 02:33
 
 ---
 
@@ -398,15 +404,16 @@ modified: 2026-12-03T01:42+09:00
 - [\[여론광장\] 대전이 걷는 에너지 전환의 길](https://www.daejonilbo.com/news/articleView.html?idxno=2317826) — **대전일보** · 12-02 07:00
   - 52개국에서 온 전문가 등 3500여 명이 참석하여 엿새 동안 고효율 태양전지와 차세대 소재, 에너지 전환을 위한 연구와 산업 현장의 경험이 공유됐다. 대전이 세계의 기술 흐름을 확인하고 새로운 협…
 
-### 해외 · 15건
+### 해외 · 16건
 
 - [Energy Transition Minerals Ltd (ETMMF) Company Profile & Facts - Yahoo Finance](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwc3dDZk1va1hvNVdZT0ltZlJJX0lUN2V3U2ZtNVVIajZQc1I4Mk85dmZ5YnlIZk5WQ0VuVk54MWNORkwwYkJZUFctOEx1aUx3NXFHdnBueTBZVU9DbUE?oc=5) — **Yahoo! Finance Canada** · 12-01 05:40
   - 관련 보도 2건: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mTXBOMmdiUUl3X3JlV2hzM0Vzc2N1NDRpZGQ0NEthYmp6QzJvanliVnFXcndCT1RBLVhHeGRVOHZKZmh3LXIzd3kxT3BzMFM1SmtCa1ltNWZ0cE1XNGc?oc=5), [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lSWYwbHZkdFFTNHJqNF9LcU4tUjNfTmZBNWFoV29HeXhwZElmd3o5MVlHSk1uR1ZuZWl4RGlfVGEya3hSZUFWaVFBUnVLUC1TUUdrdDB2NGhRWGVaQjZB?oc=5)
+- [BnM wins Renewable Energy Award for energy transition projects in Mayo](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZdkttQjJUQ0IweWplMUNLODVtRTQ2eDI0MVdRd2tpTk0yd1M2TVVzYXliRjM0NTVTMks3LXI0X29aTENOOXVTaklCNXg1NDk2aG1aVkVuWXVBeDlhYXdLOVN2ZE5HOExyNHN5QkdhdzVmc3J6LXU5RTcyUQ?oc=5) — **The Mayo News** · 12-03 00:00
+  - 관련 보도 1건: [Ireland Live News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVQxTGl0RlJtbzkzLWRMNFI0Qkw0RTNUeWZsNFNGR3dJTl96cVh6dXd1cFZRTFE5dGwzVmpYSU1GQTR4QzNHNGNaWEhqRGh4dkRma3ZoNGg3QmduQzIzNWI3VndkcHkxQTNndEhwSExpcDVlN0VrTVF1bVZJSERhMUc0VU81UlRCbThnU3VR?oc=5)
 - [Nigeria must raise \$70bn locally to fund energy transition – FG](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTZYSHphb01ZUFZQNGhGM2tfYjlBbmxGaXRaMExlTUhlcV9fY2hWM1NZcnRCS09pS1dUcms4U1lTRW5Sd3VmZERiUlBuSWZDLUNhWjZLZURlOHE1UGhic3pjX29oRDVNQXkzVHUzaTBCdWNVbjhGSl9CVzljRUlVYnJBWGdXbU5G?oc=5) — **Punch Newspapers** · 12-02 05:17
   - 관련 보도 1건: [economicconfidential.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE51eVZiZ2ZZRnJZVU9iTDlMZVZfaXBYQnhWT0FERXRlN3I2aV9vN3MtS0d2TkxoMVZmbER3TlRYLS1OQjgzMUFPWnRIRjlTU1N2N1JIbG1UN3RrbUJzS3lHQmlSYjl3THRIVEJmYjJR?oc=5)
 - [Vijayawada Workshop To Chart Coal-to-Clean Energy Transition in AP](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbE9yYmdYNk9qUjlsc0pIc1JNTFJGaXJBWFdQUW53c3N0NFYtWkUyT0VUVTV4WWk2TUNzOUppT2tYTzY4aUIwQk9OX243dmdwZWxKZm9FN0VCb3BFZEdjZ1JkS05uR0FLS1B4WUo2ODVjdjNJSDFFc3ZEN3ZTWVNTREU3eTU1LUgtM2hGcTk2cXdCVFJvYWZITmdrZFpCV2lKUDJqOE0tM19sRHFaaFJuSGx5Q1pFMUpUakhZVEdVNkk5Qk9BcHhMTU9MUVBOTks1T0Fv0gHYAUFVX3lxTFBEc2RXOUpPX292LXYtV1VhcWhXRzZYUDUyNjRmOWFLcHhOdVhGR3NKZ3BGMjZoNXo2WnZmcnJZTTgwd19DaTZwaDNjWkVpRUhQWVcwOUFrSlh3ckhMQ1lRZ1ctQzNIeEtSOXRQVE9pS2Z6RV8wVVFmcVdxb2hZbVRVM2szdEdDWTQ0T0o2V1BGc0EyT21pQUFjcnJENHoyakg2bEVHQmp3X0ZWcHZFZG1OSzVnX2pOMDBMcDhWUmhCNDRnNG5wamhKd1dkQlltU1hrcnQweGhwSQ?oc=5) — **Deccan Chronicle** · 12-03 00:58
 - [Who Pays for India’s Just Energy Transition?](https://news.google.com/rss/articles/CBMihAFBVV95cUxORVZoa09MWjNONmM2QmRtcTI3RHUyWmxKSV9sS1U1UTJqYWZJZEtzODRJUXl2ZzB0TzVDYW9SLW5wU0pEUU5HQXpjMUdtNjhHWVU4ZGJyNVVnUW9aQ2tLMUk0YzROb200LXh6XzE3a1lkSGRlcTU5RmZxcnU3SHRMTzVNeDHSAYoBQVVfeXFMT3VTVlFhS3pEM0Q0OWhrc2xYUWFzRVZZdWVSN1hmVFlfci1uYjZhT3dWU2pPdG1UbjAybGJ4dkU2NzRtbTVyNTBPM1RHWVVDTjdhTlQxaXRzNTdFakFYRzFFT0tHQU5nT1FhczBldlktaGZ0VS1RR25mbUtrVWpQaEg1UUVqbGpJc0J3?oc=5) — **TheWire.in** · 12-03 00:58
-- [BnM wins Renewable Energy Award for energy transition projects in Mayo](https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZdkttQjJUQ0IweWplMUNLODVtRTQ2eDI0MVdRd2tpTk0yd1M2TVVzYXliRjM0NTVTMks3LXI0X29aTENOOXVTaklCNXg1NDk2aG1aVkVuWXVBeDlhYXdLOVN2ZE5HOExyNHN5QkdhdzVmc3J6LXU5RTcyUQ?oc=5) — **The Mayo News** · 12-03 00:00
 - [424 Capital Raises \$400 Million For Healthcare, Energy Transition, And Water Services Buyouts](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0dtZm95NG5MYWtUa1ZsaFhIVG80cEVvNU42YVJUQzdpUXBMZHpKdF9ua1R1eWhIYXFFdktlOXE4OVNfN2RtX0lsVDhnR2IxUzJKR215MGdjdzFscXhVRDhfSTU4SFR5c2R4WEdpUTkycUxiZVgwdHhZMl9QUzNIV1dyTHBKdkROemRSQTJrREVRV1RQdGJJRjlsRk9YYWpkM2F3RkZzNnh0RVJ6amJj?oc=5) — **Pulse 2.0** · 12-02 23:59
 - [COP31, MASE: Italy committed to a just climate transition, energy security and competitiveness](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMGlzWnlmcS1xQkJVOWJLdHJkYk5ldks4N3VGNW9hekRQcTJzcE1DclpLZ25QSXFTSjBxTkNUV3FORjJyR085b0hXUUxTM3VvOHpqbmtZN2w1SDNmMmo4bmFUMTh3NHFTMllLSldmU3hlakp3eVJzUVJDMzR1dDhWMVZLUXBWTUw0VF8tSWFHS1JTYUxSbE9NS1ZueDY1NTQtQ3ZOdnZqalBjamc3MkNwV0JCMHpBajVZRGdRUXRxWjM?oc=5) — **Ministero dell'Ambiente e della Sicurezza energetica** · 12-02 22:58
 - [Who Pays for Safe Heating in Uzbekistan’s Energy Transition?](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNV94a3Zld1FPbGJNYmJRcS1XNEtGT2M2WDFiQlUxQTg5eVloclA1aFBNWTdXV1FsZWIyc2tFSXdsUFpqenFtbWRRTjZ4bHRnTGhtZ1FDbWw5WkZ3Sld5MDF6WGktR3VKTmUwOXZMam1zc2NxUklSTG9LNUZzOXNkM2hPSjN1VGx2SWpjMjJLbVYxSi1PN3c?oc=5) — **The Diplomat – Asia-Pacific Current Affairs Magazine** · 12-02 22:57
