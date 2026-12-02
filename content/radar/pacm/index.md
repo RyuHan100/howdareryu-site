@@ -2,12 +2,12 @@
 title: PACM
 description: UNFCCC CDM → Article 6.4 (PACM) 전환·등록 승인 활동 목록. 매일 자동 갱신, 최근 30일 변경 하이라이트.
 tags: [PACM, Article6.4, CDM, 탄소시장, 모니터링]
-date: 2026-12-01
-modified: 2026-12-01T17:30+09:00
+date: 2026-12-03
+modified: 2026-12-03T00:03+09:00
 ---
 
 > 출처: [UNFCCC CDM — Activities transitioned to A6.4](https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html) · [UNFCCC 전환 안내](https://unfccc.int/process-and-meetings/the-paris-agreement/paris-agreement-crediting-mechanism/CDM_transition)  
-> 마지막 확인: **2026-12-01 17:30 KST** · 마지막 변경: **2026-12-01** · 총 **42건** (PoA 15 · PA 27) · 연간 추정 감축량 합계 **15,259,072 tCO₂e**
+> 마지막 확인: **2026-12-03 00:03 KST** · 마지막 변경: **2026-12-01** · 총 **42건** (PoA 15 · PA 27) · 연간 추정 감축량 합계 **15,259,072 tCO₂e**
 
 > [!success]+ 최근 30일 내 변경 3건 (신규 3 · 삭제 0 · 수정 0)
 > - **2026-12-01** 🆕 신규 전환 승인 — [PA 9960] [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) (Kenya)
