@@ -118,5 +118,30 @@
       ],
       "reductions": 207158
     }
+  },
+  {
+    "date": "2026-12-05",
+    "event": "added",
+    "key": "PoA:9626",
+    "record": {
+      "type": "PoA",
+      "ref": "9626",
+      "registered": "2013-11-21",
+      "title": "DelAgua Public Health Program in Eastern Africa",
+      "url": "https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX",
+      "host_parties": [
+        "Rwanda"
+      ],
+      "other_parties": [
+        "Republic of Korea",
+        "Sweden",
+        "Germany"
+      ],
+      "methodologies": [
+        "AMS-III.AV. ver. 4",
+        "AMS-II.G. ver. 7"
+      ],
+      "reductions": 67656
+    }
   }
 ]

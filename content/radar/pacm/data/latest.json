@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-04T04:28+09:00",
+  "fetched_at": "2026-12-05T09:52+09:00",
   "source": "https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html",
-  "count": 42,
+  "count": 43,
   "records": [
     {
       "type": "PoA",
@@ -218,6 +218,26 @@
         "AMS-II.G. ver. 5"
       ],
       "reductions": 105362
+    },
+    {
+      "type": "PoA",
+      "ref": "9626",
+      "registered": "2013-11-21",
+      "title": "DelAgua Public Health Program in Eastern Africa",
+      "url": "https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX",
+      "host_parties": [
+        "Rwanda"
+      ],
+      "other_parties": [
+        "Republic of Korea",
+        "Sweden",
+        "Germany"
+      ],
+      "methodologies": [
+        "AMS-III.AV. ver. 4",
+        "AMS-II.G. ver. 7"
+      ],
+      "reductions": 67656
     },
     {
       "type": "PoA",

@@ -2,14 +2,15 @@
 title: PACM
 description: UNFCCC CDM → Article 6.4 (PACM) 전환·등록 승인 활동 목록. 매일 자동 갱신, 최근 30일 변경 하이라이트.
 tags: [PACM, Article6.4, CDM, 탄소시장, 모니터링]
-date: 2026-12-04
-modified: 2026-12-04T04:28+09:00
+date: 2026-12-05
+modified: 2026-12-05T09:52+09:00
 ---
 
 > 출처: [UNFCCC CDM — Activities transitioned to A6.4](https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html) · [UNFCCC 전환 안내](https://unfccc.int/process-and-meetings/the-paris-agreement/paris-agreement-crediting-mechanism/CDM_transition)  
-> 마지막 확인: **2026-12-04 04:28 KST** · 마지막 변경: **2026-12-01** · 총 **42건** (PoA 15 · PA 27) · 연간 추정 감축량 합계 **15,259,072 tCO₂e**
+> 마지막 확인: **2026-12-05 09:52 KST** · 마지막 변경: **2026-12-05** · 총 **43건** (PoA 16 · PA 27) · 연간 추정 감축량 합계 **15,326,728 tCO₂e**
 
-> [!success]+ 최근 30일 내 변경 3건 (신규 3 · 삭제 0 · 수정 0)
+> [!success]+ 최근 30일 내 변경 4건 (신규 4 · 삭제 0 · 수정 0)
+> - **2026-12-05** 🆕 신규 전환 승인 — [PoA 9626] [DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX) (Rwanda)
 > - **2026-12-01** 🆕 신규 전환 승인 — [PA 9960] [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) (Kenya)
 > - **2026-12-01** 🆕 신규 전환 승인 — [PA 9861] [Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79) (Indonesia)
 > - **2026-11-11** 🆕 신규 전환 승인 — [PA 10690] [102 MW Gulpur Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1630489946.47) (Pakistan)
@@ -31,6 +32,7 @@ modified: 2026-12-04T04:28+09:00
 | 9902 | 2015-03-27 | [Promotion of the Improved Cooking Stove (ICS) – Nepal](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RINY1D5VQT8SBMKXEGLU049C62H7AZ) | Nepal | Sweden | AMS-II.G. ver. 6 | 33,770 | 기준선 |
 | 9956 | 2014-07-22 | [Up Energy Improved Cookstove Programme, Uganda](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=WRL90IO62SKX4BD5CYJT8E1HVZ7QUM) | Uganda | Republic of Korea, Sweden, Norway | AMS-II.G. ver. 5 | 44,874 | 기준선 |
 | 9941 | 2014-05-21 | [Programme of Activities for Local Improved Cookstoves in West Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=0L8XVMFJIRTNKHZG1D56QECSBW4PYU) | Mali, Benin | - | AMS-II.G. ver. 5 | 105,362 | 기준선 |
+| 🆕 ==9626== | 2013-11-21 | ==[DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX)== | Rwanda | Republic of Korea, Sweden, Germany | AMS-III.AV. ver. 4<br>AMS-II.G. ver. 7 | 67,656 | 2026-12-05 |
 | 9572 | 2013-01-31 | [Nepal Biogas Support Program-PoA](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=7BSCYZMH2U05TWXFJKELND18PRQ96O) | Nepal | Germany | AMS-I.E. ver. 4 | 61,510 | 기준선 |
 | 5962 | 2012-11-16 | [International water purification programme](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RG9OBX48DCT65YUZV03A7KELJ2SMFW) | Ethiopia, El Salvador, Chile, Egypt, Kenya, Gambia, Madagascar, Nicaragua, Mexico, South Africa, Uganda, Viet Nam, Iran (Islamic Republic of), Cambodia, Malawi | Switzerland | AMS-III.AV. ver. 5 | 6,254 | 기준선 |
 
@@ -70,6 +72,7 @@ modified: 2026-12-04T04:28+09:00
 
 | 일자 | 구분 | 유형 | Ref | 사업명 | 상세 |
 |---|---|---|---|---|---|
+| 2026-12-05 | 신규 | PoA | 9626 | [DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX) |  |
 | 2026-12-01 | 신규 | PA | 9960 | [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) |  |
 | 2026-12-01 | 신규 | PA | 9861 | [Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79) |  |
 | 2026-11-11 | 신규 | PA | 10690 | [102 MW Gulpur Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1630489946.47) |  |
