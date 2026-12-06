@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-06
-modified: 2026-12-06T10:47+09:00
+modified: 2026-12-06T11:13+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-06 10:47 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-06 11:13 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-06|12-06 클리핑]] — 기사 **92건** (국내 42 · 해외 50)
+> [!example] [[radar/news/2026/12-06|12-06 클리핑]] — 기사 **101건** (국내 47 · 해외 54)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -29,8 +29,9 @@ modified: 2026-12-06T10:47+09:00
 - [김성환 기후에너지환경부 장관이 16일(현지시간) 제31차 유엔기후변화협약 당사국총회(COP31)가 열리고 있는 튀르키예 안탈리아 엑스포 센터에서 탄소시장연합 고위급회의에 참석해 국가발언을 하고 있다. 사진 출처 : 기후부](https://news.google.com/rss/articles/CBMi5A1BVV95cUxQNklyWS1maWFJTlo3V2NwWnpPUXJxZDhwQWx4UzdrcnFjZHNZbDVQRXlIcmFhcHI3N0hNZWVnc2Z6ZGJiN202azlsZHA3YklJRERCb0ItSEt0ZzF2Ry1YR3pQZE1QZFdPZWlmQVczd2FfTHNJSEJkaGFaOExLMXVvdUFMLWM2dnJmYkhST0dSbThNd1FyM0F0THBMd1Q1Tzc4eDVzZjhIY0dlaXJwYzNiWlhKVjNISUNGSTFVX21wLWJMRWN6bERYWUdjWTgwSmloTDl4YzVHcTkwcVZnSHJDVEdJdlVvdDMtdU9VT2VFdXNPMFNIMndMcWhJMy0tNGtvcjNhVFBNSnhmUFEzdExCcGdQRDduakRqRy1lUXhZVFFKaWVBZm9HclNnZVEyZS13eGxXdmx1ZjZfQ2djQWNYNTRNWndkQ1VPXzk5RWR6UC1pSHpGbG5MQVpNQ0dTTlhMclhadXVfYkJpRVBZUGY2ZHlWemFTSzMyS2ZnMk84b3Fnbk1yU3FMcFpZdnU1YWdPdHNhQ0ZFVVU4SGdiUXhuTWlNeFdjMjRJVV9udXdENW1KQ3RqZm1rLXE4dDZfSnFkbV9pYm5QdE9xU1NWOGxNX3NLd2hkME9wU3NLR01tQjJMS1F4bWNTSUxQclRyUHRKLUFydTlhMy00ODBMRnhUT1dyN2NZT3duRVR2YlEtUGNUR1NEOGtWcXhTb04yenpsLVhtbjVoR0llQ3RoUHkzX0xqYXJpMGhmYW1wS0VLRUJXLXl5SUV1X1JaWThhcFktanBGSXVsLW9WQ0Z1MFUtei1ESzFWVlcyR1hVTm1yendGSVRnbmdnVllFZTRTSXNMYkxzWFUtT1kxS0Rjb2Fadk5WbjRfZDdiZ2tqOTdqNGlfcDNiWWhUNWRKSi10NGRTTG9Mb09oSk1Mc05xT2FiV0tnS3lid3BBa2NQTjhlVE9TRU56YXF6dllNbmxwb1M0NHMwTzZIQU04emtJdFJsaW9uOGxNOU9CVHNmM2c5OXlyMFZIYjRTV0JqSi1UakFIazRyRElJdUVidzdJRV9PX1IwMi1DNFB6VjhVZDFSaEVPbFZjYk1PbzRPNnBlUW1vemFjRnZ4SjhwMjR4SnRpay04a3BWTjh2aHZ3dEVSM2lrWkctQXl0WGQxYlNoQVVUY0VNdk1hUlBqUWRJNlhya0JUbjByb1dLTUJWSU9KZTNjd0hYdmVVenpmRzlBSFJCWUtfbTdrcGpEWlY2RGNyNVBDRnpabVgxOGF3ZmV4Vk95TFh4WDU1T2l1b2YxVWMyVGZUcnNNenoxYWN6cjB5bE9acE5KWDFMUExkT1NMc21feFl4T29Na191WkJZUDZEM1NaVmJDdzZSRjNMRFhyZEx4YkI3MEJvcVFNS2txWlVPNDVrbFdJVjZJc2VNWWgteERoY3NMSlBhUVozTGllZ1ZCRUhwOUpWcl9fZGd0V2hucW1zdmZLcTh0Nmt2NnlMd1RvaU0wS2JUS3V5SXJ4a0dfdTFibW9SRlNSOGh2Q3dGeGdURXJXMFdaUnRwME5id19CVGdSZmVycjFMM2xrZVVNSDF0d1RQX0Rta0s1YmZWNF9pM3pxZ1hnY0s0ekEzNGRxZFRLZE9KOUE0dU9scHh2bjZRM0VTaTZxQ2c5N1c3djFpbThuQVlZejZNUHRNdkJtVlN2WXpZY1hSLTQ3X0JuVjZiaUNVOUZHR2xjbkpVZWVmZFN6M1l0N3gxRzN3eDY0MnduZ1Z0a0UyaC1QUUVoZjhtUjZqMENDRUVDTGJIdjRURy1rVE1GNHFTcnZRQWtrVjlXMDJXS0xkODl2UFREZHJfOC0zMjIySmowc1JZU1BHemJtTmdFTC00dzBJX1JXU1ViNkZqTm9TTnhsUmVQWEFIdmRPSnVmNHNPYlRmVzRUS2hfNmVMcWxiNHBIdmlBWWNzTUhVal9taGU2OGl3Vi0tdUNIcG1RT3FsRUZfWWhLM3FVSEhmZk56dHZmaVpXb0lqN2kxb251NDNZUm51TzZoSkdjSmpTNTRSclFiYUlDVm1icWF1RV8wSmZsSXpvZmw2UmpiRzBoejNwTVhsZFZOMy0zTmVwbFVKVVRnM1lHQ21FQkNoS3U1S3NjaUg4ZEJWVnU5LUdrVWpSelFwaEhUUHFPRkdKTXpUY3RiRC1zLVdoR2k4LVliUGxnVm9uMV92VnVweUx0OUQxZlFMR2g1blUxUk5aQ2s4QmJ1WXppNGZlcXBMSkVFakp5dlpSZ2JSZ0hDRUIxTGdremE2Ml9fVDJLN3BoemRsZ3N2RERxRHFVSkxHMFVydFFhZVl6UHpCY0VfendzRXhGTzlJbHA?oc=5) — **전자신문** · 12-06 02:31
 - [딜로이트, EU 탄소시장 ‘자문·구매’ 모두 가능...이해충돌 논란](https://news.google.com/rss/articles/CBMiakFVX3lxTE1lSEtNYkUweWREMjNrQk5RU2lKMTYyb3VYWl94RmxCdU5CT09PWjY5eklRSTJLWHFkX0tkemdVVnZ2SldWVGxtQ2l5OXFQTE01VjRIOVQ2b3ltYWRmeDhQdGpIUktabGN4U3fSAW5BVV95cUxQX2FxOHdQaktSdm1VUW1uTHc3NlpZYnJIVE9HQldtVFlONDhXd0l0RHpTUVNtb2hEdHBRRGg5bGhoWUxkcTB3b2VPOU14Z1hTVHUzcXhYOHFQaW5waXhJbHVxV2RCWVJKTGNRZGlidw?oc=5) — **넷제로뉴스** · 12-05 19:45 · 자발적 탄소시장 / VCM
 
-### 해외 · 6건
+### 해외 · 7건
 
+- [Egypt, Global Green Growth Institute Explore Cooperation on Green Finance, Carbon Markets](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaF9tNEtSemFqSEQ1YnpsZUJqeERBNG81aGx2QTRENGxfOHdqSndMNzJvaGJEN0ViMGpJWHF3dWQwWjA3WGtpWmdNVWVzUU1QWWp2Y1JTek9EcFhIWTMycnpmbnZfN05MQ1JFdG9EUHB3b3Z6czQ1ZGUxV2gyVmZQblYzc010c0w4UTRkSDhpQUpOTnhwSEpjV1VMeGJJSjJCcmhIWDRSNA?oc=5) — **Sada Elbalad English** · 12-06 09:20
 - [Deloitte's dual role raises conflict-of-interest concerns in EU carbon market](https://news.google.com/rss/articles/CBMif0FVX3lxTE1iQVI3Y285eTN5cnYySjhwQTVMMzQ5dEpoRlNvZnlUN3pSRUVSejJPSkctU2tBZE1YNFhSWnhkS25qM3NsMklpNmhCc1k5MTN6eFVUcVF2NXBrN2IwU3puNXdHelotWDFXdHU5TXFUM3ZUczRyS3dDVW5TYWExblk?oc=5) — **NewsCord** · 12-06 04:16
 - [NetZero Signs Three Agreements to Develop Nature-Based Carbon Projects in Saudi Arabia](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LekpITlZjUDBSZFAxVUpWNy01aTE2NGpxaEFoMzU3VThpdFBSa205c2czRjZoSWZ6bGdveW9mXzFQeG1VXzNZYU1R?oc=5) — **وكالة الأنباء السعودية** · 12-05 22:31 · 자발적 탄소시장 / VCM
 - [Egypt, GGGI explore green investment, carbon markets cooperation](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVzE0VzRrRzl5enFGSGZsa3c2WWdKaWFweldpLUVBR3AzNHpZQmI5blh3T29lcTlBT21uTTVBZ21yczhyTno5NHR1M2JHVjg0bXR0SzRGdWx5R2hGZ1c4eG0zZmFwclJVZTVuNFo4aU1GWWh5RmZ1Q2l1U21MREpHZjFxUVdfYnk1MXlKVlJhd0FpYzJJeF9oTWxGZ0NPN3poU3N5OVJ3?oc=5) — **الهيئة العامة للاستعلامات** · 12-05 20:38
@@ -42,8 +43,10 @@ modified: 2026-12-06T10:47+09:00
 
 ## 국제감축 / Article 6
 
-### 국내 · 1건
+### 국내 · 2건
 
+- [\[특별기고\] COP31 Türkiye, Antalya (튀르키예 안탈리아)](http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925070) — **충남일보** · 12-06 10:50
+  - 폐막 후인 25일에는 우즈베키스탄 정부가 한국국제협력단(KOICA), GGGI와 파리협정 제6조의 이행을 지원하는 850만 달러 규모의 무상지원 사업 관련 문서에 서명했다. 이러한 정부 차원의 협력…
 - [산림분야 국제감축실적, 신뢰도를 어떻게 높일까?](https://news.google.com/rss/articles/CBMia0FVX3lxTFA0Qk5YVFJ0c2tJQl9sOVFBLWZYeXhYZzc0VGlKNG40Z2pfVEktSTFTclliN1JKVmYxT0tVZkhPb3ExRUVHVHFXNVdTcGp5ZV9SUm9HOXc0V0pLOFJKT0w2UG5WTnQtaG81cUxr?oc=5) — **부패방지뉴스** · 12-04 12:29
 
 ### 해외 · 5건
@@ -58,11 +61,11 @@ modified: 2026-12-06T10:47+09:00
 
 ## NDC
 
-### 국내 · 10건
+### 국내 · 11건
 
 - [HD건설기계, CDP 최고등급 2년 연속…기후변화 대응 상위 5%](https://www.etoday.co.kr/news/view/2657281) — **이투데이** · 12-06 09:22
   - 이투데이\=이수진 기자 \| 재생에너지 확대로 온실가스 배출량 감축 국내 사업장 비중 내년 40.3% 목표 HD건설기계가 글로벌 환경정보 평가인 CDP에서 2년 연속 최고등급을 받았다. 재생에너지 활용…
-  - 관련 보도 3건: [더팩트](https://news.tf.co.kr/read/economy/2397333.htm), [브릿지경제](https://www.viva100.com/article/20261206500145), [뉴스1](https://www.news1.kr/industry/general-industry/6377379)
+  - 관련 보도 4건: [더팩트](https://news.tf.co.kr/read/economy/2397333.htm), [브릿지경제](https://www.viva100.com/article/20261206500145), [뉴스1](https://www.news1.kr/industry/general-industry/6377379), [중앙이코노미뉴스](https://www.joongangenews.com/news/articleView.html?idxno=569167)
 - [친환경 선박은 선두, 도입은 꼴찌…'조선 강국' 대한민국의 착시\[기후로...](https://www.nocutnews.co.kr/news/6617579?utm_source=naver&utm_medium=article&utm_campaign=20261206102123) — **노컷뉴스** · 12-06 09:11
   - ◇ 윤지로\> 그래서 우리나라 연간 배출량이 7억 톤 가까이 된다거나 2030, 2035 온실가스 감축 목표 이런 거 있잖아요. 그런 데도 보면은 국제 해운에서 나오는 그런 배출량은 아예 빠져 있습니…
 - [\[단독\] 줄인다더니 오히려 늘었다…국회 온실가스 감축 들여다보니](https://news.tf.co.kr/read/ptoday/2397322.htm) — **더팩트** · 12-06 00:01
@@ -106,8 +109,10 @@ modified: 2026-12-06T10:47+09:00
 
 ## ESS
 
-### 국내 · 8건
+### 국내 · 9건
 
+- [배터리株 부진 속 ESS 수주株 ‘들썩’…커지는 전력저장 시장](https://www.edaily.co.kr/News/Read?newsId=01371046645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article) — **이데일리** · 12-06 11:10
+  - 전기차 캐즘(일시적 수요 정체) 장기화로 이차전지 업종의 투자심리가 위축된 가운데 에너지저장장치(ESS) 관련주들이 잇단 대형 수주를 동력으로 차별화된 주가 흐름을 보이고 있다. 인공지능(AI) 데…
 - [EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망](https://www.aitimes.com/news/articleView.html?idxno=218117) — **AI타임스** · 12-06 09:16
   - 유럽연합(EU)의 자금 지원 제한에 따라 인버터 공급업체를 변경하는 태양광과 에너지저장장치(ESS) 사업의 전체 시스템 비용이 최대 10% 상승할 수 있다는 분석이 나왔다. 지난해 유럽 인버터 출하…
 - [안산소방서, 에너지저장시설 화재 예방 현장안전지도 실시](https://www.shinailbo.co.kr/news/articleView.html?idxno=5091664) — **신아일보** · 12-06 09:12
@@ -143,16 +148,20 @@ modified: 2026-12-06T10:47+09:00
 
 ## 전력망
 
-### 국내 · 14건
+### 국내 · 16건
 
 - [호남 반도체산단 전력망 구축 본격화…설계·공사 입찰 잇따라](https://www.yna.co.kr/view/AKR20261204118600054?input=1195m) — **연합뉴스** · 12-06 08:41
   - 호남 반도체 산업단지에 필요한 전력 공급 기반 조성이 본격화했다. 용역 등 사전 절차가 차츰 이어지면서 내년 초 전력 공급 선로 건설이 시작될 것으로 관측된다. 6일 연합뉴스 취재를 종합하면 한국전…
   - 관련 보도 2건: [데일리바이트(DAILY BYTE)](https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0ZvZk9KYzRHd2FRblFaX20yQ1ZzS3FmRG9jOC02cE1XZ2Y4NmJxbGNTc01pWlJqdkF6N1dHTE83WWdSUHRXUEptdFRuc01DenZSYmtTV1hmeThjbzV2WjFhZ1FtNG9WSG9sSjdQTG9pdmZWZEREekFVc2RZSEpVSkVQSXVnU3N6V3J2TFV3RWtBYzZyQ0E?oc=5), [서울경제TV](https://www.sentv.co.kr/article/view/sentv202612060014)
 - [호남 반도체 클러스터 '속도전'…6.3GW 전력망 구축 본격화](http://www.4th.kr/news/articleView.html?idxno=2123526) — **포쓰저널** · 12-06 10:22
   - 지하 송전선로 설치와 향후 시설 유지·관리에 필요한 기반시설로 본격적인 전력망 구축의 첫 단계에... 전력망 구축과 함께 반도체 국가산단 부지를 조기에 확보하기 위한 입법 작업도 본격화할 전망이다.…
+  - 관련 보도 1건: [중앙이코노미뉴스](https://www.joongangenews.com/news/articleView.html?idxno=569168)
+- [\[리더십\] 정승일 SK이노베이션 총괄사장, 전기화 승부수…정유 넘어 'AI 전력망'으로](https://news.google.com/rss/articles/CBMidEFVX3lxTE1udEtRUm1pekVVTFhrc1J5b0Y1bnlOZm9Vck9WNFpFNXdLTC11RjRhOFZyX1dJaTVvLUphMHhjb05faUdUNml2ODhwOHBYZTI5YjJWcnRsM2JYa2pFN3EyWTZwTlZQejFWbWZ6V2VmLVZuN1JK?oc=5) — **파이낸셜포스트** · 12-06 07:00
+  - 관련 보도 1건: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAzemlqd3FOYmpkUlJRbWRlUV9qX2lkcWd5cGs5TWkxcXY5ajRjYkI4SWlMM21HTXYxVWVDM0JQYVVUc2h6YkQzc1Izd3lMeHh5UXlsWm5nZVNTTHhMNTVyeWdFZWZwMkpaVUw5WkVSeXY?oc=5)
+- [경남도, 주민 태양광 전력망 우선접속에 햇빛소득마을 조성 속도](https://www.yna.co.kr/view/AKR20261206022100052?input=1195m) — **연합뉴스** · 12-06 11:05
+  - 사업의 전력망 우선 접속 제도 시행에 맞춰 햇빛소득마을 조성에 속도를 낸다. 햇빛소득마을은 마을협동조합이 태양광 발전소를 운영하는 사업으로, 생산한 전기를 한전 등을 통해 팔려면 발전소를 전력망에…
 - [전력망 암호기술…한전KDN, 국방 드론 분야로 확대](https://news.google.com/rss/articles/CBMibEFVX3lxTE1uSmhZWGI5MlBaTGRKeVZfTnhzcmh6TGJvakloZ1drcjdkSlNpdno1cmhpeHVMTnVXemxOeHFHc1NFMTNkNDFFWkpscXhSazE1UVRnRjNjWHBoRTk5eWRSZE14eXRYNmtDbHRXNA?oc=5) — **에너지타임즈** · 12-06 09:09
 - [호남 반도체 산단 전력망 구축 속도…내년 초 선로 공사 착수](https://news.google.com/rss/articles/CBMia0FVX3lxTE1sVWQtY0RpWjVLRGt6cktId3ZjMmFocW5lSUdtdEhSSmdWQWpSRE13NllBRmtzdjNxWTVaVm5OVDljdG04MGE1cDFERG9hTGMwV1NlMUYzS0NURWJseGlzUjcyUTNCMWNQdFlj0gFvQVVfeXFMTlVMeDBJM20xaWNnZVQ0TmNQR3ZkeG4xRjhoVFpxNkJsU1ppQWM4WW5SMTFVLTU1UVkzUWpaRXpHdDA1UGFZQ2oyeFVjV21NZzhtazRTRDZFam8tOEdRcVFrSXhwdmt1YjFpUUpQb1Nr?oc=5) — **한스경제** · 12-06 09:00
-- [\[리더십\] 정승일 SK이노베이션 총괄사장, 전기화 승부수…정유 넘어 'AI 전력망'으로](https://news.google.com/rss/articles/CBMidEFVX3lxTE1udEtRUm1pekVVTFhrc1J5b0Y1bnlOZm9Vck9WNFpFNXdLTC11RjRhOFZyX1dJaTVvLUphMHhjb05faUdUNml2ODhwOHBYZTI5YjJWcnRsM2JYa2pFN3EyWTZwTlZQejFWbWZ6V2VmLVZuN1JK?oc=5) — **파이낸셜포스트** · 12-06 07:00
 - [채굴장 전력망 비용, 신규분은 다른 고객에 못 넘긴다](http://coinreaders.com/276313) — **코인리더스** · 12-06 04:10
   - 미국이 AI 데이터센터와 비트코인(BTC) 채굴장 때문에 늘어난 전력망 비용을 해당 시설이 부담하도록 하는... 법 제2107조는 대규모 전력망에 연결된 암호화폐 채굴 시설을 AI 학습용 시설 등과…
 - [중국, 전력망 접속 규칙 손질…새 발전소 접속 진행 상황 온라인 조회](https://news.google.com/rss/articles/CBMiSkFVX3lxTE85Z3ZnNUpzRUJ0WkVkc0MtbTg0YlNIYnRVai1VRm14VHJKUi1VUzBhWnpZbEhEZkZzLWhVeEVDdjUyTEwxbHBxQlZB?oc=5) — **뉴스N연합** · 12-06 03:52
@@ -160,7 +169,6 @@ modified: 2026-12-06T10:47+09:00
 - [2035년 전력용 단자대 시장 전망: 전력망 현대화와 재생에너지가 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMFl4RnE3aU81LThPWFpaMkktb2dKOE9mQlpjWnNpeUVXQ3FoZTZJVnJTeHoyaUJ2M21PZTR6VzloOWIzZk5BSkQwUE5hQWEyMzd4MVJyRW9OSmt3MlJGaHV5VFZmcFJncERSNGJqMGdGaWdCR3p1dzVKMXlaZ3FQd2w3T2NzQmdTVDRtd0JiaXIzVzR5a2otU0JDYkdJNU5IZndEQWVabV9iN2t2b1cwMkRpZEJRLU5hLXN3VWV2dGdSZThkYVBnckE2Sk9xZlN5MENB?oc=5) — **IndexBox** · 12-06 02:41
 - [\[트럼프, 초당적 허가법 개정안 서명…데이터센터·스타트업 판도 바뀐다\] 모든 단계에서 예측 가능한 허가 경로 덕분에 태양광 기업들은 자신 있게 투자하고 건설할 수 있어, 전력망에 꼭 필요한](https://news.google.com/rss/articles/CBMiQEFVX3lxTE12OW5kNzBxOWdackxkTXVIN1ZmdmN6MzJFYU5OYmF6cE9qZDNnVHpaVnREci1iNEt2LXpPSUJZajg?oc=5) — **AI넷** · 12-06 00:51
 - [\[ESGX 이슈 5\] JP모건, 원전·전력망](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4WHFrLTllbjIzT2lJalUtVk9QTkVmVjQwM0NHSEVOc1ZwVm4yRXhDVmxZZVl2S2NPaDFGSjVZSjl2OW9aVnpmQ3ZKa1RHX1hxemhfTUpZZmlEanZnQ19ONzFYcmVkVGNy?oc=5) — **이투데이** · 12-05 23:32
-- [호남 반도체 클러스터 전력망 시동…한전, 설계·수직구 입찰 본격화](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByeEp2UUlaUmhMaEExd2x0NGZvOHBjYkdfYW5pN3lVenBPdllpSEZZTFFWbll6MVU2T3hFOTJYazRTTE1hRXNWMXNLUllwRDFlM0lhN3BMbEtPdTlnSlk0U1p3MVY?oc=5) — **Dosya Haber** · 12-05 16:04
 
 ---
 
@@ -172,13 +180,14 @@ modified: 2026-12-06T10:47+09:00
 - [2035년 압력 조절기 시장 전망: 에너지 전환과 자동화가 이끄는 성장 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1dXQU1BNGdDSXhfblk4NzRxaUVvcEVBYjlqZ0tHRF9MV25JRkdLOTAxVUV5NjBOam8xZzhmMWVHanJXdEw3M2tJRGtrbzNCY3A4OERFX1hSbTF4dmlDT1RQRk12Y2FERWI2dVRzUnZTTExlYVNVR3I1QlNaWWowOFdIeVZoWTNWalRMQUhDT0RjdTRMOUQzWlRTQWxYaHRSOGY2NkhPamROakFJU01vV3gyeDJtNEI4YmNFOTBSRE5fRm1XNUF6ZXBR?oc=5) — **IndexBox** · 12-05 21:56
 - [광물 처리 장비·소모품 시장 2035년 전망: 에너지 전환이 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0ZqZ0pjRDFBTldHR3RMazlveU50V3FaZVBxeGJ0Y2NKU1NwM3hwYjFfZW1JQ25jbFlid1FHdjZ3em80VGt4dGNvbF9PV2dWUmpkUDVIQ1pQNWZqbFdMRGxxRXNua1g3SWRoVnl6eC1OWDJfYy1WWVM3Wi1Ob3VCYmNGZzIybVh6cDl2UHUxYW1YZVJZdEVuSUFPYnBKbFBRVWNESzNNak1SS3J4YnVGWlNlanN0Tk9mdHVObUJEOW1jSl9kSWpKaTRGMGJ6UQ?oc=5) — **IndexBox** · 12-05 07:56
 
-### 해외 · 14건
+### 해외 · 17건
 
+- [Landmark Book on Energy Law, Examining Legal Challenges of India's Energy Transition by Jatinder Jay Cheema to be Launched by CJI Justice Surya Kant](https://news.google.com/rss/articles/CBMiowJBVV95cUxNaGxCVmN5b2RMUVU2LTEtaGJmZFhWOHh6S2pyTGFQRkZYdkk3TzFpaEVuYVVjU0cyNkRhRjdvQklWUmZ1YW5zZ2JlTE5QMnpIU0tVOEhaQmkwTFU1c0kyZzFVUnV2QjZjN0Q1ZFAxSlc2RlY2QUt3eURjcWotR3NqeFJpS2tUTWhPS1FmQy1DaWdzb25pTThjYXI2MnRaaUNnVzNhMVRxalh4d3dNVVJtbVJpSGRacUJQZ0RGNWY3UzRKUUV4cjZTU0Z2OWtWdXV1RVVNOGZ2U1dpakI4cG5Oa3NpRGtlb242UjQyakQ2cVF0ZTJOWnhpOW81blBKSHZNd0l3Q283dW9GQTBNVUlZSXcwUk9HRGY5R2JFMnlOck1hcms?oc=5) — **ANI News** · 12-05 17:01
+  - 관련 보도 3건: [The Tribune](https://news.google.com/rss/articles/CBMiugJBVV95cUxOenQ4ZkpNZ2VSaDk5a19tZFhYUXE0a3FQdjh6TG00azVZQ3VfNWl4UEgyWWpDMHZZdWRuSnJRYTdSNXJKV0I1TnY0MWhkdjVSQl9VeFJ6dV9Gbll3RXVYeTBYZWxzdFpjcHpvYWE4Yk5NenNaMGtlYVVLd1A5eGVCeHpHcU5hTFRpTHNDaGdsWFJOcmk5VXdKdzRtMjlnQlhwZmxQRU1Sb1FaSE4tMDdXSVlMc1dIUXc0SHQtaXlrY0VKbmY1WjV3V1EyVW1qcUNBYWt2QWhSeWlSVnZ4cDI5OG1tLVUyWTVCekNlUnhMNjhvYnVCaUJWdTBXVGJlQ2FLajdsWTh2VmdHZW5ib3pLdTJ6WGFjUjM1T1pEQ0hraEhqb294Qi1fdGRReFNUTlVCNG9aTVdkc3NVd9IBugJBVV95cUxOenQ4ZkpNZ2VSaDk5a19tZFhYUXE0a3FQdjh6TG00azVZQ3VfNWl4UEgyWWpDMHZZdWRuSnJRYTdSNXJKV0I1TnY0MWhkdjVSQl9VeFJ6dV9Gbll3RXVYeTBYZWxzdFpjcHpvYWE4Yk5NenNaMGtlYVVLd1A5eGVCeHpHcU5hTFRpTHNDaGdsWFJOcmk5VXdKdzRtMjlnQlhwZmxQRU1Sb1FaSE4tMDdXSVlMc1dIUXc0SHQtaXlrY0VKbmY1WjV3V1EyVW1qcUNBYWt2QWhSeWlSVnZ4cDI5OG1tLVUyWTVCekNlUnhMNjhvYnVCaUJWdTBXVGJlQ2FLajdsWTh2VmdHZW5ib3pLdTJ6WGFjUjM1T1pEQ0hraEhqb294Qi1fdGRReFNUTlVCNG9aTVdkc3NVdw?oc=5), [Lokmat Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVkhBRlhWQmY5cVBSNDhoQkJrVmgxd2w2Y0EzQTctaVJEZ1AzamwwcHhKMXBnQWtlU2hOSS1qYXdpQWxvRHdFR19iU1Z5U0lfZEw3UkdIRjBwMW5ieDlfQ3B0d0xZMnZmd2ptV0xYdEVfcDU3eHBLa1VwZUZ5UkJVVTZtWDVfdTR5MjJrWGwzRjJHUjJfYUk1YWxRY2psMnRKWXB5SldReTJ3MnUzVGQzaWREMzVqY1VMZ05PVFJpbnY2Z3pMbU5CcG8zdGZpUzEwelVIUlhzR0oyZWFwck9mb1NRZ3p6d9IB6wFBVV95cUxPR3pabExDOTdQZlV6VlhtSVdOOFktM2lJU05LNFBuVkZIc2lORDQ3amlZSzRqV3ZQYXpPcFFpMkdPTEpoOUlkcUtDLVVyUng2c3RKaVBpSUJ0R1JaQ2d1TlZSbWlycnBnVlJ1WUFEUHJ6RXh6aEpRczlKWm9tSFZrNFdid0RBamN5UG5rSHNnV2NWa0J5cXVFOTc2YXFEcmxGSzltWk80aTY0MWxwSmloNkctSHV0Ump4M0p0Q19zOFJkcEl1Zm53RFk2elVJejM3YUsyTmFqaHMwekRDR0R1NnM2NEtSX3FkNE5v?oc=5), [Big News Network.com](https://news.google.com/rss/articles/CBMimwJBVV95cUxQTlNPS1FIMHRNZ0o0QkpSQ1FPdXlBTW5KV3ZqMUQ1YkZONjE2WkJHX3dPMDVOUDRTa1pOVUJIRE1aaXpwT1NoVnpuTmNCUGlZZjR3aXI4THAxMDJUUW8xQVdRRDI5TkhIVGx6VDAyYTY2TEVXaDVYc2FIMWVWUWh4SUppU29RVkFOY3pYME5GUGJQMC0tQ3QwWl8tYjFBQzUxSXBkelB0UDFhdkEzaXhtZ2ZzcVRpUHJTenFUcnhNdlJneFVST1dhQmJxTzlQNGF2eEdBSUpVX2FkUE93dXNNOEdjZzBfTFptOUtpR2E1ZEZ1YXJPdW1TWkc0WXhmTk1wUjl6U2kyQ3ljbjZGODlkZUVuMzdlSS0zekpV?oc=5)
 - [Europe’s clean energy transition risks ‘increased blackouts’ – but there’s a €2.5 billion solution](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDM3VV8tRXN1NXlVemdDYnRvU1d0bnV1d245bWhYZ2N2b0V5MmdVcFVnTmNyX0IwUjBtRjN5eWZWUEtLc1lldFQ0MDVFZHpvdEp3NjNYWEl3MWFSNDNpTWhtRTZuMTFLU2syVWx3U0VKaUlXaHB2TWQ0RUVveFUwTjZtOHBWclJpQ3c?oc=5) — **AOL.co.uk** · 12-05 15:00
   - 관련 보도 2건: [Euronews.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUkdhamprZzZDcEhLWHVfaU8xXzMxZ0lXNGJYbi16VGN2UE9FNldIc1dZVTdPTWhBMlpCV1J5dWk0dVQxZlhFRDBpY1JkU21YNEVvd19vcGwtMnRSQmNfR2l5c1JBUkIxY2FnR19QVVlEU2gwSzNDVWd6TGxSSTg3N0dmOFJRSVBhN082TEhHOXV6bDloS3FUOWpaSHo5cThMaF9VWldFZXRVQ1RySnJPdHlUT3lJQmZwdlBqZU8xVXFndnM?oc=5), [IndexBox](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYzlxdmdIcUdETlhxZVlmS1l6N2VQMFF2eGdBdEVORVItLWs4THRTaVRENTNCRHd1WHZhWnB5bDBrQmdMQnJpS0xtV0k4eDI2WUtMUkhQWGdaamM3MDNiZ3J3VC01YnhONFA4ZFM5MXhNZHJwbEViTmU0R0k3UmFEVGdLTV93YTIwYngweV9ab3pQSlBpSnJBa20yc1ZMZGl0WUVidQ?oc=5)
-- [Landmark Book on Energy Law Examining Legal Challenges of India's Energy Transition to be Launched by CJI](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVkhBRlhWQmY5cVBSNDhoQkJrVmgxd2w2Y0EzQTctaVJEZ1AzamwwcHhKMXBnQWtlU2hOSS1qYXdpQWxvRHdFR19iU1Z5U0lfZEw3UkdIRjBwMW5ieDlfQ3B0d0xZMnZmd2ptV0xYdEVfcDU3eHBLa1VwZUZ5UkJVVTZtWDVfdTR5MjJrWGwzRjJHUjJfYUk1YWxRY2psMnRKWXB5SldReTJ3MnUzVGQzaWREMzVqY1VMZ05PVFJpbnY2Z3pMbU5CcG8zdGZpUzEwelVIUlhzR0oyZWFwck9mb1NRZ3p6d9IB6wFBVV95cUxPR3pabExDOTdQZlV6VlhtSVdOOFktM2lJU05LNFBuVkZIc2lORDQ3amlZSzRqV3ZQYXpPcFFpMkdPTEpoOUlkcUtDLVVyUng2c3RKaVBpSUJ0R1JaQ2d1TlZSbWlycnBnVlJ1WUFEUHJ6RXh6aEpRczlKWm9tSFZrNFdid0RBamN5UG5rSHNnV2NWa0J5cXVFOTc2YXFEcmxGSzltWk80aTY0MWxwSmloNkctSHV0Ump4M0p0Q19zOFJkcEl1Zm53RFk2elVJejM3YUsyTmFqaHMwekRDR0R1NnM2NEtSX3FkNE5v?oc=5) — **Lokmat Times** · 12-05 17:20
-  - 관련 보도 1건: [Big News Network.com](https://news.google.com/rss/articles/CBMimwJBVV95cUxQTlNPS1FIMHRNZ0o0QkpSQ1FPdXlBTW5KV3ZqMUQ1YkZONjE2WkJHX3dPMDVOUDRTa1pOVUJIRE1aaXpwT1NoVnpuTmNCUGlZZjR3aXI4THAxMDJUUW8xQVdRRDI5TkhIVGx6VDAyYTY2TEVXaDVYc2FIMWVWUWh4SUppU29RVkFOY3pYME5GUGJQMC0tQ3QwWl8tYjFBQzUxSXBkelB0UDFhdkEzaXhtZ2ZzcVRpUHJTenFUcnhNdlJneFVST1dhQmJxTzlQNGF2eEdBSUpVX2FkUE93dXNNOEdjZzBfTFptOUtpR2E1ZEZ1YXJPdW1TWkc0WXhmTk1wUjl6U2kyQ3ljbjZGODlkZUVuMzdlSS0zekpV?oc=5)
 - [Security Bank mobilizes close to ₱400B to help finance PH’s energy transition](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmx6dWxqa2NXZ1BpNnp6Vks5RV9xbXQteUE2TElzVjZwUXplZC1YWUFaZXdzRmNmT1F2MHIwS2NrcEJJX3luRWxnWVNpOXBPc3l3cG96YXBQc0JQU3RDcnBycXB1UExFYWtKY0ktWHlPcWVMWEdVemZoWW5rdTVqN0RkUWpYV1Yyd3BqRG9RdFo4Uzh5MTlCYkVsRjZzZ2NTVFNCRHBtUGdvTnBWUFJSbXo5QQ?oc=5) — **Pampanga News Now** · 12-06 10:38
+- [SEforALL launches 2027–2030 strategy to accelerate global energy transition](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN21pN3BZTGhCR1ZST0QzR3ltTGF6dGVFRXpNU1M0LWdNU3lpbXBtSXFSNjNYU1d1U3VCNHpQaFlQNzN5ajM2dG02NXZabnBIaFJ5YUV6MEcxTThkRE84bGlsZVZjSFFWM0F0ZUd0OWhzeWJPMlpsLWxEbmwyUTI1ZHFIQnVhWEtfVXBiQXVybm9tYmtONW1TWnl4UDlCR2p1ZWRXaHI1TGI?oc=5) — **Refindustry** · 12-06 08:30
 - [Africa’s Energy Transition: Ambition Is Rising, But Hurdles Remain Formidable](https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2dzS1JDd21DNmlOZnRDWEI2NEFRTDJkYmxkZ0daTUdTX3c1bEtYbkgzNEJwVi11aHI3NTBEWE1ZWGo5SkxzTUkzNkE2Q1o1M2VsVFNqR3czSzJBV1o5V2wzRWUwaVhreXcxVnBodFVDOWFkSl96OVlBN0ZadzhsTWVzaUwweVBrQVl2R29TUnFpUjE0R0lqX1I0Q2lDTTllNU9N0gGrAUFVX3lxTE9ONUk3MWZsLVU4SXpkS0FRUzNHc0xuNWhfalNYQ21lU3hweV9WSFkzM2lzNlNxZ1hteUJQNnMyRkVjNWVxLWxGRDdWTURaQkloTVNNZENKT1RiVlJlRHFwLW1CaWdiZlAzS3RFNV84czhHVGpacWpSS2lEeWNpRXh2OHlrS0FLYWYxNklGbksxVDhpWVVuc3N4c3dZTy1EV2Z0R04wOXQtQVo5Yw?oc=5) — **Trendsnafrica** · 12-05 22:56
 - [Pressure Regulators Market To 2035: Energy Transition and Automation Drive Growth - News and Statistics](https://news.google.com/rss/articles/CBMixgFBVV95cUxPd19yR0hCWVFyZ1JFWHU4VWhzOXMxUllSazhvQVVPZjFjdm1PbFZqOU1NTmFWR0xScXBpWWYzVGU4eTBOM0NwdHYwaGp3dmloem5UX3p2c1BlUDFkMG5HUENNTzFMd3Z3akRGNnU4UjJwLUNlOXB1dUlaWGxEd0JMVVlkWll5VGZFWVFwRkIzbWhIX0R2eG4yQmdwUDd2RjZXb1FzbHctSEdQaFJqblNnMHJ4V0xKcm9zTFkxV3NTZnBRUG82aUE?oc=5) — **IndexBox** · 12-05 21:56
 - [Europe’s transition to green energy may increase the risk of power outages](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZU1MZHAwZ0RVdFEtYU9YTjZxMXlYMnd6cGRpbThOUDB6T2lJMmpBZk1qbVR3aS11eFNaR0V5cF95QTJtUFU3ODhnQy0zZDhwTXhaTVc3ZEJYWkNfR0lDZlloNm52bmV1N3ljLUFJeFRUVHFMRm80YWZuNDQzRVotbXNvZDM2MVpPNVJJTXZlUTVZUDJDWnIxaW02QWRSNHZtZzlnaXFWMA?oc=5) — **Informat.ro** · 12-05 19:54
