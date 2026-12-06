@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-06
-modified: 2026-12-06T11:13+09:00
+modified: 2026-12-06T11:39+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-06 11:13 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-06 11:39 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-06|12-06 클리핑]] — 기사 **101건** (국내 47 · 해외 54)
+> [!example] [[radar/news/2026/12-06|12-06 클리핑]] — 기사 **104건** (국내 48 · 해외 56)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -49,8 +49,9 @@ modified: 2026-12-06T11:13+09:00
   - 폐막 후인 25일에는 우즈베키스탄 정부가 한국국제협력단(KOICA), GGGI와 파리협정 제6조의 이행을 지원하는 850만 달러 규모의 무상지원 사업 관련 문서에 서명했다. 이러한 정부 차원의 협력…
 - [산림분야 국제감축실적, 신뢰도를 어떻게 높일까?](https://news.google.com/rss/articles/CBMia0FVX3lxTFA0Qk5YVFJ0c2tJQl9sOVFBLWZYeXhYZzc0VGlKNG40Z2pfVEktSTFTclliN1JKVmYxT0tVZkhPb3ExRUVHVHFXNVdTcGp5ZV9SUm9HOXc0V0pLOFJKT0w2UG5WTnQtaG81cUxr?oc=5) — **부패방지뉴스** · 12-04 12:29
 
-### 해외 · 5건
+### 해외 · 6건
 
+- [‘Federal support crucial to boost carbon trading’](https://news.google.com/rss/articles/CBMingFBVV95cUxNZUd6Q2ZwdXo0eW5falp3Wml1QXFZcUxsVGgxQzVVRkd4c0dTOFpWWWhHa3pWTWVnMEQ4eUo2bVRRaFIzX090bXlNS1VhNXlKNnF1a1A0Vkt0a0l5dkI4MEUtTjdMVFM5UGxXZnNJQlM3c0cyYlBkbmlvYnJiVWVYcjc0ZmZiSGZBR3MxU1QyWDE1T3dNR3V1cDNqTm56QQ?oc=5) — **The Star** · 12-06 08:14
 - [Abg Johari: Sarawak issues three carbon trading licences, eyes new revenue stream](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdWJwSWNIOVJGdHliVnFOZW5MelVJNmZqVVR4bEVMYmJ6VXdZYVdiWVcxdVlpMVMwQ1pGYkphemtMMmhFVjlBR29peGdrUW1SUTQ5ZEY3WHgxWlNaYzBhRUJVZjk1SWV5UWl3SG5PSS1CWkp0c0dBYVdBUGxjalM1a0h2aHhVdzV0UTdQX3dScnBXZk5ZVVpHbnZVYW9KWk9CSmV0cGxpcjk1VXJPMkx5SHo2MW91WTZkb3ZVbEp3?oc=5) — **Borneo Post** · 12-05 22:00
 - [Four major bridges to unlock Rajang Delta’s agricultural, carbon trading potential](https://news.google.com/rss/articles/CBMipwFBVV95cUxNMWVORElUanR5NnFDV2tPeUdtOHhRQlNhMFJjSWNBa0JjUlExNlc0dXFpSm52SEtNMlNDWTZvZVRpNVJjalJEY1dZMkZWc1MydVN1LTR6N2wwajBFWDR5TDQyLUNlb3k2R3Zjb3Z2dUxxYTZ2VDNQZkpKY0tmQndOUS1SdWhwUF9tWEo1SkhaZ2hONS1WSGdWa3gzZDBPaThCb2lOTC1NSQ?oc=5) — **DayakDaily** · 12-05 16:56
 - [S’wak explores community carbon trading as it works with Putrajaya to register carbon credits](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWVZMDZjNVNFeXQxQ1FZVktzbVpHdUR4cFhRWGtqNTRma0NOSkRXMWdvUzdESmIwNnVWZjVTd3M0SEdCZE5lQW9IclVpZWUyekhocERMa2laTzVENm9qVVpneFRXMm1xeUJKeFVYd0xHYmpqQVdmQVBLMFlQZURVVnFpT3BocHlJNUNBNElGNnk3YU1YbmlSVUlBcTlveGZ1MEprbmpMempZSGptZWNGd3dFM3Zqam8?oc=5) — **DayakDaily** · 12-05 16:27 · 자발적 탄소시장 / VCM
@@ -100,9 +101,10 @@ modified: 2026-12-06T11:13+09:00
 
 - [산업의 미래 경쟁력, 저탄소 전환에서 답을 찾다](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa1ZnbHc1VmxmM1VBMVVqUXJ2eG5KN2o2cXVRaWlrWmplWlJHelZ6elNTajUxdTNqS093RDIxdnRBZU1OaVJ3YjFuTkdnZ3hXdlhzNHdiVGxGTmZNUWsza0wxZEZ0WWl1M3c0TzJTXzh5c0hIR3ZwTUhfQm10X1pxM3dBSmNrYU9SR09qZWNNdjE1ZzlzTHNVNmJfSy04LW1oRzJQa1RGYkpTcnlyalRRS1V2ZUJjWnNndGlBSmpteExRX2pMbUZHeFhOa25BYXQzM1ZkdHdESFM?oc=5) — **국가기후위기대응위원회** · 12-05 13:17
 
-### 해외 · 2건
+### 해외 · 3건
 
-- [AirAsia to Add Carbon Charge to All International Flights](https://news.google.com/rss/articles/CBMiekFVX3lxTE1jVWl3dWlSTUhkaFFaMmVfcm5XcmtGNGZ2ZUg2YU1WTjNyZGRPLVZxbG5pMmF4eHN0QS1MNTRRcEZzeENqbVU2c1dfUHhmb3hwODBhUjQzM2ZHSEVJWEZCWmhRWkVma0t4a0s2c3pqX3A5aGhudWgtcklR?oc=5) — **urbanacres.in** · 12-05 15:51
+- [Malaysia's AirAsia to Add Carbon Surcharge on International Routes](https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEpGMFMyeWtFcWt5eTBaYTV0Qjc2VG1WS2tqcEUwZDVnS0JZN1haYkZTNy1Pd2doczAzbENSMU51aklHeE9MbkdDeDZHWlhQajhsTTR3V2xZREdBMlJxZzZkVDU5S0dSMm5RQkFXRGJwYWhUeC1qSHVFR1VmS1NqWUdlMzdRaWZ2My1NREgtQWI1ZjJJRDVGajBqWGQwMFZRTEQwRGtUZ09JUUNQWnA1VdIBsAFBVV95cUxOaEpGMFMyeWtFcWt5eTBaYTV0Qjc2VG1WS2tqcEUwZDVnS0JZN1haYkZTNy1Pd2doczAzbENSMU51aklHeE9MbkdDeDZHWlhQajhsTTR3V2xZREdBMlJxZzZkVDU5S0dSMm5RQkFXRGJwYWhUeC1qSHVFR1VmS1NqWUdlMzdRaWZ2My1NREgtQWI1ZjJJRDVGajBqWGQwMFZRTEQwRGtUZ09JUUNQWnA1VQ?oc=5) — **The Asian Age** · 12-05 15:21
+  - 관련 보도 1건: [urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTE1jVWl3dWlSTUhkaFFaMmVfcm5XcmtGNGZ2ZUg2YU1WTjNyZGRPLVZxbG5pMmF4eHN0QS1MNTRRcEZzeENqbVU2c1dfUHhmb3hwODBhUjQzM2ZHSEVJWEZCWmhRWkVma0t4a0s2c3pqX3A5aGhudWgtcklR?oc=5)
 - [AirAsia introduces Carbon Surcharge on International Flights from 15 Jan 2027](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPck1RZWIxVkdJNE5aN1JnMV95TVpyRU5pSVpycnhFcU5BSGJsT2ZxQWVKdkFhemZDUjhlZFctcmctaU5CajQ2NC0xM0NmREppUFRHX2FnZkhweFdIcGdGYTFlRjdjUE5ZU3N5dHBLLWhNdC1wVllPVGZVd2FLeE91VjYzQ2VlMkY0elFRTUhiX1pMZmpBQkxWMXdWY2VOZ1gxTndqeV93WUZRUkNadUZNZHhqT0Zmbm1vZ0VabmJoSERfWFNZbU11QVFqQmdjN3VBeEE?oc=5) — **markets.businessinsider.com** · 12-05 00:56
 
 ---
@@ -148,7 +150,7 @@ modified: 2026-12-06T11:13+09:00
 
 ## 전력망
 
-### 국내 · 16건
+### 국내 · 17건
 
 - [호남 반도체산단 전력망 구축 본격화…설계·공사 입찰 잇따라](https://www.yna.co.kr/view/AKR20261204118600054?input=1195m) — **연합뉴스** · 12-06 08:41
   - 호남 반도체 산업단지에 필요한 전력 공급 기반 조성이 본격화했다. 용역 등 사전 절차가 차츰 이어지면서 내년 초 전력 공급 선로 건설이 시작될 것으로 관측된다. 6일 연합뉴스 취재를 종합하면 한국전…
@@ -156,10 +158,14 @@ modified: 2026-12-06T11:13+09:00
 - [호남 반도체 클러스터 '속도전'…6.3GW 전력망 구축 본격화](http://www.4th.kr/news/articleView.html?idxno=2123526) — **포쓰저널** · 12-06 10:22
   - 지하 송전선로 설치와 향후 시설 유지·관리에 필요한 기반시설로 본격적인 전력망 구축의 첫 단계에... 전력망 구축과 함께 반도체 국가산단 부지를 조기에 확보하기 위한 입법 작업도 본격화할 전망이다.…
   - 관련 보도 1건: [중앙이코노미뉴스](https://www.joongangenews.com/news/articleView.html?idxno=569168)
-- [\[리더십\] 정승일 SK이노베이션 총괄사장, 전기화 승부수…정유 넘어 'AI 전력망'으로](https://news.google.com/rss/articles/CBMidEFVX3lxTE1udEtRUm1pekVVTFhrc1J5b0Y1bnlOZm9Vck9WNFpFNXdLTC11RjRhOFZyX1dJaTVvLUphMHhjb05faUdUNml2ODhwOHBYZTI5YjJWcnRsM2JYa2pFN3EyWTZwTlZQejFWbWZ6V2VmLVZuN1JK?oc=5) — **파이낸셜포스트** · 12-06 07:00
-  - 관련 보도 1건: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAzemlqd3FOYmpkUlJRbWRlUV9qX2lkcWd5cGs5TWkxcXY5ajRjYkI4SWlMM21HTXYxVWVDM0JQYVVUc2h6YkQzc1Izd3lMeHh5UXlsWm5nZVNTTHhMNTVyeWdFZWZwMkpaVUw5WkVSeXY?oc=5)
 - [경남도, 주민 태양광 전력망 우선접속에 햇빛소득마을 조성 속도](https://www.yna.co.kr/view/AKR20261206022100052?input=1195m) — **연합뉴스** · 12-06 11:05
   - 사업의 전력망 우선 접속 제도 시행에 맞춰 햇빛소득마을 조성에 속도를 낸다. 햇빛소득마을은 마을협동조합이 태양광 발전소를 운영하는 사업으로, 생산한 전기를 한전 등을 통해 팔려면 발전소를 전력망에…
+  - 관련 보도 1건: [매일경제 마켓](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SXzlnaGNTQV9fRmplcUZqZGxXLUktd1ZLUElQNzY1bmpOSmtEQk9jODZ2VnBZR1I3ZlQzM3BsVk5wTGU5YTVlWnFMSm51OTRha0E?oc=5)
+- [\[리더십\] 정승일 SK이노베이션 총괄사장, 전기화 승부수…정유 넘어 'AI 전력망'으로](https://news.google.com/rss/articles/CBMidEFVX3lxTE1udEtRUm1pekVVTFhrc1J5b0Y1bnlOZm9Vck9WNFpFNXdLTC11RjRhOFZyX1dJaTVvLUphMHhjb05faUdUNml2ODhwOHBYZTI5YjJWcnRsM2JYa2pFN3EyWTZwTlZQejFWbWZ6V2VmLVZuN1JK?oc=5) — **파이낸셜포스트** · 12-06 07:00
+  - 관련 보도 1건: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTFAzemlqd3FOYmpkUlJRbWRlUV9qX2lkcWd5cGs5TWkxcXY5ajRjYkI4SWlMM21HTXYxVWVDM0JQYVVUc2h6YkQzc1Izd3lMeHh5UXlsWm5nZVNTTHhMNTVyeWdFZWZwMkpaVUw5WkVSeXY?oc=5)
+- [전력망 우선 접속 길 열렸다…경남 햇빛소득마을 조성 '탄력'](https://www.nocutnews.co.kr/news/6617624?utm_source=naver&utm_medium=article&utm_campaign=20261206112124) — **노컷뉴스** · 12-06 11:22
+  - 사업 추진의 걸림돌이던 전력망 접속 문제가 풀리면서 경상남도의 '햇빛소득마을' 조성이 속도를 내게 됐다.... 관계없이 전력망에 우선 접속할 수 있다. 내년 1월 1일부터는 발전 출력을 조절해 기존…
+- [경남도, ‘햇빛소득마을’ 조성 박차… 한전과 공조 강화, 계통 접속 해소 총력](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jMGFhQUJFU3RKY21EOF9NTlJvelFuNW9PNmpYeE5mM0lZQW5uLUR3T19lZ3pqcFoySjE5RlpsdUZQNlRhZExNajhzalc4U0pN?oc=5) — **경남포스트** · 12-06 10:21
 - [전력망 암호기술…한전KDN, 국방 드론 분야로 확대](https://news.google.com/rss/articles/CBMibEFVX3lxTE1uSmhZWGI5MlBaTGRKeVZfTnhzcmh6TGJvakloZ1drcjdkSlNpdno1cmhpeHVMTnVXemxOeHFHc1NFMTNkNDFFWkpscXhSazE1UVRnRjNjWHBoRTk5eWRSZE14eXRYNmtDbHRXNA?oc=5) — **에너지타임즈** · 12-06 09:09
 - [호남 반도체 산단 전력망 구축 속도…내년 초 선로 공사 착수](https://news.google.com/rss/articles/CBMia0FVX3lxTE1sVWQtY0RpWjVLRGt6cktId3ZjMmFocW5lSUdtdEhSSmdWQWpSRE13NllBRmtzdjNxWTVaVm5OVDljdG04MGE1cDFERG9hTGMwV1NlMUYzS0NURWJseGlzUjcyUTNCMWNQdFlj0gFvQVVfeXFMTlVMeDBJM20xaWNnZVQ0TmNQR3ZkeG4xRjhoVFpxNkJsU1ppQWM4WW5SMTFVLTU1UVkzUWpaRXpHdDA1UGFZQ2oyeFVjV21NZzhtazRTRDZFam8tOEdRcVFrSXhwdmt1YjFpUUpQb1Nr?oc=5) — **한스경제** · 12-06 09:00
 - [채굴장 전력망 비용, 신규분은 다른 고객에 못 넘긴다](http://coinreaders.com/276313) — **코인리더스** · 12-06 04:10
@@ -167,8 +173,6 @@ modified: 2026-12-06T11:13+09:00
 - [중국, 전력망 접속 규칙 손질…새 발전소 접속 진행 상황 온라인 조회](https://news.google.com/rss/articles/CBMiSkFVX3lxTE85Z3ZnNUpzRUJ0WkVkc0MtbTg0YlNIYnRVai1VRm14VHJKUi1VUzBhWnpZbEhEZkZzLWhVeEVDdjUyTEwxbHBxQlZB?oc=5) — **뉴스N연합** · 12-06 03:52
 - [정전압 조정기 시장 2035년 전망: 재생에너지 연계와 전력망 현대화가 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY3R1WThtbDJaSHhEMHIxX1BCbDl5Q1k1ME1Pc050TGtVNmc1cWUzNDlra0FQUjZBTUJTQ1dvTXc0SW9vcUdkWEctcTVFemNlNXRqVVVoLTRFSmdXNVl4T0NOcFFGX3gwWkVHQk9iVWNQSUVEa2QzdzZTZlNHTjY3Qkx1dFJYbFhENDM5SG9EdUJZejdmdFA0Tm9ISDlhcjVVTEVkQTlkT0IyMUVuUnRPdk1BMHFtSFl2Mi1BOGN5VXhhWmJFN0NfY0kzRndkcm9nVGEw?oc=5) — **IndexBox** · 12-06 02:46
 - [2035년 전력용 단자대 시장 전망: 전력망 현대화와 재생에너지가 성장 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMFl4RnE3aU81LThPWFpaMkktb2dKOE9mQlpjWnNpeUVXQ3FoZTZJVnJTeHoyaUJ2M21PZTR6VzloOWIzZk5BSkQwUE5hQWEyMzd4MVJyRW9OSmt3MlJGaHV5VFZmcFJncERSNGJqMGdGaWdCR3p1dzVKMXlaZ3FQd2w3T2NzQmdTVDRtd0JiaXIzVzR5a2otU0JDYkdJNU5IZndEQWVabV9iN2t2b1cwMkRpZEJRLU5hLXN3VWV2dGdSZThkYVBnckE2Sk9xZlN5MENB?oc=5) — **IndexBox** · 12-06 02:41
-- [\[트럼프, 초당적 허가법 개정안 서명…데이터센터·스타트업 판도 바뀐다\] 모든 단계에서 예측 가능한 허가 경로 덕분에 태양광 기업들은 자신 있게 투자하고 건설할 수 있어, 전력망에 꼭 필요한](https://news.google.com/rss/articles/CBMiQEFVX3lxTE12OW5kNzBxOWdackxkTXVIN1ZmdmN6MzJFYU5OYmF6cE9qZDNnVHpaVnREci1iNEt2LXpPSUJZajg?oc=5) — **AI넷** · 12-06 00:51
-- [\[ESGX 이슈 5\] JP모건, 원전·전력망](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4WHFrLTllbjIzT2lJalUtVk9QTkVmVjQwM0NHSEVOc1ZwVm4yRXhDVmxZZVl2S2NPaDFGSjVZSjl2OW9aVnpmQ3ZKa1RHX1hxemhfTUpZZmlEanZnQ19ONzFYcmVkVGNy?oc=5) — **이투데이** · 12-05 23:32
 
 ---
 
