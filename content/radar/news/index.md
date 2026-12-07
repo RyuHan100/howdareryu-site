@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-07
-modified: 2026-12-07T11:25+09:00
+modified: 2026-12-07T11:49+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-07 11:25 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-07 11:49 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-07|12-07 클리핑]] — 기사 **138건** (국내 102 · 해외 36)
+> [!example] [[radar/news/2026/12-07|12-07 클리핑]] — 기사 **140건** (국내 102 · 해외 38)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -37,9 +37,10 @@ modified: 2026-12-07T11:25+09:00
   - 탄소감축량은 그리니시스템이 개발해 국내 자발적 탄소시장 플랫폼 팝플(POPLE)에 등록한 전자폐기물 재활용 감축 방법론(MC03-003)을 기준으로 자동 산정한다. 이 방법론으로 산정한 2024년…
 - [‘감축 뻥튀기’ 논란 자발적 탄소시장](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNQjl5c1Bxbl96aHJFellwQlFmSFViYmNhdWplZ0oyenV5MEFsSVR1dG1xV0pwUUNESnZVdERPWG13UVFtRy03b0RwSnlUUzhlUUY5X2VsdXZpeTFOVlVLcDFlNU1rRTJr?oc=5) — **이투데이** · 12-06 13:27 · 자발적 탄소시장 / VCM
 
-### 해외 · 2건
+### 해외 · 4건
 
 - [Wood Activated Carbon Market in Brazil: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMirgFBVV95cUxPc3B3dVYwdWFRMHdMYlhrVjkxWGc0eEk4TWppODVTOUdfeHItaENLMmJDazctdXN3WXFhSTJKMi1xOHFWaUxiT1Fma0tzZklrNmtpTmNHam5uZDdhaFhySFhrUmVJazRnYmhnNjVMVjVZbnpvWUJ4NFJzZ2l3TnhvWTV2RERuMHNaZ3pCb3BfUW9Vd2VycjZxdE5ZenBkcEh4NFAtVGdUdU5Ma2t0bUE?oc=5) — **IndexBox** · 12-07 02:57
+  - 관련 보도 2건: [IndexBox](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmFfWEZSV25DN2dkRnd3OVl6TVc2ZExxUGlrQzdnTFFzWnBsSGc0dTNyYVdGVTMxbThKcHFpYlZRaUxZd21zZFRmdzBJNzVCRnZfVW5NelIzSTd3ZENEZXdmMXhuTHJBNTI5TWdpNGxaak9tRmRRX0lzV2hHdEwtMjVHREFPYlgwTUNINnJCN29LMV9QbmExQ2xpM0JkSUlBa01EeWt6cWFiNk5YVnc?oc=5), [IndexBox](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTG9neUN6SWxTcFR1bXZsMkhfUzZ6NjRzTDF3SkVXMTd4dWo3QjkwY29ER0V2cmdmY1Z0bG9FbVJMQ1ZHREh4NjNSUzQ3Z3ZpUU9vdGlNbHVkeVQwVkVuV0xEY3NKY0lDc3M5WW5vMGdzVnJvSmxfMk4zQ1JwS1Z6YTBNYlFZT2U2SkxGZDdVeHdzbTcxZmo2UXZiUHNJdUhCZDFFRnR4RUpzalp1ZXc?oc=5)
 - [NetZero and VCM Sign Advisory Agreements for Saudi Carbon Projects - News and Statistics](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWXluMGtvRkR4cnRfRk5NaGFjQ1o5alZLVTVENmpYZU9lVmVJUmtxQUNBWVpnXzRmWUtUUnNfM2hzbUs3UXd6X21QZUdLb3c5aC0xM2dEajJXRks0YTdtcWZfSm52NENvellkZk54UDZoV2NwREdrUHFVZ0ZJNGhfVGYxQzJQTHoyZTRTOHE3Z21PNjhLOGItWkozLWtHVno4ZFdONWRTb2g?oc=5) — **IndexBox** · 12-06 19:21 · 자발적 탄소시장 / VCM
 
 ---
@@ -213,6 +214,11 @@ modified: 2026-12-07T11:25+09:00
 - [경남 햇빛소득 마을 조성 탄력…전력망 접속 문턱 낮아진다](https://www.news1.kr/local/busan-gyeongnam/6377596) — **뉴스1** · 12-06 16:26
   - 태양광 발전 수익을 공유하는 '햇빛소득 마을' 조성 사업이 정부의 전력망 접속 제도 개선에 따라 경남에서... 도는 도내 41개 마을이 신청한 3차 공모 결과에 따라 올해 선정 마을 중 즉시 전력망…
   - 관련 보도 1건: [https://www.2news.co.kr/](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BZUhRQ21zRHdXd0t1RmpwVDUyZTVMM1dkcGJJZUJEVFlGWDJkTWdMLVFnRjRsVnBlZUtGckhFZW1ROTNOcnRGeXVGOWd1SVNHX2ZSMm5EUlpXZ2ZMUE5BTjEwQ0hnODZC?oc=5)
+- [기후부, '전력망 주민수용성·러브버그 방제' 등 우수 정책 공무원 44명...](https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750158.html) — **뉴데일리 경제** · 12-07 11:48
+  - 뉴데일리 임준환 기자 \= 기후에너지환경부가 국가기간 전력망 건설 갈등 해소와 러브버그... 최우수 과제(3건)에는 ▲주민수용성 제고를 통한 국가기간 전력망 적기 구축 기반 마련 ▲한국형 녹색대전환(…
+- [한전·에너지공단, 햇빛소득마을 전력망 접속 지원…사업 지연 풀리나](https://www.g-enews.com/view.php?ud=2026120711172541491d2373fc0f_1) — **글로벌이코노믹** · 12-07 11:34
+  - 전력망 부족으로 추진에 어려움을 겪어온 햇빛소득마을 조성사업에 속도가 붙을지 주목된다. 오는 16일부터 일정 요건을 갖춘 주민참여형 재생에너지 사업에 전력망 우선접속이 허용된다. 내년부터는 발전 출…
+- [기후부, 전력망 입지확정·K-GX 전략 수립 등 11대 우수성과](https://news.google.com/rss/articles/CBMiakFVX3lxTE1RWjg5Mm1XeHlsYXpvZXFPUGxWZVlsenVidlpFSHZlRy1ZWXZaUHF4aFVYXzRqWnhUMmt2VVl2bUN3T3BGQzBlTXE3dFFxZlNkeXpsbGFKV2ZVR19iSVlOOWMxMWdfb2p1Z0HSAW5BVV95cUxOcjdnWHEteUU2Z3VSYWdkYlZWY0V0T2xKcEdOOWMwSG9YTjdMSUIyOE9uOW9wVGc5ODY5NC1wM041UkdTSUVYc3Mwa01vMnRtLW1XdVdJdjZ0Q3oxcC1zeENNc3d6UW1YVHZEN0hFQQ?oc=5) — **넷제로뉴스** · 12-07 11:16
 - [현대건설, 해외사업 판 키운다…원전·전력망·데이터센터 집중](https://www.newsis.com/view/NISX20261207_0003898094) — **뉴시스** · 12-07 10:20
   - 해외 누적 수주 1500억달러(약 197조)를 넘어선 현대건설이 원전·송전망·데이터센터를 중심으로 해외사업 확대를 추진한다. 내년 창립 80주년을 앞두고 북미·유럽·오세아니아 등 선진시장에서 새로운…
 - [기후부, 전력망 구축·녹색대전환 등 정책 성과 직원 44명 포상](https://www.ajunews.com/view/20261207072652183) — **아주경제** · 12-07 10:02
@@ -225,12 +231,6 @@ modified: 2026-12-07T11:25+09:00
   - 기후에너지환경부가 전력망 적기 구축 기반 마련 등 주요 정책 성과를 낸 직원 44명을 특별 포상한다.... 최우수 특별성과 과제로는 ▲주민수용성 제고를 통한 국가기간 전력망 적기 구축 기반 마련 ▲…
 - [전력망·녹색대전환·러브버그 대응…기후부, 직원 44명 포상](https://www.news1.kr/society/general-society/6377233) — **뉴스1** · 12-07 10:00
   - 황덕현 기후환경전문기자 \= 국가기간 전력망 건설을 위한 주민 지원체계 마련과 한국형 녹색대전환(K-GX)... 전력망정책과는 지난 9월 15일 송전망 건설 주민 수용성 제고방안을 수립했다. 송전망…
-- [전력망·K-GX·러브버그…기후부, 특별성과 '최우수' 포상](https://www.etoday.co.kr/news/view/2657427) — **이투데이** · 12-07 10:00
-  - 이투데이\=세종\=정호영 기자 \| 기후에너지환경부가 국가기간전력망 구축 기반 마련과 한국형 녹색대전환(K... 최우수 과제로는 △주민수용성 제고를 통한 국가기간 전력망 적기 구축 기반 마련 △K-GX…
-- [통신3사, AI인프라 투자 확대…전력망 선점경쟁 가속](https://www.koit.co.kr/news/articleView.html?idxno=210014) — **정보통신신문** · 12-07 09:56
-  - 국내 통신3사가 인공지능(AI) 시대를 겨냥한 인프라 투자 경쟁에 본격적으로 뛰어들었다. 기존 유무선 통신망 중심의 설비투자에서 AI 데이터센터(AIDC)와 초고압 전력 설비, 해저케이블 등 미래…
-- ['내년 창립 80돌' 현대건설, 원전·송전망·데이터센터로 해외 수주 새판...](http://www.issuenbiz.com/news/articleView.html?idxno=82370) — **issuenbiz.com** · 12-07 09:44
-  - 현대건설은 기존 중동·아시아 시장의 수주 기반을 유지하는 동시에 선진국의 원전과 전력망, AI 관련 인프라 시장으로 사업 영역을 넓혀 해외 사업 비중을 높일 방침이다.
 
 ---
 
