@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-07
-modified: 2026-12-07T10:56+09:00
+modified: 2026-12-07T11:25+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-07 10:56 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-07 11:25 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-07|12-07 클리핑]] — 기사 **132건** (국내 98 · 해외 34)
+> [!example] [[radar/news/2026/12-07|12-07 클리핑]] — 기사 **138건** (국내 102 · 해외 36)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -59,11 +59,12 @@ modified: 2026-12-07T10:56+09:00
 
 ## 배출권거래제 / ETS
 
-### 국내 · 6건
+### 국내 · 7건
 
 - [KTR 개발 CCUS 분야 온실가스 감축 방법론, 국내 1호 국가 배출권거래제 등록](https://zdnet.co.kr/view/?no=20261207072947) — **지디넷코리아** · 12-07 07:30
   - KTR이 개발한 CCUS 분야 온실가스 감축 방법론이 국내 1호 국가 배출권거래제 외부사업 방법론으로 등록됐다. 외부사업 방법론은 배출권거래제 참여 기업 외부 배출시설·활동 등에서 발생하는 온실가스…
   - 관련 보도 1건: [Dosya Haber](https://news.google.com/rss/articles/CBMib0FVX3lxTE5VOXo0dnVpc3RoU3FzbVBPUFdwSHdtTTJnWXMxU2g1SVdPckFac2tLNU13WGJFQ3hiejM0UUV4dWJ1TXFJMHpUY1hlZnBDMmlJYmxqMDZLRV9kWFFlNEtJVTBnZ3NDdHgxMnVOZ083bw?oc=5)
+- [한국 탄소시장, 감축 넘어 제거 산업으로 확장...바이오차·광물탄산화도 배출권 인정](https://news.google.com/rss/articles/CBMibEFVX3lxTE5McDR5Q01BSXVyblFwM1ZaQjNYWDZoVFZBM1pCb2xsaG9WUUhxSWJnUWlyemhmdEtIczhmenBHbnZOZGVaRDFiV1VSemJXa19zYnk4bDRrVnJYQzljOFV3RmJLXzRsS3ZxMndRSQ?oc=5) — **https://www.climatepol.com/** · 12-07 10:54
 - [\[해설\] CCUS·CDR 실적 배출권거래제 활용 길 열렸다...‘광물탄산화·바이오차·갯벌’ 새 문 열어](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMzhBYnM5MGpSSGVXam1YWU1Fb25EZzY1Tmx6a2djTzFPdzdaQzNCYVc0VlVJZ2JYei1zOTdqZ3FCdTR0RXZ2amlsLS1tWktHbkJqZ3g4QTUzRFpCejBNaVMtRnliNEE?oc=5) — **산경e뉴스** · 12-06 21:33
 - [비싸진 LNG에 ‘석탄 의존’…탄소배출권 부채 3배로](https://www.khan.co.kr/article/202612062029025) — **경향신문** · 12-06 20:29
   - 탄소배출권 비용이다. 정부는 기업별로 배출권을 할당하고, 할당받은 배출권보다 온실가스를 많이 배출하면 부족분을 시장에서 사도록 한다. 할당량 가운데 일부는 처음부터 돈을 내고 사야 하는데 이를...
@@ -114,10 +115,11 @@ modified: 2026-12-07T10:56+09:00
 
 ## CBAM
 
-### 해외 · 2건
+### 해외 · 3건
 
 - [EU agrees to extend CBAM to 417 products: what it means for Western Balkan companies](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHlrUEVUVkIxaEprZGItNk5uRnBveDF1V041bXlJajJzVWdMQTdlcVJtblhya05WWU9wWUpfcWN6QnNRVE4zaldZQS1WQTFZSXVGZHExTUpVeG81NHJLODNnVjlsaFhjY2RaTDJNUzk3UUhTdldTVnRxdkpMRm1IbkdCSVByb2lTZ1JCR3hfc1VYNDFQcmh5S0RIcHZreWgzNnJfRS1DZHpPSTlaQUNxam9n?oc=5) — **mina.news** · 12-07 03:14
 - [EU Reaches Deal To More Than Double CBAM Carbon Tax Scope To €265 Billion In Imports - TalkMarkets](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9JRThuUW9JLXVBVmltckdoZ3pPU0Z6QXJZVmw3aWY5eFlxLUd1Sml3UlFBX0x5UnhpYjMw?oc=5) — **Howl.Link** · 12-06 18:40
+- [Taiwan plans to adopt CBAM model to meet net-zero goals: President Lai-News-Radio Taiwan International](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00S3QwUENmSHUzYkFYQVlNaXBqR2tIZ3dVSmt1Q3Z3aVNHYlFqM0hqcXU5YVFQaTViVC0zSFhzLXhYakxRQVVkOGVTV3lJUWJBTXJJWjU0aUxTMmM?oc=5) — **Rti 中央廣播電臺** · 12-05 14:38
 
 ---
 
@@ -144,13 +146,14 @@ modified: 2026-12-07T10:56+09:00
 
 ## AI 온실가스
 
-### 국내 · 4건
+### 국내 · 5건
 
+- [인천 서해구, 'AI·ESG경영아카데미' 3기 수료식… 中小 경영인 31명 배출](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45dGVCNk5GNERyV1RxQ1lSeGFzN010NWFyaEREeHpja2U1bTM1SjBaeEJlaVN2cGtrQ1NuQ2UxR0JoOWJPSmhmbURCd1NGaEZZcmVLSzBVVDU2UjdxT3I4YmJoRlFuakE?oc=5) — **경기매일** · 12-06 16:19
+  - 관련 보도 1건: [대한투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE81dDk0UG1fV28tYWJhZmRoMEhfenkyX0JNWWVhajkycl9KbThlN1V3WVNPVTcwZ01ZeDJRZUt4c0h3NWV2MVV2MURTMlZYVEJhSW00Y1dVSjF6cWJhcTRjRnVVejlScXp0Q3c?oc=5)
 - [이콜랩, CDP 수자원 관리 8년 연속 최고 등급…AI 산업 대응 강화](https://www.dailian.co.kr/news/view/1723864/?sc=Naver) — **데일리안** · 12-07 09:41
   - 기업의 환경경영 전략과 수자원 관리 체계, 온실가스 배출 및 감축 성과 등을 종합적으로 평가해 A부터 D-까지 8단계의 등급을 부여한다. 이콜랩은 AI 산업의 성장에 따른 물과 에너지 수요 증가에…
 - [\[분석\] AI 데이터센터 전력 안정화 ··· 기업들의 선택은](https://www.datasom.co.kr/news/articleView.html?idxno=211148) — **데이터솜** · 12-07 08:00
   - 데이터센터 인근에 발전설비를 설치해 외부 전력망 의존도를 낮추고 단계적으로 증설할 수 있다는 것도 장점이다. 다만 천연가스를 사용하는 연료전지는 이산화탄소를 배출하는 데다 연료비와 설비 교체비용,…
-- [인천 서해구, 'AI·ESG경영아카데미' 3기 수료식… 中小 경영인 31명 배출](https://news.google.com/rss/articles/CBMiakFVX3lxTE81dDk0UG1fV28tYWJhZmRoMEhfenkyX0JNWWVhajkycl9KbThlN1V3WVNPVTcwZ01ZeDJRZUt4c0h3NWV2MVV2MURTMlZYVEJhSW00Y1dVSjF6cWJhcTRjRnVVejlScXp0Q3c?oc=5) — **대한투데이** · 12-06 16:19
 - [\[AI공급망 사각지대\] 엔비디아, 반도체 유통 추적에 한계...탄소배출량 관리는?](https://news.google.com/rss/articles/CBMiaEFVX3lxTE12ZmM5UnhDOFM1NHpGb1lxTWptQk5wRnpFS0ZHTzI5d19LNl9aaUJKYXcyUTVLMXBYSGFLWXZPS1VybFZSS1Fka21qanlLeWNOOTBZbjJuZE5XOG41MW1JQ1RSOHR2Y0pF0gFrQVVfeXFMT1BPTDlkMnVFbERjNDNtVUQ3a25sVXlKLVRfMExnUzFKY1I4SEpxOTMxdWhwbUxEdGt5YUVzUG01ZmJlMzRnWUpBTWZrTWI1eHVja2J2OVE0SE1UUEJxSUdKZ2Ytd3F1QTg4Zkk?oc=5) — **SDG뉴스** · 12-06 12:23
 
 ---
@@ -195,7 +198,7 @@ modified: 2026-12-07T10:56+09:00
 - [Keralam power crisis: Four battery energy storage systems to be ready only by March 2027](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMS12RGtrRkowR0lQa08xOEN6UC1PVHhvQ0lOU0JLYlo1YzBndjdXdDNhNGh2MmlwYXVwMUx1YjBGUjJTdVlJN0hMQ2JneTk4T1RhWHktYTZZTXl5NFlwbXJkR1l4VTB4OHJsak9GVzlqVlE2ZUlxM2U0a2NHWmdvT3BsamRkOF9ZOXlsTWVzUl91TTdhdkdsUHhiMS1UT1RTbm5WWDdfS2hCM0htNExqeWVFbVJFb2hFSEVQbmxtZkRFeGNJbjA3SXI2U25yaVZrSmtKdE5SczJPS18wQ0JwTVp3ZS0yXzE30gHvAUFVX3lxTE9GcTVRcnEyaWkzS0dSTEctWURCUVoxZXJDT3BoVVpVdVFrZmpKaEV4WnZJRThGNlJMczk4b1JPVm01Zm5ROGJvT2FKOUlfUDJ6aDBVb214TktqcHdKSktvV0l4WFRSdUphNUg1Z1pGNWZoVnRhSHBISzhseEhPQjZ4SGl4WFpIQ1BGWFlmcmxNbm5XWlVVdEY3T0FacFRhWDE4cTc1ZFBCaUNvRWlqRzIzSmNNajc3bk1mUXA5d0VFSHQ2X3ltdEkzc3VkR0wxVWJONEZRcTJ2TWFUSW5uczFraDhNVFNtYlhoVFF6RXJF?oc=5) — **The Hindu** · 12-06 23:04
 - [BW ESS, Wattmen to Develop 500 MW Battery Storage Portfolio in France - News and Statistics](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSmd3MEltZkJPeVZWdF82cmRIVXUzcEMzQnFZM0w1eUxfLWF3bG5IOG52bV81ZVFLTmRDbU5oTU1uZmFRQzc0SE9lRGIyN2xRUHlsN3FIWW9aVXlwd1NYOXg1Nmk1VFVrODhrYWdHRnhuM1BGdmVWeGlxc0FENWxyamI1bVhpUzRLMENObnB3b2VMdkJYMS1abHBqQUNORGJYc0gzRlh3?oc=5) — **IndexBox** · 12-06 19:31
 - [Roscoe Approves Solar and Battery Storage Project Expected to Power 1,300 Homes](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjc2MWRKT0pXUGZBN282NVQtdko2ZlJKR3V6cHluVjlsWjRUdldkMFFYV01NLVB4bF9UaHFXUTA0dmhBekh3MmJUMzZLMDZ4MmNBZnItRjYtTjZDSUVaN0VQbmdWS09wSGVtUjBKYmU5TERncUlpam9Wc1ZQWDN6Qlpma0JIMFY2VTRjd1JjQ0tXd1dlZ0JOaDdRQjZuWmJjQTdsNE1B?oc=5) — **Rockton-Roscoe News** · 12-06 12:26
-- [Belding India Ltd secures LOI for BESS project](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMloyZUkxdEFCX0Z2YzFtalpSN1dRTEpoeXVLZGUwZkpydFA2bk1VWWJ3akcweElJb29TZVMzMzR0c2lfakZaSmg3UkxjamZRSVdNY2JlZ3FOUHhCV2FfS0MyN0xHSWZyNjYxNjh4dlhHVENCX1JxaGZkdENtUDlCM1BoRGJFRVVBZWc?oc=5) — **EquityBulls** · 12-06 02:18
+- [Forte Bess \| Club Soccer \| College Soccer \| College Soccer Recruiting \| Elite Soccer Shop](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYktPckIxUU5JTEpMbUJpdEhiNzltY0JCdWFoVWk5eHJURlMtUm1yei00Qi04NkVEcW5WV0JEbFNOd2hUS3B0YmVpOUxRRVZtQmVZbGVFQXhjUDB4emFJYVVhRkJnbjVVdnp1Y1lad0k2NEUyYkRkZlZ1Y3VZdEJwUW53VEJuWDN5Q3VCUFNqS29qa0FMTU80?oc=5) — **Top Drawer Soccer** · 12-06 08:45
 
 ---
 
@@ -242,8 +245,9 @@ modified: 2026-12-07T10:56+09:00
 
 ## 탈석탄
 
-### 국내 · 2건
+### 국내 · 3건
 
+- [석탄발전 폐지 대응 ‘정의로운 전환 기금’ 추가 조성](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xLTRpSzIxenhWenJpaWZDc1NudG9MUWozaURZY25BODFKT2hsNWN5ZktxWEpiRzBlWHlDT3Y3Y3JncktsQlFTUjZYX3lQOWRNazdBUUpydG1SLTNtS0ktcTV0cnZfdXdfYVHSAWxBVV95cUxOVjZoa0FzbE1DaGxiczZOa0ZfbzZQcEJEWElLQi1pUjRLVXNyaW1wem9iZG1xSVpUd2FSNldKUDVhMXh2VWFXSmRKeXdGTEhpU05Ub2NFcFc0YTNub2s2WXRGSmpxdkRTSm5mQ2I?oc=5) — **충남문화신문** · 12-07 09:18
 - [탄소 배출 1위 중국, 청정기술 수출도 선두…석탄 병존 속 두 얼굴의 중국 에너지](https://news.google.com/rss/articles/CBMigAFBVV95cUxPeDE1UDBwa2VFWlBELXpKVVdqbmxYdjZwakJzdVRYYlBSSnZERFgxOGZ0X3ltVlV5UFdQUWc2X1ZUd1FaMmlMZmhaNFBqR3FZYlh2ZG9MNTd5N1JMcFJmM1BXZnYtQmpSTGVIYjJFVEJnZlBkcUQ4RXZhcWxuYmRnSg?oc=5) — **글로벌이코노믹** · 12-07 05:00
 - [탈석탄-AI 시대, 적절한 원전의 비중은? \[기고\]](https://www.hankookilbo.com/news/article/A2026120410500005556?did=NA) — **한국일보** · 12-07 04:31
   - 첫째는 탄소중립을 위한 탈석탄, 둘째는 인공지능(AI)과 첨단산업 성장에 따른 전력수요 증가이다. 2024년... 여기에 탈석탄 문제도 있다. 2025년 석탄발전량 약 171TWh는 한국형 가압경수…
@@ -252,8 +256,11 @@ modified: 2026-12-07T10:56+09:00
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 8건
+### 국내 · 9건
 
+- [인천시의회 환경교통위원회, 시민 중심 에너지전환 해법 모색](https://www.kgnews.co.kr/news/article.html?no=922566) — **경기신문** · 12-06 13:48
+  - ‘에너지전환 거버넌스 및 도심형 태양광모델 수립전략 토론회’ 공동 개최 인천시의회 환경교통위원회는 지난 4일 시의회 본관 3층 환경교통위 회의실에서 인천지속가능발전협의회와 공동으로 ‘인천시 에너지전…
+  - 관련 보도 1건: [서울경제TV](https://www.sentv.co.kr/article/view/sentv202612070062)
 - [고려아연, CDP 기후변화 평가 A-등급⋯재생에너지 전환 확대](https://www.autodaily.co.kr/news/articleView.html?idxno=602779) — **엠투데이** · 12-06 17:56
   - 고려아연은 국내외 사업장의 재생에너지 전환도 확대하고 있다. 지난 9월 전략적 파트너인 한화신한테라와트아워를 통해 국내 태양광 발전소에서 생산한 전력을 20년간 공급받는 계약을 체결했다. 계약에 따…
   - 관련 보도 1건: [철강금속신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HbVpDeXhSaHE0RFJPVGtlMEF2QWprdmV3czYwX3FOTHhMQUIzdGtWeThxRjJ3Y1hVOU4wdEJmNFQ4cmV1ZGlMNWlBbzVfUW1TRXptZ1FTQV92WFJacEJyTFA2aUpFNWVoZVE?oc=5)
@@ -264,15 +271,14 @@ modified: 2026-12-07T10:56+09:00
   - 올해 포럼은 '한·중의 탄소중립을 위한 에너지전환과 전력기자재 산업의 역할'을 주제로 열렸으며, 2명의 중국 연사에 이어 '변화하는 중국 경제, 우리 기업의 대응전략'을 주제로 발표한 김소현 KOT…
 - [인천시의회, 시민 참여형 에너지전환 해법 찾는다...도심형 태양광 모델 논의](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oQnF6bzM1NlM0NXo0cVM2RjR5S3U2dUlvbEpRbFU2TEF1eUM3VUhycTdfS21IMlZrTUFLTU9TUzBuWmNHeGd1eGhtTGVIMHpoWDZ0Rm1NajNobWpuZlNaT1JNQnNqRVk?oc=5) — **경인신문** · 12-06 21:08
 - [산업 AX 키우는 울산, 노동·에너지 전환도 함께 가나](https://news.google.com/rss/articles/CBMic0FVX3lxTE91R21scmYweWRFVVZkdkJqbDczMlZjMGFlRU5Fbkk1RFN2a0ZIbHg5blFPYzk3enBJRTUtOFE2RTkyME1aa3kxS25GSnRhZlJhMHlzSVJjUl9kcHp5ZjhyYkpOYnpSblZTVFZPQ1ZoZVVPd28?oc=5) — **울산저널i** · 12-06 16:36
-- [인천시의회 환경교통위원회, 시민 중심 에너지전환 해법 모색](https://www.kgnews.co.kr/news/article.html?no=922566) — **경기신문** · 12-06 13:48
-  - ‘에너지전환 거버넌스 및 도심형 태양광모델 수립전략 토론회’ 공동 개최 인천시의회 환경교통위원회는 지난 4일 시의회 본관 3층 환경교통위 회의실에서 인천지속가능발전협의회와 공동으로 ‘인천시 에너지전…
 
-### 해외 · 6건
+### 해외 · 7건
 
 - [Young Indonesians call for climate justice and fair energy transition](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXJRaEx4NmQ1azU3YnNVZC1qX1BjLVJOY0pGVTBBSlpFRGwxRFlNc3hFdlhXUk1vMWFNVDRMMDFPQ1Z4SnF0bGVBRUEyWkxLN0JOQVVycWdWSF9pMlJ5OGJWeHlJaDdmMUVKeW1KSVpxT0V2ZXRZNkZxN2dZV2xqLWlGTUVWTmF4V3huNDBXTk1oMS10aXc?oc=5) — **tanahair.net** · 12-07 10:18
 - [Australia's Energy Transition Must Also Be a Transition of Power](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVveVdKY2FuekVRY3RJbXZ5N2RCV0pZV09FUkN2VzBMUWVIRnFHRWRhZHo4R2t2TksyMkw0cEpFNmc4anRhd3FkdWlwbDFydDJFdHhhamxKVmJ1QWNyUWlJZEJTWDJqcUtGaDFhUUxRdmFaVW1nZGk3RjZlcEFPZUhhaE5FdHhWSzZfanM5bXZDWFVXLUxTZjdjSVFWc1hLSE05WndUSQ?oc=5) — **Business News** · 12-07 07:30
 - [China dominates green technologies, but carbon emissions continue to rise amid dependence on coal and a slow energy transition](https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGZ4aXp2ZWd0M185S3hYTXJJeVAzTWZFemNwZlNoSkEzY1FRUF85MnlhUS11aUZFMXRJV0pyR2VRUTR1SUZUWTRRU0JvZWNROU04V2tuVmlOdC1LVUVocGN3Vi0tejJmbVdHVS11SEh4U3ppRERuSWUtUWZsVm5KV0c1NGxBUWY3dWVtRXNITGxrbTlZT0VyTVVLa09YWUdmYTE1YTVPX2RRbVlV?oc=5) — **Informat.ro** · 12-06 20:24
 - [Energy Transition and Industrial Supply Chains: Italy and Europe’s Competition for Industrial Value](https://news.google.com/rss/articles/CBMiywFBVV95cUxPS3hIczhwYVFaLXV2OEg1VlI0M2M1VUNRa1MwVzlfTGllWkdsMlJmdEdNbUZ0MXBtVlJnR1FjZ19WRFBqZjFSMFFHcTZMTldIOFE1VU5KelJKalV3ZzF1VjU4SXVGS3cxM1B2OVluTldnY29mZTgwVlJHZ2VsWFotZlJwUGFFVk43VmNraFNoTjZQTEh1Y1pySHZyRWhUYXdLTDJpR0c4VWJOanVwcW8xdGNtY0pYb3k3Qm9SeU5RamhDdmRyaUNsbFRlTQ?oc=5) — **https://debuglies.com** · 12-06 19:30
+- [Falling US Copper Prices Could Affect America’s Clean Energy Transition](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdm5oTW9lem45MDFGcFROSzJYUjRsVFl2UjgwV2s3OU4temFfS24zUDFCVjJFWk82NEF2N2RLdWdnNlc2eGQ1Q0hzRkhNalVWeEU3eVl2TXlLVW02dU5LOUlXWHlCeFVSb1Z5VG1NLTRDNHlGVG1hZXhqcGhaTUhRUGJWdTdsT21wNEVqV3RPRFRTZ3ctWEY1MUhsdm5XN0w2X0dnOUtNY1oySEQ0?oc=5) — **Green Prophet** · 12-06 15:32
 - [Explained: How pumped storage hydropower can support India’s clean energy transition](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFVjOHZ2ZnAzQlRYSHNJRXAxNno5NVZsVjE2aFhnZDF1U1QtQlMzZGVPTkxGY21IZTA1aW5LRUVTdjJpNlRPdXU4UVJxdzlqZ1p2NS10Ynd1NTFtYUgzWjN1X2ROQ0tnYkVnMUlLbUItaVBvR250OXB1UU4xczM2SGlmSnkxOXM1djdKc1JPY2x6M0N5dVZQSFZtU2loMjVvbk9TZ0xXQjBGaU9r?oc=5) — **DD News** · 12-06 13:07
 - [Private sector asked to play bigger role in Malaysia’s energy transition](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUJVckFmQ0VWQndTUGVwMTE1MnI3QnBldzdEdHJUNUtCX0tRcEk3bUNnTmZQanh3VmJjeGhubzQyb21RZkF1YmtMNm5BTjA5YmtLOXRfWjFFMkd2ZVJEeFdsRk1reWFFc2JVZllaaVBwekVyMnNWdWtMbkh5cTI5Tk1CTGZJQmVVV1hrYVE3UHdWZ1RKcjNSOEs0RUpBZmZk?oc=5) — **The Sun Malaysia** · 12-05 16:29
 
