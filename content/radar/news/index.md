@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-07
-modified: 2026-12-07T11:49+09:00
+modified: 2026-12-07T12:34+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-07 11:49 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-07 12:34 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-07|12-07 클리핑]] — 기사 **140건** (국내 102 · 해외 38)
+> [!example] [[radar/news/2026/12-07|12-07 클리핑]] — 기사 **152건** (국내 112 · 해외 40)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -19,10 +19,12 @@ modified: 2026-12-07T11:49+09:00
 
 ## 탄소시장 / carbon market
 
-### 국내 · 9건
+### 국내 · 10건
 
 - [바이오차·광물탄산화도 배출권 인정…한국 탄소시장, 배출감축 넘어 탄소제거 산업으로 확장](https://news.google.com/rss/articles/CBMibEFVX3lxTE9DY2luLUFZRkJBazZfTXJNX3lMNThOVFMyQ3hjZHB6NHRWU2hnWENZUlEzTVFzQWs5ZHJfZzlaUkhkUl9JZzNleDRhYWpPZU15NHo0ZEJkZTQ2V3BTWTBHNGN3QzBXUDkyNlV2MA?oc=5) — **ESG경제** · 12-07 10:07 · 배출권거래제 / ETS · 자발적 탄소시장 / VCM
   - 관련 보도 1건: [ESG경제](https://www.esgeconomy.com/news/articleView.html?idxno=17662)
+- [S&P글로벌, 탄소크레딧 가격지표 108개 폐지 추진…국제 인증·사업 유형별 가격평가로 전환](https://www.impacton.net/news/articleView.html?idxno=31004) — **임팩트온** · 12-07 12:12 · 자발적 탄소시장 / VCM
+  - 글로벌 원자재 가격평가기관 S&P글로벌이 자발적 탄소시장의 대표 가격지표를 폐지한다. 폐지 대상은 탄소회피·제거 크레딧 통합지표와 가정용 기기 크레딧 가격지표다. 시장 참여자들이 포괄적인 대표 가격…
 - ['생산비용' 된 탄소…CCUS는 이제 '필수'\[판으로 읽는 경제\]](https://news.mtn.co.kr/article/2026120708554236653) — **MTN 머니투데이방송** · 12-07 09:48 · 자발적 탄소시장 / VCM
   - 주요국에서는 정부 지원과 탄소시장 연계를 통해 민간투자를 확대하려는 움직임이 이어지고 있다.◆한국 3만원·유럽 12만원…'생산비용' 된 탄소지난 4일 국내 배출권시장에서 2026년 이행연도 할당배출…
 - [국내 탄소배출권 1.2% 상승…유럽·미국은 하락](https://www.financialpost.co.kr/news/articleView.html?idxno=305279) — **파이낸셜포스트** · 12-07 09:34 · 배출권거래제 / ETS
@@ -60,11 +62,12 @@ modified: 2026-12-07T11:49+09:00
 
 ## 배출권거래제 / ETS
 
-### 국내 · 7건
+### 국내 · 8건
 
 - [KTR 개발 CCUS 분야 온실가스 감축 방법론, 국내 1호 국가 배출권거래제 등록](https://zdnet.co.kr/view/?no=20261207072947) — **지디넷코리아** · 12-07 07:30
   - KTR이 개발한 CCUS 분야 온실가스 감축 방법론이 국내 1호 국가 배출권거래제 외부사업 방법론으로 등록됐다. 외부사업 방법론은 배출권거래제 참여 기업 외부 배출시설·활동 등에서 발생하는 온실가스…
   - 관련 보도 1건: [Dosya Haber](https://news.google.com/rss/articles/CBMib0FVX3lxTE5VOXo0dnVpc3RoU3FzbVBPUFdwSHdtTTJnWXMxU2g1SVdPckFac2tLNU13WGJFQ3hiejM0UUV4dWJ1TXFJMHpUY1hlZnBDMmlJYmxqMDZLRV9kWFFlNEtJVTBnZ3NDdHgxMnVOZ083bw?oc=5)
+- [하이엠솔루텍·비에스에코앤모어, 폐냉매 회수·처리 첫 탄소배출권 발행](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xVkx2ekxpaDQwVVBNZnBId0ZKQlpiNzhGNnd3bVNJOTJKbXRja21wbmx2NllWcnBPeXd5aUJESjdVeFNyUk0zNlUzUFotdGVINmxRUEo2djgyeGpkWkRhclNQeWJwUQ?oc=5) — **콜드체인뉴스** · 12-07 11:53 · 냉매
 - [한국 탄소시장, 감축 넘어 제거 산업으로 확장...바이오차·광물탄산화도 배출권 인정](https://news.google.com/rss/articles/CBMibEFVX3lxTE5McDR5Q01BSXVyblFwM1ZaQjNYWDZoVFZBM1pCb2xsaG9WUUhxSWJnUWlyemhmdEtIczhmenBHbnZOZGVaRDFiV1VSemJXa19zYnk4bDRrVnJYQzljOFV3RmJLXzRsS3ZxMndRSQ?oc=5) — **https://www.climatepol.com/** · 12-07 10:54
 - [\[해설\] CCUS·CDR 실적 배출권거래제 활용 길 열렸다...‘광물탄산화·바이오차·갯벌’ 새 문 열어](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMzhBYnM5MGpSSGVXam1YWU1Fb25EZzY1Tmx6a2djTzFPdzdaQzNCYVc0VlVJZ2JYei1zOTdqZ3FCdTR0RXZ2amlsLS1tWktHbkJqZ3g4QTUzRFpCejBNaVMtRnliNEE?oc=5) — **산경e뉴스** · 12-06 21:33
 - [비싸진 LNG에 ‘석탄 의존’…탄소배출권 부채 3배로](https://www.khan.co.kr/article/202612062029025) — **경향신문** · 12-06 20:29
@@ -108,13 +111,29 @@ modified: 2026-12-07T11:49+09:00
 - [HD건설기계, CDP 기후대응 2년 연속 최고등급](https://www.donga.com/news/Economy/article/all/20261206/135151420/2) — **동아일보** · 12-07 00:31
   - 탄소중립을 목표로 재생에너지 도입을 확대하고 있다. 지난해 국내외 사업장에서 재생에너지 사용 확대를 통해 총 1만2269t의 온실가스를 감축했다. 브라질 사업장은 국내 건설기계 업계 최초로 해외 사…
 
-### 해외 · 1건
+### 해외 · 2건
 
+- [Kenya signs global declaration on children, youth and climate action](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQjIxcVU3cWUzS1VQTVk4MWhOdjljMU5IaWg5WVFYeUdGdzdEYkZua2t2N3NkejRXbi1GQ3lTbDNVT1lldFFieEU4djk3dEpLcU1FeUtvMVNwa003NlJHRUc3eFIyLTFlNXdQR0xSSmYtTF9odTlFRU42aElpQTVZTV9rMGwxRk5GYWxnTUIwelgzbnVFY0g4allIV0o2LVVHc1EzOS1DSWZDQTlMVnZmWnMwbXBBdGpnU3RQU19ZdHplcXQtamFxV0cyV1BCa3lySmdlRTRWNE9qcnhvckROQw?oc=5) — **www.standardmedia.co.ke** · 12-07 01:33
 - [AfricaRice, Global Methane Hub launch Pan-African Laboratory to improve rice emissions measurement](https://news.google.com/rss/articles/CBMizAFBVV95cUxPakQ0V0ZKOXBFMEZlNXhvLTBjR3g1UXdnSi05RUZpcmU3ZjRUOVJUVzUwZXhPNVphVzdfUm1Tbm95cWpvdm40Y2pDb3A3TkZuV0JJbEI5UU5tYmxGQ2sxSnVuZWVZc0hIQnl4VlMzdERfdzdBYWtkU01nd1FyRFpzV0x0Ujh5R1lQV2pWMG9jeERfaHNYT3NfS08zSTNmbDMxTHo3aDNGQUJUZ2loSEYtOUg1aVNneXZBd1U0T2NMbDNNN20wdDZ0MnVtaks?oc=5) — **EnviroNews Nigeria** · 12-06 21:48
 
 ---
 
 ## CBAM
+
+### 국내 · 7건
+
+- [EU 탄소국경세 비용 부담 현실화…정부, 수출기업 대응 지원](https://www.newsis.com/view/NISX20261207_0003897951) — **뉴시스** · 12-07 12:00
+  - 유럽연합(EU)의 탄소국경조정제도(CBAM) 시행에 따라 정부가 첫 연간 신고·인증서 제출 기한을 앞두고 기업... EU CBAM 대응을 위한 2026년도 제14차 정부 합동 설명회를 개최했다고 밝…
+  - 관련 보도 1건: [이데일리](https://www.edaily.co.kr/News/Read?newsId=02233686645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article)
+- [내년 2월 EU 탄소국경세 인증서 구매 시작…정부, CBAM 합동 설명회](https://www.ajunews.com/view/20261207081049241) — **아주경제** · 12-07 12:02
+  - \[사진\=연합뉴스\] 유럽연합(EU)의 탄소국경조정제도(CBAM)에 따른 실질적인 비용 부담이 내년부터 발생하면서... 제14차 CBAM 대응 정부 합동 설명회를 개최한다고 밝혔다. CBAM은 EU로…
+- [EU 탄소국경조정 첫 신고 앞두고…수출기업 부담 줄이기 나서](https://www.nocutnews.co.kr/news/6617935?utm_source=naver&utm_medium=article&utm_campaign=20261207120037) — **노컷뉴스** · 12-07 12:01
+  - 유럽연합(EU) 탄소국경조정제도(CBAM)에 따른 국내 수출기업의 첫 신고 기한이 10개월 앞으로 다가오면서... 기후에너지환경부와 산업통상부·중소벤처기업부·관세청은 7일 서울 강남구 포스코타워 역…
+- [EU, 탄소국경조정제도 내년부터 시행…정부, 수출기업 대응 지원 '합동 설명회'](https://news.bbsi.co.kr/news/articleView.html?idxno=4123111) — **BBS 불교방송** · 12-07 12:00
+  - 유럽연합(EU)의 탄소국경조정제도(CBAM)가 올해 본격 시행된 가운데 정부가 국내 수출기업의 제도 대응을 지원하기 위한 합동 설명회를 개최합니다. 기후에너지환경부와 산업통상부, 중소벤처기업부, 관…
+- [내년부터 유럽 탄소국경세 본격 부과…기업에 배출량 산정·컨설팅 지원](https://www.mt.co.kr/economy/2026/12/07/2026120710304812378) — **머니투데이** · 12-07 12:00
+  - 정부는 7일 관계부처 합동으로 유럽연합(EU) 탄소국경조정제도(CBAM) 대응을 위한 2026년도 제14차 정부 합동 설명회를 개최한다고 밝혔다. 탄소국경조정제도란 유럽연합으로 수출되는 탄소집약적…
+- [정부, EU CBAM 대응 설명회 개최…기업 배출량 산정·검증 지원](https://news.google.com/rss/articles/CBMibEFVX3lxTE15X09aNktSV1lBdG1faFV1LXJTRzE0dXNQcjh6ZXlkQnNieDdoNkpaOWJLMzNHQXVFUGF1enF4OHo1S1ZzS0taOXVyOVVfX19ueDFvOEthZ3ludEtZLTRDZjhTNzVoUUx6QW1tY9IBcEFVX3lxTE1YUDhvNFYweFVQRXdxM29GTTk5Q3VNSkVmeGFvR0NhdHctRGt1eDhEZXgxREFYNmZ0MWM0eUhWSmZhUUs0M2hYblVQdU11Tk1iY0FxR3FTLVhiVHN6SjRoNElRdHhUNXE2MkRhZkJpOVA?oc=5) — **전기신문** · 12-07 12:00
 
 ### 해외 · 3건
 
@@ -214,6 +233,10 @@ modified: 2026-12-07T11:49+09:00
 - [경남 햇빛소득 마을 조성 탄력…전력망 접속 문턱 낮아진다](https://www.news1.kr/local/busan-gyeongnam/6377596) — **뉴스1** · 12-06 16:26
   - 태양광 발전 수익을 공유하는 '햇빛소득 마을' 조성 사업이 정부의 전력망 접속 제도 개선에 따라 경남에서... 도는 도내 41개 마을이 신청한 3차 공모 결과에 따라 올해 선정 마을 중 즉시 전력망…
   - 관련 보도 1건: [https://www.2news.co.kr/](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BZUhRQ21zRHdXd0t1RmpwVDUyZTVMM1dkcGJJZUJEVFlGWDJkTWdMLVFnRjRsVnBlZUtGckhFZW1ROTNOcnRGeXVGOWd1SVNHX2ZSMm5EUlpXZ2ZMUE5BTjEwQ0hnODZC?oc=5)
+- [경남, 전국 최다 '햇빛소득마을' 확보…전력망 우선 접속 기대](https://www.getnews.co.kr/news/articleView.html?idxno=889773) — **글로벌경제신문** · 12-07 12:12
+  - 태양광 발전 수익을 주민과 공유하는 경남의 햇빛소득마을 조성 사업이 정부의 전력망 접속 제도 개선으로 새로운 전기를 맞을 전망이다. 그동안 사업 추진의 걸림돌이었던 전력망 접속 문제가 개선되면서 사…
+- [경상남도, 전력망 우선 접속에 ′햇빛소득마을′ 조성 속도](https://mbcgn.kr/01_new/new01_view.asp?idx=412752) — **mbcgn.kr** · 12-07 12:08
+  - MBC경남)경상남도가 오는 16일부터 시행되는주민 참여형 재생에너지 사업의전력망 우선 접속 제도에 맞춰,주민들이 직접 태양광 발전소를 운영해소득을 얻는 ′햇빛소득마을′ 조성에 속도를 냅니다.올해 정…
 - [기후부, '전력망 주민수용성·러브버그 방제' 등 우수 정책 공무원 44명...](https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750158.html) — **뉴데일리 경제** · 12-07 11:48
   - 뉴데일리 임준환 기자 \= 기후에너지환경부가 국가기간 전력망 건설 갈등 해소와 러브버그... 최우수 과제(3건)에는 ▲주민수용성 제고를 통한 국가기간 전력망 적기 구축 기반 마련 ▲한국형 녹색대전환(…
 - [한전·에너지공단, 햇빛소득마을 전력망 접속 지원…사업 지연 풀리나](https://www.g-enews.com/view.php?ud=2026120711172541491d2373fc0f_1) — **글로벌이코노믹** · 12-07 11:34
@@ -227,10 +250,6 @@ modified: 2026-12-07T11:49+09:00
   - 확대한 전력망 정책을 올해 제3차 특별성과 최우수 과제로 선정했다. 새 정부 출범 이후 전력망 입지가 100건 이상 확정됐고, 전북 신고창변전소는 주민이 자발적으로 유치했다. 한국형 녹색대전환(K-…
 - [전력망 구축부터 러브버그 방제까지…기후부, 직원 44명 포상](https://www.dailian.co.kr/news/view/1723747/?sc=Naver) — **데일리안** · 12-07 10:01
   - 기후에너지환경부가 전력망 구축과 러브버그 방제 등 11개 정책에서 성과를 낸 직원 44명에게 특별성과... 최우수 과제에는 국가기간 전력망 적기 구축 기반 마련과 한국형 녹색대전환(K-GX) 전략…
-- [기후부, 전력망 구축·K-GX 등 우수 성과 직원 44명 특별 포상](https://www.newsis.com/view/NISX20261207_0003898042) — **뉴시스** · 12-07 10:00
-  - 기후에너지환경부가 전력망 적기 구축 기반 마련 등 주요 정책 성과를 낸 직원 44명을 특별 포상한다.... 최우수 특별성과 과제로는 ▲주민수용성 제고를 통한 국가기간 전력망 적기 구축 기반 마련 ▲…
-- [전력망·녹색대전환·러브버그 대응…기후부, 직원 44명 포상](https://www.news1.kr/society/general-society/6377233) — **뉴스1** · 12-07 10:00
-  - 황덕현 기후환경전문기자 \= 국가기간 전력망 건설을 위한 주민 지원체계 마련과 한국형 녹색대전환(K-GX)... 전력망정책과는 지난 9월 15일 송전망 건설 주민 수용성 제고방안을 수립했다. 송전망…
 
 ---
 
@@ -256,7 +275,7 @@ modified: 2026-12-07T11:49+09:00
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 9건
+### 국내 · 10건
 
 - [인천시의회 환경교통위원회, 시민 중심 에너지전환 해법 모색](https://www.kgnews.co.kr/news/article.html?no=922566) — **경기신문** · 12-06 13:48
   - ‘에너지전환 거버넌스 및 도심형 태양광모델 수립전략 토론회’ 공동 개최 인천시의회 환경교통위원회는 지난 4일 시의회 본관 3층 환경교통위 회의실에서 인천지속가능발전협의회와 공동으로 ‘인천시 에너지전…
@@ -264,6 +283,7 @@ modified: 2026-12-07T11:49+09:00
 - [고려아연, CDP 기후변화 평가 A-등급⋯재생에너지 전환 확대](https://www.autodaily.co.kr/news/articleView.html?idxno=602779) — **엠투데이** · 12-06 17:56
   - 고려아연은 국내외 사업장의 재생에너지 전환도 확대하고 있다. 지난 9월 전략적 파트너인 한화신한테라와트아워를 통해 국내 태양광 발전소에서 생산한 전력을 20년간 공급받는 계약을 체결했다. 계약에 따…
   - 관련 보도 1건: [철강금속신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HbVpDeXhSaHE0RFJPVGtlMEF2QWprdmV3czYwX3FOTHhMQUIzdGtWeThxRjJ3Y1hVOU4wdEJmNFQ4cmV1ZGlMNWlBbzVfUW1TRXptZ1FTQV92WFJacEJyTFA2aUpFNWVoZVE?oc=5)
+- [제주 어르신들, 인형극과 현장 해설로 에너지 전환 알렸다](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WZC1JMlBYU18tSnB0TVpxTmtldVk4OUFRZjZyZ0RZRGNSdFhNVXFGamNoVEFQWndoTm5IbEd5MWZUckdwMG16WHhhc3JVd19yQTdsalRINko4bW5ZMElJemFpRmhVTTVj?oc=5) — **제주환경일보** · 12-07 12:05
 - [현대차그룹, 수소·에너지 전환 시민참여 성과 인정…공공브랜드 대상](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zVGRhZThROTB1VU1TZHR0RWhVSkkyd25RNlNqTVlGYzFXZEhJQk9naVE3bGNnNE90UTNOQzdTVFVSSHhBcXhhclZvQUNVeG9kb0dOTFZSVUpRRmRs?oc=5) — **뉴스핌** · 12-07 10:36
 - [강북구, 에코마일리지 평가 최우수…공공시설 재생에너지 전환 추진](https://www.jeonmae.co.kr/news/articleView.html?idxno=1319536) — **전국매일신문** · 12-07 09:56
   - 구는 지역 여건에 맞는 기후위기 대응 사업을 뒷받침할 기금을 조성하고, 공공시설에서 쓰는 전력을 단계적으로 재생에너지로 전환할 계획이다. 정창수 구청장은 "구민들이 쉽고 가까이에서 참여할 수 있는…
@@ -272,8 +292,9 @@ modified: 2026-12-07T11:49+09:00
 - [인천시의회, 시민 참여형 에너지전환 해법 찾는다...도심형 태양광 모델 논의](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oQnF6bzM1NlM0NXo0cVM2RjR5S3U2dUlvbEpRbFU2TEF1eUM3VUhycTdfS21IMlZrTUFLTU9TUzBuWmNHeGd1eGhtTGVIMHpoWDZ0Rm1NajNobWpuZlNaT1JNQnNqRVk?oc=5) — **경인신문** · 12-06 21:08
 - [산업 AX 키우는 울산, 노동·에너지 전환도 함께 가나](https://news.google.com/rss/articles/CBMic0FVX3lxTE91R21scmYweWRFVVZkdkJqbDczMlZjMGFlRU5Fbkk1RFN2a0ZIbHg5blFPYzk3enBJRTUtOFE2RTkyME1aa3kxS25GSnRhZlJhMHlzSVJjUl9kcHp5ZjhyYkpOYnpSblZTVFZPQ1ZoZVVPd28?oc=5) — **울산저널i** · 12-06 16:36
 
-### 해외 · 7건
+### 해외 · 8건
 
+- [HOW THE ENERGY TRANSITION HAPPENS](https://news.google.com/rss/articles/CBMidEFVX3lxTE9QYWpma3FKejhGSHRuZGlIS3hhMV9SR29vUXFhdERvcWx5c09rd3Y2SkFOdmRpb3JfcGdnQTdFd0pIdVRQZmZCQXBXUlBjT2hRUjVhcVMtN3VZNmJnRUU1bUdNY1B5VkVBV01mN0tUYlNpaW1U?oc=5) — **Empire Report** · 12-07 11:48
 - [Young Indonesians call for climate justice and fair energy transition](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXJRaEx4NmQ1azU3YnNVZC1qX1BjLVJOY0pGVTBBSlpFRGwxRFlNc3hFdlhXUk1vMWFNVDRMMDFPQ1Z4SnF0bGVBRUEyWkxLN0JOQVVycWdWSF9pMlJ5OGJWeHlJaDdmMUVKeW1KSVpxT0V2ZXRZNkZxN2dZV2xqLWlGTUVWTmF4V3huNDBXTk1oMS10aXc?oc=5) — **tanahair.net** · 12-07 10:18
 - [Australia's Energy Transition Must Also Be a Transition of Power](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVveVdKY2FuekVRY3RJbXZ5N2RCV0pZV09FUkN2VzBMUWVIRnFHRWRhZHo4R2t2TksyMkw0cEpFNmc4anRhd3FkdWlwbDFydDJFdHhhamxKVmJ1QWNyUWlJZEJTWDJqcUtGaDFhUUxRdmFaVW1nZGk3RjZlcEFPZUhhaE5FdHhWSzZfanM5bXZDWFVXLUxTZjdjSVFWc1hLSE05WndUSQ?oc=5) — **Business News** · 12-07 07:30
 - [China dominates green technologies, but carbon emissions continue to rise amid dependence on coal and a slow energy transition](https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGZ4aXp2ZWd0M185S3hYTXJJeVAzTWZFemNwZlNoSkEzY1FRUF85MnlhUS11aUZFMXRJV0pyR2VRUTR1SUZUWTRRU0JvZWNROU04V2tuVmlOdC1LVUVocGN3Vi0tejJmbVdHVS11SEh4U3ppRERuSWUtUWZsVm5KV0c1NGxBUWY3dWVtRXNITGxrbTlZT0VyTVVLa09YWUdmYTE1YTVPX2RRbVlV?oc=5) — **Informat.ro** · 12-06 20:24
