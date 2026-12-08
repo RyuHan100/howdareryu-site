@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-08
-modified: 2026-12-08T16:03+09:00
+modified: 2026-12-08T16:14+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-08 16:03 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-08 16:14 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-08|12-08 클리핑]] — 기사 **290건** (국내 197 · 해외 93)
+> [!example] [[radar/news/2026/12-08|12-08 클리핑]] — 기사 **292건** (국내 198 · 해외 94)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -125,11 +125,11 @@ modified: 2026-12-08T16:03+09:00
 
 ## NDC
 
-### 국내 · 52건
+### 국내 · 53건
 
 - [현대위아, 글로벌 기후변화 대응평가 3년 연속 최고 등급](https://www.fnnews.com/news/202612080808366575) — **파이낸셜뉴스** · 12-08 08:11
   - 지난 5월에는 과학기반감축목표이니셔티브(SBTi)로부터 해당 목표를 승인받았다. 지난해 국내외 전체 사업장의 직·간접 온실가스 배출량은 23만5707tCO₂eq(이산화탄소 환산톤)으로 전년 대비 1…
-  - 관련 보도 31건: [이투데이](https://www.etoday.co.kr/news/view/2657991), [연합뉴스](https://www.yna.co.kr/view/AKR20261208025300003?input=1195m), [이데일리](https://www.edaily.co.kr/News/Read?newsId=01997526645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article), [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=511938), [뉴스1](https://www.news1.kr/industry/general-industry/6379219), [파이낸셜뉴스](https://www.fnnews.com/news/202612080927504743), [경남신문](https://www.knnews.co.kr/news/articleView.php?idxno=1556938), [헤럴드경제](https://biz.heraldcorp.com/article/10962103?ref=naver), [https://www.catchnews.kr/](https://www.catchnews.kr/news/articleView.html?idxno=131345), [보건신문](http://www.bokuennews.com/news/article.html?no=288321), [뉴스클레임](https://www.newsclaim.co.kr/news/articleView.html?idxno=3085917), [노컷뉴스](https://www.nocutnews.co.kr/news/6618476?utm_source=naver&utm_medium=article&utm_campaign=20261208100547), [퍼블릭뉴스통신](http://www.ttlnews.com/news/articleView.html?idxno=3170276), [뉴데일리 경제](https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850081.html), [더팩트](https://news.tf.co.kr/read/economy/2398108.htm), [스마트경제](http://www.dailysmart.co.kr/news/articleView.html?idxno=133776), [updownnews.co.kr](https://www.updownnews.co.kr/news/articleView.html?idxno=319926), [CNB뉴스](https://www.cnbnews.com/news/articleView.html?idxno=1027088), [www.sidae.com](https://www.sidae.com/article/2026120810352866555), [전자신문](https://www.etnews.com/20261208000192), [워크투데이](http://www.worktoday.co.kr/news/articleView.html?idxno=93411), [인더스트리뉴스](https://www.industrynews.co.kr/news/articleView.html?idxno=91030), [라이센스뉴스](https://www.lcnews.co.kr/news/articleView.html?idxno=212738), [포인트경제](https://www.pointe.co.kr/news/articleView.html?idxno=89024), [1코노미뉴스](https://www.1conomynews.co.kr/news/articleView.html?idxno=51913), [대한경제](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081333529360422), [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=512067), [비즈월드](http://www.bizwnews.com/news/articleView.html?idxno=154475), [빅데이터뉴스](https://www.thebigdata.co.kr/view.php?ud=202612081323461253d0a8833aad_23), [비즈트리뷴](http://www.biztribune.co.kr/news/articleView.html?idxno=363942), [디일렉](https://www.thelec.kr/news/articleView.html?idxno=66516)
+  - 관련 보도 32건: [이투데이](https://www.etoday.co.kr/news/view/2657991), [연합뉴스](https://www.yna.co.kr/view/AKR20261208025300003?input=1195m), [이데일리](https://www.edaily.co.kr/News/Read?newsId=01997526645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article), [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=511938), [뉴스1](https://www.news1.kr/industry/general-industry/6379219), [파이낸셜뉴스](https://www.fnnews.com/news/202612080927504743), [경남신문](https://www.knnews.co.kr/news/articleView.php?idxno=1556938), [헤럴드경제](https://biz.heraldcorp.com/article/10962103?ref=naver), [https://www.catchnews.kr/](https://www.catchnews.kr/news/articleView.html?idxno=131345), [보건신문](http://www.bokuennews.com/news/article.html?no=288321), [뉴스클레임](https://www.newsclaim.co.kr/news/articleView.html?idxno=3085917), [노컷뉴스](https://www.nocutnews.co.kr/news/6618476?utm_source=naver&utm_medium=article&utm_campaign=20261208100547), [퍼블릭뉴스통신](http://www.ttlnews.com/news/articleView.html?idxno=3170276), [뉴데일리 경제](https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850081.html), [더팩트](https://news.tf.co.kr/read/economy/2398108.htm), [스마트경제](http://www.dailysmart.co.kr/news/articleView.html?idxno=133776), [updownnews.co.kr](https://www.updownnews.co.kr/news/articleView.html?idxno=319926), [CNB뉴스](https://www.cnbnews.com/news/articleView.html?idxno=1027088), [www.sidae.com](https://www.sidae.com/article/2026120810352866555), [전자신문](https://www.etnews.com/20261208000192), [워크투데이](http://www.worktoday.co.kr/news/articleView.html?idxno=93411), [인더스트리뉴스](https://www.industrynews.co.kr/news/articleView.html?idxno=91030), [라이센스뉴스](https://www.lcnews.co.kr/news/articleView.html?idxno=212738), [포인트경제](https://www.pointe.co.kr/news/articleView.html?idxno=89024), [1코노미뉴스](https://www.1conomynews.co.kr/news/articleView.html?idxno=51913), [대한경제](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081333529360422), [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=512067), [비즈월드](http://www.bizwnews.com/news/articleView.html?idxno=154475), [빅데이터뉴스](https://www.thebigdata.co.kr/view.php?ud=202612081323461253d0a8833aad_23), [비즈트리뷴](http://www.biztribune.co.kr/news/articleView.html?idxno=363942), [디일렉](https://www.thelec.kr/news/articleView.html?idxno=66516), [브레이크뉴스](http://www.breaknews.com/1257828)
 - [세아상역, 글로벌 기후변화 대응 평가 최고등급…업계 유일](https://www.hankyung.com/article/202612085753i) — **한국경제** · 12-08 09:21
   - 세아상역은 2024년 과학기반 감축목표 이니셔티브(SBTi)로부터 2030년 온실가스 감축 목표와 2050년 탄소중립(넷제로) 목표를 승인받았다. 국내 의류 제조업계에서 넷제로 목표를 승인받은 첫…
   - 관련 보도 5건: [매일일보](https://www.m-i.kr/news/articleView.html?idxno=2028283), [이코노미사이언스](https://www.e-science.co.kr/news/articleView.html?idxno=141698), [KPI뉴스](https://www.kpinews.kr/newsView/1065578174652668), [소비자가 만드는 신문](http://www.consumernews.co.kr/news/articleView.html?idxno=769985), [이데일리](https://www.edaily.co.kr/News/Read?newsId=03161926645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article)
@@ -138,6 +138,8 @@ modified: 2026-12-08T16:03+09:00
   - 관련 보도 3건: [머니투데이](https://www.mt.co.kr/industry/2026/12/08/2026120808375381544), [쿠키뉴스](https://www.kukinews.com/article/view/kuk202612080017), [식품저널 foodnews](http://www.foodnews.co.kr/news/articleView.html?idxno=121319)
 - [\[보도자료\] 기후대응위, 제3차 산업부문 저탄소 전환정책 포럼](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yNTJnWmlRdHBLS01ueGFWOThIbjhEUlZ6LUk1QkJuR1YyX2UtVmEwcTg4NmVoN0MxU2xMRmNVS0pnREFXdDZDMzh2UVJzOFc5MmtvRWdoV2lvTDc4Sm9NMXNR?oc=5) — **서울Pn** · 12-07 17:10
   - 관련 보도 1건: [www.ecojournal.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE52SG0xZkFIUDNRVkdNRGRFSVdFb0g2WHN5RWVlczg2QVRtb3hSc2V2M0VuVW4wdFdCaGNDaDFBSHlhZ3FiY2NYQUttYUJ3MkNDT1locEZpaHF1VHZ2dGFwZkU2WnNmZGJ6SHFBeUQwcExBQQ?oc=5)
+- [창원특례시, 한국ESG대상 환경부문 대상…온실가스 감축목표 143.4% 초과...](http://www.breaknews.com/1257792) — **브레이크뉴스** · 12-08 16:04
+  - 2025년 온실가스 감축 실적이 목표 대비 143.4%를 기록한 것이 주요 성과로 꼽혔다. 창원시는 8일 국회도서관 대강당에서 열린 시상식에서 환경(E) 부문 대상을...
 - [기후 대응도 경쟁력…삼양사·GC녹십자, ESG 성과 입증](https://www.pressman.kr/news/articleView.html?idxno=104881) — **프레스맨** · 12-08 14:30
   - 공급망을 포함한 간접배출(Scope 3) 관리와 기후변화 위험 분석도 병행하고 있으며, 지구 평균기온 상승 폭을 산업화 이전 대비 1.5℃ 이내로 제한하기 위해 2030년 온실가스 감축 목표도 강화…
 - [기후대응위, 석화산업 사업재편과 탄소감축 연계 논의](http://www.e2news.com/news/articleView.html?idxno=336867) — **이투뉴스** · 12-08 14:28
@@ -152,11 +154,10 @@ modified: 2026-12-08T16:03+09:00
   - 사업장 폐열 재활용과 재생에너지 전환 등 온실가스 감축 활동을 비롯해 기후변화가 기업 재무에 미치는... GC녹십자는 2050년 탄소중립 달성을 목표로 생산시설의 친환경 에너지 전환을 추진하고 있다…
 - [삼양사·세아상역·아모레퍼시픽·롯데칠성, CDP 기후변화 평가 최고등...](https://www.asiatime.co.kr/article/20261208500115) — **아시아타임즈** · 12-08 10:48
   - 2030년 온실가스 감축 목표를 상향하는 등 탄소중립 이행 체계도 강화하고 있다. 글로벌세아그룹의 의류제조수출기업 세아상역은 기존 B등급에서 A등급으로 평가가 상향됐다. 국내 의류제조수출 업계에서…
-- [세아상역, CDP 기후변화 평가서 'A등급' 획득…의류업계 유일](https://www.cstimes.com/news/articleView.html?idxno=731004) — **컨슈머타임스** · 12-08 10:24
-  - 세아상역은 2024년 2030년 온실가스 감축목표와 2050년 넷제로(Net-Zero) 목표를 SBTi로부터 승인받았다. 넷제로 목표 승인은 국내 의류제조업계 최초다. 세아상역은 태양광 설비 도입…
 
-### 해외 · 8건
+### 해외 · 9건
 
+- [ADB approves \$650 million for PH climate reforms as climate budgets hit 38%](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0VLZlJzQ2hIMjJuRDRMWjJOY1JPYkxwcmhpS0s2TlhpMmtTbW1KVXZGR0lUd3VCM3FJaGRCVVhoUHhPZFVnYWJ6ckVnbGd5MC1UWlhtOTNIcG9tSjhNa20tRjNsVHFTWUpvTkg5ZjhPWWVSUDNVa2g2aHFIOHlMNmRFSUFxODVu?oc=5) — **astig.ph** · 12-08 15:40
 - [ADB Approves \$650M Loan to Boost Climate-Resilient Investments in the Philippines](https://news.google.com/rss/articles/CBMif0FVX3lxTE93VjBoeVhDNG9JQWh3Mk1ZbjdKcjhyemZoTWhDX25xcU8yWXBpZms3dnpMcm9KQ2tfUXpDU3pyUnhsb19zZkRNTnJOUnB1U1BTaHdrSWIxVDd0SkhxaU05RHRUUVhXS0x3MDQ0VUx1Z05qNlBrbFJQaklLR2IwWm8?oc=5) — **Daily Tribune** · 12-08 14:40
 - [Greens warn NZ is heading for multiple misses on climate change goals](https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2p3YjZ1T2lBU0tYMlFHeXVvU2g3M3Z2dHNUYUtnTGVfeU5nOFRCS1JWcWdzOEQyYlFxUVZKdHZ5eDJQWk82N2hZei1CdkJHV3RkSWFZLTc5WkR0NXVMM0Y1SXBpR1ZoQU94a1E0RzF1ZlQ3WTVwT05JcG9nNU9tSGk3TjNIV29WQ21zWmdrdGpIZzJZZ09DVUI4VDVnTjhuRnotbXBndw?oc=5) — **The Post NZ** · 12-08 13:17
 - [China’s Climate Transition: Expert Survey 2026](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG5pTWJQbUs3cF9VdGdzZFVudk9DSGt0MVlJa1B2X2JLU0l1SEoybUlVSEJVcnZrZlRRWXhQSUJZVFZxVDBRWlVpTGkwYkxVUV94OTVpR0I5UEdoSFlUNFBLVnpMdm9fUGZmWFNMWmhVSUJ0clVQbWFFUlRWY3VTUFZPVVo1eDNleW1WSlVwaGY?oc=5) — **Centre for Research on Energy and Clean Air** · 12-08 09:00
@@ -232,6 +233,12 @@ modified: 2026-12-08T16:03+09:00
 
 ### 국내 · 12건
 
+- [\[증권UP+\] 증권·가상자산업계, 토큰증권부터 AI 상담까지 디지털 사업 ...](https://www.smartbizn.com/news/articleView.html?idxno=161850) — **스마트비즈** · 12-08 16:14
+  - 토큰증권 제도 시행에 대비한 발행 시스템 구축이 본격화하는 한편, 연말 고객 이벤트와 인공지능(AI) 기반... 특히 전기 시내버스 전환 사업에서 발생하는 온실가스 감축실적을 매각해 수익을 배분하는…
+- [대미 투자 100억달러 시대…AI 데이터센터 전력 확보에 국내 전력기기주...](https://www.pinpointnews.co.kr/news/articleView.html?idxno=512163) — **핀포인트뉴스** · 12-08 16:10
+  - 가스복합화력발전은 비교적 높은 발전 효율과 운전 유연성을 갖춰 데이터센터 등 안정적인 전력 공급이 필요한 시설에 활용될 수 있다. 반면 천연가스 가격 변동과 탄소배출 규제는 장기적인 사업성에 영향을…
+- [에경연, AI·재생에너지 시대 에너지정책 개선방향 제시](http://www.e2news.com/news/articleView.html?idxno=336874) — **이투뉴스** · 12-08 16:06
+  - 인공지능(AI) 데이터센터가 새로운 대규모 전력수요처로 부상하고 재생에너지 발전 비중도 높아지는 가운데... 김종우 에경연 에너지효율연구실장은 건축물 에너지효율 규제의 실효성을 높이기 위해 온실가스…
 - [\[유통24시\] 현대홈쇼핑, 5060 AI쇼핑 도우미 外](https://news.dealsitetv.com/articles/179768) — **DealSite경제TV** · 12-08 14:28
   - ◆현대홈쇼핑, 5060 겨냥 AI 쇼핑 도우미 선보여 현대홈쇼핑은 오는 9일 공식 온라인몰 현대H몰에 자체... 기후변화 부문에서는 온실가스 감축 목표와 이행 실적, 공개 정보의 신뢰성 등을 평가해…
 - [메리츠증권, AI 기반 오픈API 개편…우리은행, 통합 AI 거버넌스 구축 \[...](https://www.sisaon.co.kr/news/articleView.html?idxno=206768) — **시사오늘** · 12-08 14:10
@@ -249,12 +256,6 @@ modified: 2026-12-08T16:03+09:00
   - 국내 통신업계가 인공지능(AI) 데이터센터(DC) 건립 사업에 속도를 내고 있는 가운데 한국이 AI DC 주요... 대표되는 탄소배출에 대한 부담을 고려하지 않을 수 없지만 AI 관련 사업을 주도하…
 - [SK에코플랜트, AI 인프라 사업 확대에 ESG 경쟁력 강화…기후변화 평가 최고등급](https://www.greened.kr/news/articleView.html?idxno=356679) — **녹색경제신문** · 12-08 00:16
   - SK에코플랜트 제공 SK에코플랜트가 온실가스 감축과 공급망 관리체계 개선 등 지속가능경영 성과를 국제적으로 인정받았다. AI 데이터센터와 반도체 등 하이테크 사업 확대에 발맞춰 ESG 관리 역량도…
-- [전력망·AI·재생E...에너지전환 해법, 시장 혁신에서 찾는다](https://www.energy-news.co.kr/news/articleView.html?idxno=230404) — **에너지신문** · 12-07 22:18 · 전력망 · 에너지 전환 / energy transition
-  - 재생에너지 확대에 따른 전력망 혼잡과 AI 데이터센터의 급격한 전력수요 증가, 전력시장 개편 등 국내... 어렵다"며 온실가스 배출원단위 중심의 관리체계 전환과 감축실적 거래제도 도입 검토를 제안했…
-- [경남, 영남권 제조업 AI 전환 중심 도약](http://www.gnmaeil.com/news/articleView.html?idxno=600413) — **경남매일** · 12-07 21:44
-  - 에너지·온실가스 규제) 해결을 위한 AI 기술개발과 실증을 추진했다. 구체적으로 설비 고장을 사전 감지하는 '예지보전', 공정 최적화 및 육안 검수를 대체하는 '공정·검사지능화', 재고와 수급을 예…
-- [\[강대종 교수논단\] 울산 자동차, AI로 기후에 대응하다 ① 도장 건조로...](http://www.ujeil.com/news/articleView.html?idxno=396504) — **울산제일일보** · 12-07 21:10
-  - 성과는 합격 차체 한 대당 가스 사용량, 재도장률, 생산 재개 지연 시간으로 확인하고, 온실가스 감축량 계산에는 AI 운영 전력도 반영해야 한다. 절감량이 비슷하다면 별도 장비 없이 반복 운전이 가…
 
 ---
 
@@ -275,6 +276,8 @@ modified: 2026-12-08T16:03+09:00
   - 관련 보도 1건: [전국매일신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uV2pvLUZjU05HZm9QeVlPRnN1ZTBOMEc5WDBxOHQ5QnBTalloTHI5VGZGZEp6UnYzd0hLZlZPRU00b1F4SWxqcFFTdFc4Mk51RGFnZzJGU2YwZC1la3VmbVpEMEhkeHlwQjZ4Vlh3?oc=5)
 - [LG엔솔 글로벌 셧다운…대신證 "길어지면 대형 ESS 매출 차질 우려"](https://news.google.com/rss/articles/CBMickFVX3lxTE9PWDBfWHRKcmJ5UEtlY2dJU0hCTzR2emM4RXJuNmFqUXpoVnRxR1RET20xME9SZ0FXN1BLWmhpMDJhNVp4M19tZ3hfMEtGOENzd25qMzR2S2o0S2NTazlTbG12X1pjRW1zY2toWTI0NmtpUQ?oc=5) — **KB Think** · 12-07 15:17
   - 관련 보도 1건: [연합인포맥스](https://news.google.com/rss/articles/CBMidEFVX3lxTE5UQ212Ymt1c21yQXdkNzZQR2NOTUphY3A1RllpVk9pdnVMaGtJVTBfalQ2bzloMmY2MFpPVTNDQ21KSU5uVFZfSmxsYWNzQmM1ZXhFRGZMYVl6cnJaVC1YSFRxSUhocWlvNkFVTGZFeUJ6endE?oc=5)
+- [고양도시관리공사, ESS 공동 활용 모델 구축···공공시설 에너지 효율...](https://www.kmaeil.com/news/articleView.html?idxno=661410) — **경인매일** · 12-08 16:12
+  - 고양도시관리공사는 '2025년 스마트 ESS·EMS 설치 지원사업'과 연계한 공유형 에너지저장장치(ESS : Energy Storage System)의 공공기관 의무설치 인정 실증사업 추진을 성공적…
 - [동서발전 진안에 1800억 원 들여 BESS 구축…양수발전 유치 발판](http://www.smedaily.co.kr/news/articleView.html?idxno=367233) — **중소기업신문** · 12-08 14:54
   - ESS 중앙계약시장은 전력거래소가 경쟁입찰로 에너지저장장치 사업자를 뽑는 제도다. 선정된 사업자는 15년 장기계약을 맺고 설비용량 단위당 고정 대가를 받는다. 재생에너지 확대로 커진 계통 변동성과.…
 - [LG엔솔, 셧다운 매출 차질 최대 3000억…美 ESS 조기 복구로 실적 방어](https://www.fnnews.com/news/202612081431426773) — **파이낸셜뉴스** · 12-08 14:35
@@ -286,8 +289,6 @@ modified: 2026-12-08T16:03+09:00
   - 양수발전소 유치 견인·재생에너지 전력 계통 '숨통' 한국동서발전이 전북 진안군에 1천800억원을 투입해 96MW(메가와트) 규모의 배터리에너지저장장치(BESS)를 구축한다. 진안군은 전력거래소 등이…
 - [포스코퓨처엠 18만6400원…북미 ESS용 양극재 장기 공급 추진](https://www.job-post.co.kr/news/articleView.html?idxno=243785) — **잡포스트** · 12-08 14:02
   - 회사는 북미 에너지저장장치(ESS) 시장을 겨냥해 2027년부터 2032년까지 배터리 업체에 LFP 양극재를 19만t 이상 공급하는 합의를 발표한 바 있다. 합의 물량이 실적으로 연결되는 속도는 생…
-- [2차전지株 동반 급등…증권가 “실적 저점 통과·ESS 모멘텀 기대”](https://www.g-enews.com/view.php?ud=202612081327054013923c501012_1) — **글로벌이코노믹** · 12-08 14:02
-  - 증권가도 단기 악재 해소 기대감과 더불어 2027년 업종 실적 저점 통과 및 에너지저장장치(ESS) 중심의 반등 전망을 잇달아 내놓고 있다. 8일 한국거래소에 따르면 이 날 오후 1시 30분 기준…
 
 ### 해외 · 28건
 
@@ -303,12 +304,12 @@ modified: 2026-12-08T16:03+09:00
   - 관련 보도 1건: [Energetica India Magazine](https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3p5WGtOUXJrWlpaTU00a1JYWVZrVmhyVWUxamlpUWdfVDJtZi11VkJxUTFRVzJpZXJOMlhqdG1BUWsxNXFFNG9iRHhqYWVHanBfd1prVVFfY29TNFlrU1o4Q0tkQnNXMnN5bTVfSUlBbllIZ3U1MkRtdHhhbTlBVTZEY1pxLUpva0FKYk13?oc=5)
 - [NHPC Invites Bids For Solar-Plus-BESS Project At 1,200 MW Jalaun Solar Park In Uttar Pradesh](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ04zOU5Mek1GMXhybzh0ODVZcF8xODBKME9jTFlSV0RMT0lCTG91MUxlQWdOaG5EUU85cXBfUVVtUHpMcFhSYjk3N1FRNUJXalpnN3dKWUE0cjR1UWtTR3lqMXZaRWRPYjliNnIzUlhoanFwT0wzOXEzZm0teUFVMUlkeFl2OC1KOHpremY1V19sTmdYNk5zQWJMeDhOdU5uZnBKSXF2ekVTWDVqcW1sQVJybDJ0NVhybkg3RGlKZEY4dFpqb1dB?oc=5) — **SolarQuarter** · 12-07 14:15
   - 관련 보도 1건: [Indian Masterminds](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWw5aG9VQklRRG5vUjJlQVFPbURZdGdiN1g4eU4ydlczNUdnVEJISlNSVGdGNXp1QmVOM0FCekV5ZklhN1JEWW1tMkdSMWhtcndtMUNzazdHUVZTV2swWHNtbUduRlJtSm1sUm1nNGJVRGZCa2h6akVUYVRiZWNIR19XTDNfQWhRSEVjMkF6VFZjZndaSDZSbnByVENCTEpm?oc=5)
+- [Adani Green commissions 3,510 MWh of BESS capacity at Khavda](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbGxuTk0zdjBWOHNNSG5zLUQ2OFczcWlFMEZNNjh5MGdrekhJbktZNl9Mb2ZDa0d4X1lwOGJaUGNqWjV2MmVVWjZwQ3dPY2tOcG9JNmZCa24teFBZVHBMSmVJN0dhZmU4aXYwaHk4UkpQLU9HTnEyRkhfZFRDLVU5Znh4cXgtMkZRUE5xd3lyVFh3V2Jxb3JidjMycERJYlkxYWwyaWwxdUgydw?oc=5) — **Indian Infrastructure Magazine** · 12-08 16:04
+- [Triphos Power to invest Rs 500 crore in battery energy storage](https://news.google.com/rss/articles/CBMifkFVX3lxTE82eWYxaTFDbmN1bEt3NVJTUnJnR1p4WWlPc1lVRHhYbHR6amtSWlNqaW0yQm9hNjlWOGdVU2ZTLXc5ZWxROEJ1UVI4TmFodXpYaXIzMFpSdGZoM2d4Ujl6SDdqcUhhYmt2WElFQzh0dWNBT18tS1k0Tk5sWVNtdw?oc=5) — **Manufacturing Today India** · 12-08 16:01
 - [ENGIE Secures 300 MW Of Battery Storage In Brazil](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWJ0OFR0aG9UNHdTODZBRmhVc1Uxak9jYW44bUFZTnhaQXlQdzRsTTZvYUJvM0JrODBsX3JkNGVtTmpLTVRlYlRnUlIzb3BlZ0prVzdPcWpRWW5yRDIwYU84Z2F1UzNXQkFTREhjOUYxXzZOWXU1VjBpNmczVVgwbGVnR3Y5NDdITUVv?oc=5) — **TaiyangNews** · 12-08 15:31
 - [Azerbaijan begins construction of two more Battery Energy Storage Centers - VIDEO](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWnN1ZE1Kay1LY1FiVVVoYmhjdHVGdTVzb2dIcjd2em1tQ2g3TUxoMk1DNjNBNGJEakUxeEE1YVlBS25CRElqR0E1bWs3QzNjUlhXYVJlZWZKT0pINGRPcVJXV0RrdFRBMi1ZLUpvYTFLX2FXRFJ1TzhaVVB1dXNmVlh0WmRKNE9Ud2RITGRxdWkxajhxY2ExUmtncDBDUlM5eVU0QmVIZ3JvcEhvTVpkX1Q2d2h0Z1lMNGVabE5iQXp6QQ?oc=5) — **Apa.az** · 12-08 15:25
 - [EDF power solutions Australia acquires Holloway BESS](https://news.google.com/rss/articles/CBMikgFBVV95cUxPN3hOcDl4RThTZTZHN2JndlVoUG52dGg4UVVEYkVlUFNKU3hablF2dDRCeVF3V2pJaVdzRXlCTzRtV25hb1RGT19NcDJNNVMzTFlhMkw3Q3hLSlJGaVNRZUg5eVhLTC05SWNQcC1hNUZnckpod0lQdzdZQXgwZ1FGbXgtYmY0YWpiZHhURE5zR2FMUQ?oc=5) — **Evertiq** · 12-08 15:00
 - [Shirley Bess Zunker](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbE5RbzRmcEk3RC1sMmxiTW5XTXVCamZ3UjBZTEEwaWRMNi1pRWlMVkVlOUNXNUU3QXJmVFdiMlJDRk5xR3Y0NXZhbmFWNWphdFFMM2JnRVlVYUxlQy16QVBBb3NqcW5aejRmcTN1V0Iwa2wycW9iNzN1Z3FVd0RLZktsT3JvTXprMi0waXJyYnF4TlFqZ2NvSU81YWVrVENfc216OE9XYno5eUE?oc=5) — **Herald-Zeitung** · 12-08 15:00
-- [GK Energy Secures Rajasthan Battery Storage Project Worth ₹38.84 Crore Over 15 Years; Shares Rise 1.97%](https://news.google.com/rss/articles/CBMid0FVX3lxTE9VUE1DQXU0TnNlUlAxTldwWnJsNFRqVGlmdC1sWEIzdnVVQnNkU0hydGhsaGwyN0otU2lGVnl3T2pkeXZ3R09EM3lEbEFwS2Q1Z21LaVlMeXNpazFfMHFzNjVJeXR3dUVvdTFHdGtHNTBuSFd3cDlV?oc=5) — **HDFC Sky** · 12-08 14:46
-- [HyperStrong’s Global BESS Deployments Exceed 70 GWh](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLTh3RC1xX0thd0RaM25sS2lwRDdPUGdCZDg3MGhCRUhaUVk3WDZ2WWJBR21PV193MEpXOEFJZ2ZYNHBaSGxvWFN4VW11d2VyWVpMQTU2SzdkTEU4VEFrd2xpNmRFVWpKM0lpRHJ5eFFCbVI5Q0NrR1hGdFNmV0Zjd3ZuMVk0bTJTNnVSSUltcw?oc=5) — **TaiyangNews** · 12-08 14:32
 
 ---
 
