@@ -2,12 +2,12 @@
 title: PACM
 description: UNFCCC CDM → Article 6.4 (PACM) 전환·등록 승인 활동 목록. 매일 자동 갱신, 최근 30일 변경 하이라이트.
 tags: [PACM, Article6.4, CDM, 탄소시장, 모니터링]
-date: 2026-12-08
-modified: 2026-12-08T15:04+09:00
+date: 2026-12-09
+modified: 2026-12-09T12:38+09:00
 ---
 
 > 출처: [UNFCCC CDM — Activities transitioned to A6.4](https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html) · [UNFCCC 전환 안내](https://unfccc.int/process-and-meetings/the-paris-agreement/paris-agreement-crediting-mechanism/CDM_transition)  
-> 마지막 확인: **2026-12-08 15:04 KST** · 마지막 변경: **2026-12-05** · 총 **43건** (PoA 16 · PA 27) · 연간 추정 감축량 합계 **15,326,728 tCO₂e**
+> 마지막 확인: **2026-12-09 12:38 KST** · 마지막 변경: **2026-12-05** · 총 **43건** (PoA 16 · PA 27) · 연간 추정 감축량 합계 **15,326,728 tCO₂e**
 
 > [!success]+ 최근 30일 내 변경 4건 (신규 4 · 삭제 0 · 수정 0)
 > - **2026-12-05** 🆕 신규 전환 승인 — [PoA 9626] [DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX) (Rwanda)
