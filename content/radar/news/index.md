@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-12
-modified: 2026-12-12T20:53+09:00
+modified: 2026-12-12T21:29+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-12 20:53 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-12 21:29 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-12|12-12 클리핑]] — 기사 **103건** (국내 33 · 해외 70)
+> [!example] [[radar/news/2026/12-12|12-12 클리핑]] — 기사 **107건** (국내 34 · 해외 73)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -52,6 +52,7 @@ modified: 2026-12-12T20:53+09:00
 
 ### 해외 · 12건
 
+- [ETS: Italia plays a decisive role in halting the emissions trading scheme. Pichetto: we are leading the blocking minority](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEh3amR5bW9xYUdySXQxWnJSYklQX2JLSlhmMHZrSXB3NGpfZ2ZpSXpyYkdiVGZobWlrVjJDdGhpWU8zUG5DcHZNS0xQV2pycUtqeldsb3BOUEZRbE42bW15QW5sZEhSdW1UWUtaRFR2ZnU1VTlOaUdSVWVMamN4TXN0YXFnSVlMbXFrRTNKUUlWMk5Bb3JWcVExb0hTdzdHS0dLQ205MDRhdk0?oc=5) — **Il Sole 24 ORE** · 12-12 20:57
 - [ETS: no agreement between governments on revising the emissions trading scheme](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWjRQbHgtaDJuZ3J1d3B5RTl5ZDN5dm0wdmlqRDlkNS1tQm4yQS1yQURfMmtBVnJwVGxBMWZVaFVzNDJhcVMySHpieUVncU1Wc3AzbG9IQnRHUV9ObWtMWUFRVkQ1Q3JCcjhKVjJFbUg1OUpwd1V0N1RPTms5QU0wNE5vY25zYmNFa2F5cy1tN0VsallhbFJKbHlUbG8wLW9pc1RXM01oS0gwaVlqcjUxR3VKa1VwYnlz?oc=5) — **Il Sole 24 ORE** · 12-12 18:32
 - [EU ETS reform stalls after late-night talks, adds pressure to MFF deal](https://news.google.com/rss/articles/CBMilAFBVV95cUxQUVpvZkNUMjZxbnNQN09kUzJnWmw0Sjh5cE0zNWZsOEVjWHljRWVDcTRwZVQtTXhMZTdXOWNWaVdjTDdBSTg5MU4xM1pocnNUckV1cExoZC1BTEVHRGEtLVJMNDBlWlFRamJfOWNPZG5kTHp1Vk1Qa3R4U1YwRHowNGtZa0JBdm8zUTZOU1NiS0lvT3Ff?oc=5) — **EUalive** · 12-12 16:02
 - [Portugal Hopes EU States Reach Ambitious Deal on Emissions Trading Reform](https://news.google.com/rss/articles/CBMigAFBVV95cUxNejhONW1kREpqUFJFM2NkRFhGQU5CUFEtb0hSV080aVVnRk1Ud1hwbzA4Y0hKUllOMThOcmVfM3hRZ2FubE94cDVBc1lIU2d5QlVOV0V5a0RjeG9nbXdtanhPcUR3OUFNdkdZRXo1Wk16MlBJU3RpOFlDTlhWOFpJcw?oc=5) — **Wisevoter** · 12-12 13:23
@@ -63,13 +64,12 @@ modified: 2026-12-12T20:53+09:00
 - [EU adds Egyptian ports of Damietta and Abu Qir to its ETS list, leaves Nador out](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNWNCUDdOZnE2Rk50X3I3NEZCWVE4REVLTWFNN0oyWWxESG5mUzNIWnVRMldjVkNybVdsVUlYRlJSRGF0emFPODk3NWstelQ0SXNuTWlVMFI2OVdqSGljeHRjT3VsYnc4cVFHR0NsSW9fUXk3amlmX2hnZEl4THJ4bE9pMHV2cjdwbldCeGhhX3dudFJKaGlKQ2ZONk1DMnI3bDJTVmd2ODE3M1NXMGZDYWtKVjNHRV9ZNFpFY2lGOHJOQ3B2?oc=5) — **Data Portuaria** · 12-11 23:15
 - [EU environment ministers struggle to agree on revision of Emissions Trading System](https://news.google.com/rss/articles/CBMizgFBVV95cUxNSUFoZ2IwbFExTmpRTEhnSGhYSDM0WXEyenVfd3UyYndUa19qZ1puN2ZjWjlub0xPbTlmUkJyVXp3XzExQ0dMelVka3BHRHoyVWZsY0FwRXpBeHRpandFNTZKOXdYOERFXzlkamJlbjRndzNJSGJab0NoUEE4S01iTGZPQnBGWTRnYlY3dTh5M3VrM0phMlBMZ0RvTUN3VkY1NFBZR2pMUG9aVlBPQWtTR0lDSmFNdnlsR3pxdVRMandRdDJ5a3duVEFBVnhSUQ?oc=5) — **Agence Europe** · 12-11 08:00
 - [Agreement on ‘ETS’ market stability reserve formally adopted by EU Council](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaktYcUdVNk1nb0JTb09PT3Y2Mi1rQ3BuNU91bkxsa0hSR2tta25DQnJ2cW5HcnoxZzh2clUycU9QOTRnS1JwajBBTF9ac2tFXy1JVkRab1NON0tGWUFIM1JWTGd1NzlLVUx2NWxnVzVQVmpGN0dQdFNsX1QzR1lmd0Q2SlhtQm9yQTI2Umt5bU9HMEgxYVQ4OEZVSEFLWFhGLTFfWFhkM2oycXczNDR3dDZBRVdVNFdVaFRJYTY3aVlXUQ?oc=5) — **Agence Europe** · 12-11 08:00
-- [Revision of ETS – Member States abandon extension of scope to non-European flights](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcEFuemVCRm9qaW5mZ3BjMThvbVlNeTBFRkJXTVFiMmFxN0dMcHNnM1F1VmFnMmNFY1JUdVp1czdramdfVEJLX1h3Z09uZloyZDFVbnk5bHRZQzgzXzEwMS1rWkt5U3QtNFhJa2FoRVN5QXQ0bnJrcUY3Nm1fR3ZDQy03bGJsR0NzSzh4U1lTVkJaZjBodURuOXRFdjV2T29CWkRzN1VSRW4zeWRVVGRsLTZJZEtNc3J1TW1vVkFISnVPcDFReld3MVdVYw?oc=5) — **Agence Europe** · 12-11 08:00
 
 ---
 
 ## NDC
 
-### 국내 · 4건
+### 국내 · 5건
 
 - [\[기경학회 기후&에너지 칼럼(끝)\] 전환의 성패, 검증 체계가 가른다](https://zdnet.co.kr/view/?no=20261212173826) — **지디넷코리아** · 12-12 17:39 · 에너지 전환 / energy transition
   - 기후·에너지 전환에는 내걸린 목표가 많다. 2030년 재생에너지 100GW, 2035년 감축 목표, 1000조 원 규모 재원 등.... 산업부문 온실가스 감축도 사정은 같다. 배출량 감소가 경기 둔…
@@ -79,9 +79,11 @@ modified: 2026-12-12T20:53+09:00
   - 유럽환경청 연례 평가…온실가스 감축은 긍정적, 순환원료 사용은 목표와 격차 유럽연합(EU)의 환경·기후 지표 28개 가운데 22개가 2030년 목표를 달성하기 어려운 것으로 평가됐다. 온실가스 배출…
 - [한국로슈진단, ‘2026 ESG 자원순환 어워즈’ 기후에너지환경부 장관 표...](https://www.medigatenews.com/news/2771454492) — **medigatenews.com** · 12-11 22:18
   - 50% 감축하고, 2045년까지 넷제로(Net-Zero)를 달성한다는 목표로 전 세계 사업장의 자원 효율화와 탄소 저감 활동을 추진하고 있다. 에코밸런스는 에너지 소비, 온실가스 배출, 수자원 사용…
+- [2035 탄소감축의 승부처는 기술이다](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94R3FicTFqbjdEVGtIblRhdVVFcFJFRk04QWhHRko4anBMUl9xU2ZWSGE0VzhETkwzM0VLQ0doQmR2UW8?oc=5) — **한국공공정책신문** · 12-10 22:15
 
-### 해외 · 7건
+### 해외 · 8건
 
+- [N’ganj Sadar Upazila Eng. Yasir Arafat Represents Bangladesh in UN Climate Review in Cambodia](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ldXluMHQ0VkJkV0xva0QycENWQ0sxQVowQzVMSHVuTnZjYXdzY3VEUU40Y2dQTVZJajZGVW4zaF9nVzNZYnkzM1NYaWZ0MDQ?oc=5) — **The New Nation** · 12-12 21:19
 - [TERI and NBSC Conduct Climate Finance Programme for NABARD Officials](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOTFQZGJ6X3RFTHZHVmt1aURuajYzQ1E0NlRzcEZUX083OTBLdXhaNF9rUUNIQ3JYQTU2NTBval8wZzBDVzhGTEJUUUhsNXB5ZDF6dmh5YVQxUDBJYkVwdS1HOW1SS2dqeUpMNkQ5NG5fdlJ6eWtMYkd3TUlJbk04ZVN2NFNEVXZyVE5pMkNmYzBGblFTNnBRbUdoeTBobUwwd3JzMGVVQdIBpwFBVV95cUxQOTFQZGJ6X3RFTHZHVmt1aURuajYzQ1E0NlRzcEZUX083OTBLdXhaNF9rUUNIQ3JYQTU2NTBval8wZzBDVzhGTEJUUUhsNXB5ZDF6dmh5YVQxUDBJYkVwdS1HOW1SS2dqeUpMNkQ5NG5fdlJ6eWtMYkd3TUlJbk04ZVN2NFNEVXZyVE5pMkNmYzBGblFTNnBRbUdoeTBobUwwd3JzMGVVQQ?oc=5) — **SMEStreet** · 12-12 20:10
 - [Bangladesh civil society says COP31 failed to deliver climate justice](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVHMzNHhfb2F4OUFFNldDeEYtenBxY0hiTUk1TVR6YlhicXA3czAtUTMtYlRNVTFELWEtSWlyelRnN09WbVFBX3RFWnAyc0FlYnU2bTZISGFqei15WFc4ZGdlY2VCTnNtQXRiTjlqMkZFM3FyWF93c1V5azV6clpEZmk5THlFMmxmemdNVkdHaHhxWFpaS2RrZW9yVzJlaDA?oc=5) — **The Climate Watch** · 12-12 18:40
 - [Fiji needs \$18.5 billion for climate action](https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1l0YVZHUllCcElZbTJXN1hJOXFPTDU4dHBJRFJwQnlnaGtsQzQyNzVncHlhWFVDaEFoRU5nSFNBdHJsSml1bzQzME1pM1p4TUw0ajVVc2JQV1pYOVJTdk9ZUkt3dG5zdUo1c3Vrb0F5Wi1QZVY1MkpobzhFMFhJXw?oc=5) — **FBC News** · 12-12 13:21
@@ -113,8 +115,9 @@ modified: 2026-12-12T20:53+09:00
 
 ## 자발적 탄소시장 / VCM
 
-### 해외 · 6건
+### 해외 · 7건
 
+- [Vietnam’s pilot carbon exchange is yet to soar](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFVrS3VkUkM3OHAzNFhoWTdhZTF5QzNWcTZaai1ad0dVcUtXeEZlTjQxWHR6aVpkd09MSkViU3pJc2N1TlkzTkFGUVZNR3JLb19YRXpMa0xBX3lqYVpHY2d6a3pYS1Q2NWRmWmhzaXI2MFp0SWMzUGJlM3BOa3gyaG1TZWNZNDFUU3B3?oc=5) — **East Asia Forum** · 12-12 20:00
 - [Indonesia seeks safe harbour mechanism in global carbon trading](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdlhVWFdlNk0wNkJnRGs5MXhfdE44SjBtR2RuaGotZ1VFTlY0MkxRa3hHT01CVUd3TFQ3OTBXOGswa3RVd1A4SWZJYTBJWHJwOWtGSDNxYmZOblFiZWV2S01hd055OGNtQ0ZHNDJKX3F5dm9lRGtYRDRRcUs1RU9uRjNBN25JZTFadG50Q3lsS2FCa2tFRC0zcUQtS1hvb0pwOGJoWUFucUTSAagBQVVfeXFMTXZYVVhXZTZNMDZCZ0RrOTF4X3ROOEowbUdkbmhqLWdVRU5WNDJMUWt4R09NQlVHd0xUNzkwVzhrMGt0VXdQOElmSWEwSVhycDlrRkgzcWJmTm5RYmVldktNYXdOeThjbUNGRzQySl9xeXZvZURrWEQ0UXFLNUVPbkYzQTduSWUxWnRudEN5bEthQmtrRUQtM3FELUtYb29KcDhiaFlBbnFE?oc=5) — **ANTARA News** · 12-12 17:15
 - [New Hampshire Bill Would Extend Forest Carbon Moratorium to 2028 and Study Data Center Demand](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaEVmNEVrUmQ2WWFtQTBOSTdDNk13R01VbzZ2OGdXVzFkTUVxVS1YYk9NMVg2a0ZnSnlNSTZOZVRNZkdRVDl5RWo1VURzWm9IeFlyNDN4X2Rza3RYVFRTNk1EcDNaMndYMWM5Q3hkemRoYnJvaUZwMWVReHRoeUlUdjItN1NBaFpaT0IxRjdOYW4?oc=5) — **Wisevoter** · 12-12 09:15
 - [Bill Would Study Forest Carbon Capture and Development of AI Data Centers](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3JvN01VbllDc1dkVXpfaHpWQlltWDhFNTRNb0luQ2N1S2lnQlRpT3duU0dFWjl2LWdYYXBIZ1gwZ29YSjJ3VkJ3SUd3VXR0WldUR21jNUZEYW9sRXBvWU94Y2FLNmJaM3RMWjhrM3JnS0oxQmZjUDdneG1vdHpvaFVaNzFlaUltZXc0MEw5Skd2MG1Iam9DaUdfbjg0M2Nwc0ZfTkpLV29paEE?oc=5) — **InDepthNH.org** · 12-12 08:30
@@ -150,6 +153,7 @@ modified: 2026-12-12T20:53+09:00
 
 - [Scatec has reached financial close and starts construction of battery storage project in South Africa](https://news.google.com/rss/articles/CBMimwJBVV95cUxQb3hTNDExcXgycHhrc2Z6SjVWM3pyTnFkcnNkalBrRFpCT2tSN1VnUjVhMWJEZGU3T0ZRLVlERGgwTDdpM2wwRXQ1dGNRcWxVZk1GMWM1Nk92NG1NemJSVlMtdTNrY0pzbmYycEtqcy1VOW9XWUsxX2ZUUjFNdHdNT3E0ODIza0JBLVlZSm5sOThNN1JEdlZFdmprWHQzMnUyMFplNzFZci16VFJ2S1FReXJ4YWRZR2JQeWI1c0xDZkZuSmNnWUV1TWVjeGZ5UUJ5WVg4cEFGeTRGMzdFR29wWENWWndwQXVGMU00dDhiWTJKMjNncEZTdWRfdkZIRkc4UDA5ejR4bjFZTmhQc05rc09rSE81cGpObjZZ?oc=5) — **Finansavisen** · 12-12 07:54
   - 관련 보도 1건: [Green Building Africa](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORGlFaW9kbHlfNGk1TVZsa1JpZWJtMlp6cFk1ZzlyQXB2YTV2cFpDbkVJb2FQZnE1YWNHbEFDZXkyX3dBazFMeU91bm1yclc5RmJpaXBHVnhCNVJpNWpBUjZSSkdHVXdZcmFvT3JjUDY3RUdiWHI5Y25GdmFKb2h1aHdmX3NObnoteXppYlQwS0JzaUJQUHA0OHR4dV8wVk96QVA2bW1sQ2lJSUVtMGlxQ2NSdmhlTS02NjVkZm1JZS1lUDVaTVZQQ2FYRmRROXg2cnpQVm5WVy1GMkllQlRlMWdB?oc=5)
+- [State’s largest battery energy storage project is OK’d](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3FGRUtyNU9yT3EteUozU1IzOURKbmZPVmgwN2Z2b2Zycjl1dTR1Vk9OQVF5Y0hsYTlNcDlBYWQyaV93NzlQVzVTYmt5bVR0OERiRVR6OVVYUXU1Z3FyeHBkS3dDVmVJUUZLS01FWFdZSzFqSzRKRWMzLUMwV2NZOUtCSjd4eU9yenFFV1BENktzVVprM2lDRWp1cGJwUklRNjU2Zjg3YkM3T2c1cmI5RHFBaUJHOU9IUmpfLWRraVpjbFh0OWtReFo4dkxJZw?oc=5) — **Antelope Valley Press** · 12-12 21:00
 - [Jinko ESS deploys SunTera G2 energy storage system for PV-Storage megawatt-scale charging in Hebei Province](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3BSaVhlUjBsbDlVZ2ZEdEV1ajBxc2w3b2JHTDNjQkk4aHVGVTFjYUx3dHJWYWRKS2MwTk0wanRqVW9oRUxpUE45OUdQdmZ5ZVhPWWhoWXQ5T2JvYVNPRE15ajdXXzZEYzNNQ0lWLU9FMEZhVjY1X0paNFBNR1RfZEJOdlYtR2JxSG45b3pRbmZpQ2VUVkQ2dkhrRU1tNHpydHZRaERhMWF5NmxPajJUeDZNQW1OLVRXMTlFa0lob2Q5Z1BlQXhsaVFGVmVlRlBxSV81OFZscFdLcUotV0lkMVpIU1pEeVp1cFI2ejd3?oc=5) — **Energy-Storage.News** · 12-12 19:48
 - [Egg Harbor Township sets hearing, final vote on battery energy storage system rules](https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0NkQURlS0JNMDZSLUcwUnlqYkdaTU5VN1RSOVFzTThXNE4xWmdkdDllOThGaktvYmtld0hwQTQybTBGOWpWc3VLc1hWSG5qN05ld014WUxvc1pvelZCVXh0Y2xZd0VxaWxzVHYya0hjUlNGZHJDaWFtVjVGV1R5OE9YakJTY2pLenNYRXM4Y1doNmFCVm9lQ1g1ZDU4ZGJCc25hV3FCRmhVdng2TUd3OXdn?oc=5) — **Press of Atlantic City** · 12-12 19:45
 - [Coal India wins 975 MW solar and 2,540 MWh BESS award in Rajasthan](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWpidGRfdTNGbkxfaVhBRFEwVUFuYWlOdmpuN2FSWURiRzN1R0Q0cjhpaVV4cWxzTHZEdWFYSnM5c1NSV1JZcHNKNmI3aXJBd0R4RGotMEZzcWxCTFE5amV3UjhnYnJSNElBVTdEaUZqY29lazlxaFVuMFlpR3ZpaTQ4bWRwV2VzZmh2VllXamgwNl9aNDhDVl9SaU5zZzFIQlk1dV9pZjRaMndQVDhHUVNZLVJWeUcyM2h2cERGZ1A3a01ZRWQ2Sw?oc=5) — **Solarbytes** · 12-12 19:03
@@ -160,7 +164,6 @@ modified: 2026-12-12T20:53+09:00
 - [DEWA Sets Record Tariff for 3.2 GW Solar, 9.6 GWh BESS Project](https://news.google.com/rss/articles/CBMingFBVV95cUxNLWZWQXBWRFpGN0JtenBUNUwtUmdFSzY2Q0pJem94ZFNudUtfZ3ZRbV8wUE5HNWh3WTA2eU5CcGZVeEp3UDlqQVRUbVA5T0VRQnVBc01vbG1WaEpiaE02aDd3dWdWcTR5MlJVYXFLc1RuVkhyRUVWbUxfNlQ3TmdLeXVJZGRQX3M0MkNoR04tVHVObXRPY0ZKend4NVZ3dw?oc=5) — **Energetica India Magazine** · 12-12 10:29
 - [Platte River, NextEra Launch 100-MW Colorado BESS Project to Advance Transition From Coal-Fired Generation](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOLV9sXzk3RFNPdDIxRl9fN1lHbkpmTjlFa3hFM1ppcE9SWDdwX2hVMXVzbGFiZGtIcEZyYTJMYTBjSlRtdHVEbWRDRmNQMVdoRWJjY2dBOHBjaGN0Tkk4S3hQNks1d2lwOVEzQzQyU0xzN2cxZmxXOTZaWU1HcVNoVU5ocHVBZW1DaWd3UmptSmFfUmtBZ21qUUFvdXNMbml1bTB5SVBkZ3VrOGxKVDU4WkExMV9sbzZuMXFHbWV0a2hxSWswZlpVaV8yT1JMNkdTMUEzMW94Y0tBNWM2S05sSHY0UWVZTi1DUjhRek5CN0NxZ1U?oc=5) — **EnergyTech** · 12-12 08:09
 - [Bess Atwell Shares 'I Was a Mirror' Ahead of Cut a Figure, Tour Opens January 28 in Glasgow](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUUNSOGN3T0Vubzdfc25Lb2xFaTl2dXZuVWVrZXdzaUt2TE5IaEw3VDBZLUw2bm5mT0NRWnlWTVVMNVNkNmtsOFZHeUo5ZS11UEphSVdScDJuNjRKYVByUEJEMXFyNVNfZnVMMjZreUlXRUo1aEZVUmZ1c1hkaXl5bUpVSFh2d0tkNGJUYlRtSHlxMzU4dDB1ejhJTWFKOTRrbWtLNW03SzM1WFpmalFteHdJNEFvdkRiTFN1dEZpdTAtVUxHa2JBWUZkVW1NUzZRVFZKZV9xcmZLRlJv?oc=5) — **BroadwayWorld** · 12-12 06:18
-- [AMEA Power finances BESS projects in Egypt](https://news.google.com/rss/articles/CBMibEFVX3lxTE43YzNvRkpyTUhRT041NC13NkZXM2pwbjc4d2xpQTZybHBBbVkxWE1VcVFBMnhXRzI0VUhUcFJPOEN0U2VGdEFIMlI4T1ZHU2dPUzVENjYzTldpdDBKaV9FVk4xRG1xU1FTZmZIag?oc=5) — **Inspenet** · 12-12 03:57
 
 ---
 
@@ -196,7 +199,7 @@ modified: 2026-12-12T20:53+09:00
 - [가스공사, 대구시와 '탄소중립·에너지 전환·지역 에너지산업 육성' 맞손](https://www.cstimes.com/news/articleView.html?idxno=731721) — **컨슈머타임스** · 12-12 18:06
   - 한국가스공사가 지난 11일 대구시 산격청사에서 대구광역시와 '탄소중립·에너지 전환 및 지역 에너지산업 육성을 위한 업무협약'을 체결하고 지역 에너지자원의 고부가가치화에 나섰다. 컨슈머타임스\=안성렬…
 
-### 해외 · 10건
+### 해외 · 11건
 
 - [The People Foundations Behind the Energy Transition \| by CELI \| Dec, 2026](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0JnUUZmUGZob251VHk3azVDNU95X3hFcENRMzBtLTVrZDBrZWRrdE1nX3lNN1dEQll6czVUWnJzRGYxOXpYaWFYMHhqUDRzUXVHS2NEbXZUakJUZWVucE5lcjVQYmUxQzhmcTJOaHBoX2djOGd1eEt5elpEWGw2RWY3QlFEMTg4ZWpFVkxkejdwaXc4bEdV?oc=5) — **Medium** · 12-12 09:22
 - [How important is uranium’s role in the energy transition?](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeDJqbXFrMjM0VlhtazhOU2lYMFM3UVNXSlRGOVNCVFItYzNpM2tmY19nZjBBaklicWtfcW9fX2piT05wV3hvbmg1eDdSSGZ2MERnZXdVSzV4ZnJZTHc5Q2p4WTBSTzQ0UjFLNjdsMDBXWklQRkFKbml4MVZ5OXlpRUowQXRma2QtY1BCeThMRXo4djdFZFp3eDFLUUNabmQ5NWk3QXV3VzY4Mlp3MzVuUXBHOHJVbjA?oc=5) — **BNN Bloomberg** · 12-12 02:04
@@ -207,6 +210,7 @@ modified: 2026-12-12T20:53+09:00
 - [Energy Transition and Project Execution Put ITM Power PLC (LSE:ITM) in Focus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2JhRTJpY3N2RGR5eDNEUG1oY1NLdVROY2tMbk1iT2JfSTJILVYzM3FFVkZwTG41elN2YUNYLVRrNjNaQjc1RWdNcFBOei1TZF9Ra2MwbFFsWDI4RHRkZmFvX185ZXlabk83UTl0UFZSbURhYUFUMm5NLVlua24tdm8yODhhZWwyMmNnYXZhQTBWamVGdnRKRkJyaUtIQVMzRmhkMVpQUEZzc0U?oc=5) — **kalkine.co.uk** · 12-11 19:05
 - [Irvan Tengku Harja: Azerbaijan at the crossroads of energy security and the global energy transition – INTERVIEW](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVnRTOEd5ZnRYa1ZJV2RnTFpQVkJpakN2S3RyTnBxX25feGc3Um8xN1p2VEQ5TDRpWEw0MUtVM1ZrZGVuSkRfLWhZZkNNOG4wUUQ4OUJEZ1VvYURBeFQwSTd2NUlIbnQ3R1pUdlN2SHpid0RTOWJtbmlNV3I4TzJ3WWxDeTFYZnVtRm0xSFVaWkF0TDBUM2l4c01vV3gxal9NcjNYT2NSSk1sM0lYUGVGZkF3eVVabFlZMjFSTUg1cXZlZ2Z4cUpJbXdR?oc=5) — **Latest news from Azerbaijan** · 12-11 16:42
 - [Industry and regulators rally behind battery storage to power Sri Lanka’s energy transition](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2hlZWlmU29ycUk0U1dZQVBUWC10YTY1cEUyTkNYUTVqTF9UXzZLVy14WG1qRUpwV2xYNHJ3eU5Na2pQd2xrRGtGVG5jLW9HbjVXWTZMSGc2dHk1b19KN2FDRDZEVFVfT1FjYVExTVNfYmx1bFh3YkFwLUozaW5aY3ZGbTV0RzMxb1BaZ2Q5Nl92ZWFVV0g5dWw1ZVF1RkFLUlZLNDdzLUpycmE1cjlyZzNTNXZxaUhhYzRBYzlhdHVGUWdxQks2UU1PVzl5blpXS0hUUjNDaw?oc=5) — **Ceylon Daily News** · 12-11 04:49
+- [Asia Energy Transition Summit: South Asian lawmakers call for regional energy cooperation and climate finance](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNci1ubXdtb0p0OU1qLVpIOXh6ajJSMjFkY0MyeXNDWjhpNTRTTkhhZ0VBSEJUdWt2UXUyMEl2eTNKR3hFdlpJYVRTQWNtQ0Z4emZBMVNFOE93RmFXN09Mci0xc3BqeEhaaWFZNlhCR3FNQnA3aUc3M096TUZPQUlTeTNDQ0FiTW96Zk5IT0JkMFNiMDVFRmFlWDZxWjRRdzdpNHE1TjlNTTRGS3d0aUtNYXRWT1hQN2E3OG50VXFBc2hSbmpOdzVoSENIcVdEeXJxeHVGN19vSlV0aHoyZGc?oc=5) — **The News Pakistan** · 12-11 04:00
 - [Clean Energy Transition (TSXV:TRAN) Extends Battery Warranty Terms](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3N1T2RNMl9TQ0MycmJqa1Q4UTZaazV2M3E1anFKUVA5ZjB0d2JnSFg0REpxZzYxWlJXNmxMbnFWUWF3c21ZenlrZlRyMV9tM2RyN08xWVRzVVVkQXVVMkdyNkgzVmlvZ2F6NEJ2NFdYcm8xVko3RFI4SlNpd1ZwZjFJOXVmajhTLWVZQXNRYXNTNGhKSUEyUUR4Tlp4SkZuU0otU1R5QWc?oc=5) — **Kalkine Media** · 12-10 21:15
 
 ## 지난 클리핑
