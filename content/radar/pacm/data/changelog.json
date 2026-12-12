@@ -143,5 +143,49 @@
       ],
       "reductions": 67656
     }
+  },
+  {
+    "date": "2026-12-12",
+    "event": "added",
+    "key": "PA:9372",
+    "record": {
+      "type": "PA",
+      "ref": "9372",
+      "registered": "2012-12-31",
+      "title": "Power Generation through Wind Energy at Gul Ahmed Wind Power Limited",
+      "url": "https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2",
+      "host_parties": [
+        "Pakistan"
+      ],
+      "other_parties": [
+        "United Kingdom of Great Britain and Northern Ireland"
+      ],
+      "methodologies": [
+        "ACM0002 ver. 13"
+      ],
+      "reductions": 93783
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "event": "added",
+    "key": "PA:9370",
+    "record": {
+      "type": "PA",
+      "ref": "9370",
+      "registered": "2012-12-31",
+      "title": "Power Generation through Wind Energy at Metro Power Company Limited",
+      "url": "https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05",
+      "host_parties": [
+        "Pakistan"
+      ],
+      "other_parties": [
+        "United Kingdom of Great Britain and Northern Ireland"
+      ],
+      "methodologies": [
+        "ACM0002 ver. 13"
+      ],
+      "reductions": 96005
+    }
   }
 ]

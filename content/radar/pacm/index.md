@@ -2,18 +2,19 @@
 title: PACM
 description: UNFCCC CDM → Article 6.4 (PACM) 전환·등록 승인 활동 목록. 매일 자동 갱신, 최근 30일 변경 하이라이트.
 tags: [PACM, Article6.4, CDM, 탄소시장, 모니터링]
-date: 2026-12-11
-modified: 2026-12-11T18:08+09:00
+date: 2026-12-12
+modified: 2026-12-12T18:27+09:00
 ---
 
 > 출처: [UNFCCC CDM — Activities transitioned to A6.4](https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html) · [UNFCCC 전환 안내](https://unfccc.int/process-and-meetings/the-paris-agreement/paris-agreement-crediting-mechanism/CDM_transition)  
-> 마지막 확인: **2026-12-11 18:08 KST** · 마지막 변경: **2026-12-05** · 총 **43건** (PoA 16 · PA 27) · 연간 추정 감축량 합계 **15,326,728 tCO₂e**
+> 마지막 확인: **2026-12-12 18:27 KST** · 마지막 변경: **2026-12-12** · 총 **45건** (PoA 16 · PA 29) · 연간 추정 감축량 합계 **15,516,516 tCO₂e**
 
-> [!success]+ 최근 30일 내 변경 4건 (신규 4 · 삭제 0 · 수정 0)
+> [!success]+ 최근 30일 내 변경 5건 (신규 5 · 삭제 0 · 수정 0)
+> - **2026-12-12** 🆕 신규 전환 승인 — [PA 9372] [Power Generation through Wind Energy at Gul Ahmed Wind Power Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2) (Pakistan)
+> - **2026-12-12** 🆕 신규 전환 승인 — [PA 9370] [Power Generation through Wind Energy at Metro Power Company Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05) (Pakistan)
 > - **2026-12-05** 🆕 신규 전환 승인 — [PoA 9626] [DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX) (Rwanda)
 > - **2026-12-01** 🆕 신규 전환 승인 — [PA 9960] [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) (Kenya)
 > - **2026-12-01** 🆕 신규 전환 승인 — [PA 9861] [Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79) (Indonesia)
-> - **2026-11-11** 🆕 신규 전환 승인 — [PA 10690] [102 MW Gulpur Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1630489946.47) (Pakistan)
 
 ## PoA (프로그램 활동) — Article 6.4 전환·등록
 
@@ -41,7 +42,7 @@ modified: 2026-12-11T18:08+09:00
 | Ref | 등록일 | 사업명 | 유치국 | 참여국 | 방법론 | 연간 감축량 (tCO₂e) | 전환 최초 확인 |
 |---|---|---|---|---|---|---:|---|
 | 10749 | 2023-08-03 | [Energy efficient equipment in mix use LE PARC project](https://cdm.unfccc.int/Projects/gotoProj?id=ICONTEC1678484342.04) | Ecuador | - | AMS-II.C. ver. 15 | 1,768 | 기준선 |
-| 🆕 ==10690== | 2021-09-01 | ==[102 MW Gulpur Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1630489946.47)== | Pakistan | - | ACM0002 ver. 20 | 238,748 | 2026-11-11 |
+| 10690 | 2021-09-01 | [102 MW Gulpur Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1630489946.47) | Pakistan | - | ACM0002 ver. 20 | 238,748 | 2026-11-11 |
 | 10661 | 2021-02-25 | [Methane capture project](https://cdm.unfccc.int/Projects/gotoProj?id=KBS_Cert1614228757.17) | Indonesia | - | AMS-III.H. ver. 19 | 49,101 | 2026-10-13 |
 | 10660 | 2021-02-25 | [Methane capture project](https://cdm.unfccc.int/Projects/gotoProj?id=KBS_Cert1614228532.23) | Indonesia | - | AMS-III.H. ver. 19 | 49,190 | 2026-10-01 |
 | 10632 | 2020-12-23 | [Hasang Hydro Electric Power Plant](https://cdm.unfccc.int/Projects/gotoProj?id=EPIC_Sust1608102848.83) | Indonesia | - | ACM0002 ver. 20 | 216,320 | 기준선 |
@@ -56,6 +57,8 @@ modified: 2026-12-11T18:08+09:00
 | 🆕 ==9960== | 2014-05-19 | ==[5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61)== | Kenya | - | AMS-I.D. ver. 17 | 9,941 | 2026-12-01 |
 | 🆕 ==9861== | 2014-01-30 | ==[Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79)== | Indonesia | - | ACM0002 ver. 13 | 207,158 | 2026-12-01 |
 | 7100 | 2013-01-23 | [Los Cocos II Wind Farm Project](https://cdm.unfccc.int/Projects/gotoProj?id=RWTUV1346067874.54) | Dominican Republic | - | ACM0002 ver. 12 | 112,489 | 기준선 |
+| 🆕 ==9372== | 2012-12-31 | ==[Power Generation through Wind Energy at Gul Ahmed Wind Power Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2)== | Pakistan | United Kingdom of Great Britain and Northern Ireland | ACM0002 ver. 13 | 93,783 | 2026-12-12 |
+| 🆕 ==9370== | 2012-12-31 | ==[Power Generation through Wind Energy at Metro Power Company Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05)== | Pakistan | United Kingdom of Great Britain and Northern Ireland | ACM0002 ver. 13 | 96,005 | 2026-12-12 |
 | 6560 | 2012-12-24 | [Patrind Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=KEMCO1340946734.9) | Pakistan | - | ACM0002 ver. 12 | 269,278 | 2026-09-22 |
 | 7093 | 2012-08-27 | [Los Cocos Wind Farm Project](https://cdm.unfccc.int/Projects/gotoProj?id=RWTUV1346059974.32) | Dominican Republic | - | ACM0002 ver. 12 | 54,183 | 기준선 |
 | 3370 | 2012-05-11 | [Amman Ghabawi Landfill Gas to Energy Project](https://cdm.unfccc.int/Projects/gotoProj?id=TUEV-SUED1265645036.88) | Jordan | Portugal | ACM0001 ver. 11 | 212,064 | 기준선 |
@@ -72,6 +75,8 @@ modified: 2026-12-11T18:08+09:00
 
 | 일자 | 구분 | 유형 | Ref | 사업명 | 상세 |
 |---|---|---|---|---|---|
+| 2026-12-12 | 신규 | PA | 9372 | [Power Generation through Wind Energy at Gul Ahmed Wind Power Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2) |  |
+| 2026-12-12 | 신규 | PA | 9370 | [Power Generation through Wind Energy at Metro Power Company Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05) |  |
 | 2026-12-05 | 신규 | PoA | 9626 | [DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX) |  |
 | 2026-12-01 | 신규 | PA | 9960 | [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) |  |
 | 2026-12-01 | 신규 | PA | 9861 | [Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79) |  |
