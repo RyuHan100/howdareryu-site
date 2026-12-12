@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-12
-modified: 2026-12-12T19:57+09:00
+modified: 2026-12-12T20:25+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-12 19:57 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-12 20:25 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-12|12-12 클리핑]] — 기사 **100건** (국내 32 · 해외 68)
+> [!example] [[radar/news/2026/12-12|12-12 클리핑]] — 기사 **102건** (국내 33 · 해외 69)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -27,6 +27,7 @@ modified: 2026-12-12T19:57+09:00
 
 - [DENR seeks public views on carbon market policy](https://news.google.com/rss/articles/CBMimgFBVV95cUxORW01d3FHU3VrVE1TaENRbzZjc1lEMzExYVdGS09iQUNudGhfV2s4LTI1aHhncHRiVkRwMEZ6MzhiQzJWdzRmSGJsNHduT3Flazl0clNTVnE3SGY1NmR2SERCOTAxZE4tQ1Z0cW1tT2M5TXZyOFU4elB4dHJTTjRaZmRPUDktX2pzMlFNVXF5azd2cEhHSDQwdEpB?oc=5) — **Manila Standard** · 12-12 08:31
   - 관련 보도 1건: [Manila Bulletin](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVNTODYxelBxd05DbmZRU0tIWTZ6cmF0WWdYUW5NRW5nM1NwMGttR21uVXNNSG4xSW5nRS1vd2xUR29ZWjhRYnc5N0UyWE5BTVJiaDhlNkROTzlyTzdSd1Jqa0JUdUg2SmphcENhRWYxMllKZVFLR1lGZ3ZvZFZqODFUcVJxSVVrM3NSbGJGblZXMTlSNnY3VFFiX24?oc=5)
+- [EU Commission Proposes Easing Carbon Market Rules for Heavy Industry, Slowing Permit Cuts](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVFpkWDEzaWkxcHh6NmY3MHpabTFmOWtpT25mZTYxVUptdHhxSGNVNjQ3Q0pwa0pXSFlESUIzd0wwZmMwMjVNOEtRMC1paktWT0VFbEFkQnhXN2FPY0FhUFRqSEp5SVlZcVo0U0lRMVVrODNUYWFLOWRqNVVIYXg2ZWdzcG56V2dQSEtPNmRVVQ?oc=5) — **Wisevoter** · 12-12 20:14 · 자발적 탄소시장 / VCM
 - [Italy Leads Blocking Minority as EU Carbon Market Talks Collapse](https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUtjQ3NRVlBkTE03QW9YUXdtakwzaWJqRkVKSktQblBwaU5pQ2JYU0FYcXQzU0d2TEMzcWQ2UTBFX2lLd0Fic21UY0piYlJZSGlHa0dFcTlSSDktQ2dpQjNId1o3RlE4SEUwaG1COVlDM3MxSjBvNktjdXRZZWFFRUVRNG1OS08zQTU4S2pXRQ?oc=5) — **The Eastern Herald** · 12-12 19:51 · 배출권거래제 / ETS
 - [EU ministers fail to reach deal on revision of carbon market](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVdlYTJRLVhBQ1ZacXl1ckVrckdNMlZhdFJpM2xKemhJSXhFd2VXNTdMRnd4ZEJwZ0FWZjlEakpaZHItbVRZblRHUElFZEc0WnVWYVZQZm80WUxwdDlTb2tUY19lOG12WThmaHRpZnctaktrcGRvZE5uVzRlaXhaekM2OHpYZlY1a1ozaGJoUmhkOUxOUzFTQ2hDVzI2T1JFYzFZY2FOWVZXQmNIY1B6RXlDb0w1d3o2MERr0gHAAUFVX3lxTFBDazdCeWVTamFDbjJYSnJySDFuM2xoSThpZlVyUnVvZVMwVngwenRkZDluUEluMFJVaGhZMEdSUjBzS2dhYWZUYWRDMExfZExOVm1FQk1qUGcxQ3ZYdHhNeWRBOEhRSmJRNjFOdG9YSVI3QlFJYWk0THFLX3ZYemVzOVEtR01oa3I0RFBxUHl5Ylh1WUZHY2RSbmdOcXJrcUN5bVlIVW1GVnVwWFBSVHNRblduZDRRdkZQdEdKdVd6OA?oc=5) — **Devdiscourse** · 12-12 09:22 · 배출권거래제 / ETS
 - [EU fails to clinch carbon market deal as Italy digs in](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN05ZemY3bWsxbHhlbG9nYVZPbHVEOUdmaTVGZ1JhM2RqRFp3V3JRY0hXZ0V0YzNHWE9MWF9OTFNyNjBzRGhaaHE5ekpfMXJkdkFDZ3MydjI0MkZlMW45ek13LVBnbGRWSF84RUxHaWVvd2ZzSTdPY2FnS1FCVGZRQWIyVS1xQzZMRzBTaXAtLU1jdEVm?oc=5) — **Euronews.com** · 12-12 08:51
@@ -37,7 +38,6 @@ modified: 2026-12-12T19:57+09:00
 - [EU negotiates reform of the European carbon market](https://news.google.com/rss/articles/CBMickFVX3lxTE80WWl5dkV2SWx0dlF3aXl6eEhWM19VRTdtSVJQMFIyVXJzSFFTMHROY3FxaGU4VEtyUmEtSlgxUUZTUVFPam9TSFdxTHJ5enFDcDZ6cVNsWXVNNDhXQnZpc0NydExlaUk5YmFyYkZPelN5QQ?oc=5) — **Inspenet** · 12-12 00:09 · 배출권거래제 / ETS
 - [EU Carbon Market Plan Puts 40% of Revenue Into Green Investment](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mbGVOVzAzRmNqczhxUlVSYmp2OEhxS1ExR3huNnV6RVBGaUdLTVh3RGFERDR5dlVmV1VrTkJHVll0QVFzUDRWRnJOTW1QNXhJSWVnWmhOaDBZVTlpdGtEdlNBZUNVQQ?oc=5) — **ESG News** · 12-11 22:43
 - [Rethinking timberland value with renewable energy and carbon markets](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdEUwdHRCdDBydUx4dkFwaDhyN0NVMklrQkZpbjBDcUtSSUV6VnNLWVQ5SVdOV1c3QklQeXNUTXlZRHRMUGpVNU1xdklBYjhfT1BlbnNWUmdiMzc0d1hwaTl0X2RqZmJYOUF3NFcyQ2ROQ1IzVVZpM1FYMGRzSHgyY0VoU3BqNTVrMjMtTU1EeUgzNVpDWTBkcEVDUlNTYk9lWlFrWi13czhNVVp0WElybExYUnBBTWk4dFAzOV9OTElSUDZ3NW5NVGlOWkV2Z1FJTk5IRlc3UEZobXc?oc=5) — **McKinsey & Company** · 12-11 09:00
-- [GCC, CACE to back Indonesia's carbon market potential \| Gulf Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMUh0VEh5RnlfMFpRT0Y1cEN0X25sRVd1U05MRTZzNElGbVNEU0NWSjY1b2h0aWUxbDNaby04TXp2dnB0TWF1aGtXcDB4ZXlqMjNJUTlmRkhPb1VtQmt1bTctYmxEcEFzZF9XZmgxZEhpYUo4V1BsSG1pczk2UjVCNElWQ1V0V2JzLVlQNndUVllOM2RkMFVnVTY4WW02UUlQ0gGmAUFVX3lxTE5WMTZLN0czZU80ak4ycjlzNE5YbDRBUHpvX2NUVUZMQVUyNzN1NXRnNjlRZlg3V1ZGbVduVlpnbmQyOUFmSFpnVnJLS3Y3RlR3R2s2VmVPWTF0ZFQtWV9QTHhiNERCSXRFY0NDNlprbm9XeWgzaHBad2NlT21Ob0M1ZktMUlVMc2lCcFlNZWUwLTJFMHhMdnp5TXBralZSc0xKYXh0akE?oc=5) — **Gulf Times** · 12-11 06:00
 
 ---
 
@@ -80,8 +80,9 @@ modified: 2026-12-12T19:57+09:00
 - [한국로슈진단, ‘2026 ESG 자원순환 어워즈’ 기후에너지환경부 장관 표...](https://www.medigatenews.com/news/2771454492) — **medigatenews.com** · 12-11 22:18
   - 50% 감축하고, 2045년까지 넷제로(Net-Zero)를 달성한다는 목표로 전 세계 사업장의 자원 효율화와 탄소 저감 활동을 추진하고 있다. 에코밸런스는 에너지 소비, 온실가스 배출, 수자원 사용…
 
-### 해외 · 6건
+### 해외 · 7건
 
+- [TERI and NBSC Conduct Climate Finance Programme for NABARD Officials](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOTFQZGJ6X3RFTHZHVmt1aURuajYzQ1E0NlRzcEZUX083OTBLdXhaNF9rUUNIQ3JYQTU2NTBval8wZzBDVzhGTEJUUUhsNXB5ZDF6dmh5YVQxUDBJYkVwdS1HOW1SS2dqeUpMNkQ5NG5fdlJ6eWtMYkd3TUlJbk04ZVN2NFNEVXZyVE5pMkNmYzBGblFTNnBRbUdoeTBobUwwd3JzMGVVQdIBpwFBVV95cUxQOTFQZGJ6X3RFTHZHVmt1aURuajYzQ1E0NlRzcEZUX083OTBLdXhaNF9rUUNIQ3JYQTU2NTBval8wZzBDVzhGTEJUUUhsNXB5ZDF6dmh5YVQxUDBJYkVwdS1HOW1SS2dqeUpMNkQ5NG5fdlJ6eWtMYkd3TUlJbk04ZVN2NFNEVXZyVE5pMkNmYzBGblFTNnBRbUdoeTBobUwwd3JzMGVVQQ?oc=5) — **SMEStreet** · 12-12 20:10
 - [Bangladesh civil society says COP31 failed to deliver climate justice](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVHMzNHhfb2F4OUFFNldDeEYtenBxY0hiTUk1TVR6YlhicXA3czAtUTMtYlRNVTFELWEtSWlyelRnN09WbVFBX3RFWnAyc0FlYnU2bTZISGFqei15WFc4ZGdlY2VCTnNtQXRiTjlqMkZFM3FyWF93c1V5azV6clpEZmk5THlFMmxmemdNVkdHaHhxWFpaS2RrZW9yVzJlaDA?oc=5) — **The Climate Watch** · 12-12 18:40
 - [Fiji needs \$18.5 billion for climate action](https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1l0YVZHUllCcElZbTJXN1hJOXFPTDU4dHBJRFJwQnlnaGtsQzQyNzVncHlhWFVDaEFoRU5nSFNBdHJsSml1bzQzME1pM1p4TUw0ajVVc2JQV1pYOVJTdk9ZUkt3dG5zdUo1c3Vrb0F5Wi1QZVY1MkpobzhFMFhJXw?oc=5) — **FBC News** · 12-12 13:21
 - [7th Africa Tourism Day And Climate Action Forum Set For Abuja December 22](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFZDUUM0S2pBYWZjYjU3ZC1WVlBOUm9LT08xWHJoQXdXXzFXQzBOSl9uS2JROXIwSTU3dHlmN0VYd0hJZU5sZ1JER2FuV25YRU9XVEZuaktwNG5jQVpKTnR1MjRnMTlIQnJvaDRXQlZ2S09VNl9IRVZ0Y19OTWRHc0pOS0VPQjJUNXNhMVh6MUVxa1ItY2ViUDNySXZUWHFnWUZz?oc=5) — **New Telegraph** · 12-12 10:59
@@ -165,10 +166,10 @@ modified: 2026-12-12T19:57+09:00
 
 ## 전력망
 
-### 국내 · 14건
+### 국내 · 15건
 
 - [기후부, 1MW 이하 햇빛소득마을 전력망 우선 접속…16일 시행](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWmpzQXBFZXR0S09TQTVkUHBjLWgzTk5uMGI3MW9wTnR6a2R1MnFUcmVVZmpJOXdqX2hNLU10UDlCZlptU2Y3Qk01MHZmOTNEVkNJ?oc=5) — **유스연합** · 12-12 08:18
-  - 관련 보도 1건: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE42dUhndy1rLTlHcFZ1TzFoRWFvUkRZUl9TN1UyME1lZ1RJQy1VNnh5d1EtcTlraVFyaWZ0dTVKQ2RsUmM?oc=5)
+  - 관련 보도 2건: [한국공공정책신문](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE42dUhndy1rLTlHcFZ1TzFoRWFvUkRZUl9TN1UyME1lZ1RJQy1VNnh5d1EtcTlraVFyaWZ0dTVKQ2RsUmM?oc=5), [https://www.didimkorea.net/](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXU3A3d0dSaGxlY1JpX1ZXWkZHRUFaOWEtb05aTmxQZzZ3eGtTNzVtN2RiNE9JeEpVZ2NNSFdqTThPN3FUMHVCTHlTSGt5dzQ?oc=5)
 - [김동철 한전 사장, 대한전기학회 특별공로상 수상...재무위기 극복·전력망 확충 인정](https://news.google.com/rss/articles/CBMicEFVX3lxTE5neThOWTN1NmJHVng5U0U0T0d4cGVHY2ZYWUpRMkN2MmdPTlMzSWlpLXE5c1BhMlFuaDQ4SWhlTzQ2RnJkQVdIOUNUSjJLY3psNkhUeTMxMGZ1Yld6bDVCQnpJY21kSHZaN2F0b2lLZ1o?oc=5) — **코리아리포트** · 12-11 16:02
   - 관련 보도 1건: [더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCR1ZvTVFSUjhCZXBzUWdsQkJjbS1SRGwzbEJKN1RvdmpiZWtZeUMyaDFqV25SZGFkQ1dFMUc2X0dNVlJCclR2NmVhbw?oc=5)
 - [독일, 재생에너지 개혁안 의결…보조금 축소, 전력망 건설 가속화](http://www.e2news.com/news/articleView.html?idxno=337024) — **이투뉴스** · 12-12 15:56
