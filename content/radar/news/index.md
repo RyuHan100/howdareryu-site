@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-12
-modified: 2026-12-12T20:25+09:00
+modified: 2026-12-12T20:53+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-12 20:25 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-12 20:53 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-12|12-12 클리핑]] — 기사 **102건** (국내 33 · 해외 69)
+> [!example] [[radar/news/2026/12-12|12-12 클리핑]] — 기사 **103건** (국내 33 · 해외 70)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -196,7 +196,7 @@ modified: 2026-12-12T20:25+09:00
 - [가스공사, 대구시와 '탄소중립·에너지 전환·지역 에너지산업 육성' 맞손](https://www.cstimes.com/news/articleView.html?idxno=731721) — **컨슈머타임스** · 12-12 18:06
   - 한국가스공사가 지난 11일 대구시 산격청사에서 대구광역시와 '탄소중립·에너지 전환 및 지역 에너지산업 육성을 위한 업무협약'을 체결하고 지역 에너지자원의 고부가가치화에 나섰다. 컨슈머타임스\=안성렬…
 
-### 해외 · 9건
+### 해외 · 10건
 
 - [The People Foundations Behind the Energy Transition \| by CELI \| Dec, 2026](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0JnUUZmUGZob251VHk3azVDNU95X3hFcENRMzBtLTVrZDBrZWRrdE1nX3lNN1dEQll6czVUWnJzRGYxOXpYaWFYMHhqUDRzUXVHS2NEbXZUakJUZWVucE5lcjVQYmUxQzhmcTJOaHBoX2djOGd1eEt5elpEWGw2RWY3QlFEMTg4ZWpFVkxkejdwaXc4bEdV?oc=5) — **Medium** · 12-12 09:22
 - [How important is uranium’s role in the energy transition?](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeDJqbXFrMjM0VlhtazhOU2lYMFM3UVNXSlRGOVNCVFItYzNpM2tmY19nZjBBaklicWtfcW9fX2piT05wV3hvbmg1eDdSSGZ2MERnZXdVSzV4ZnJZTHc5Q2p4WTBSTzQ0UjFLNjdsMDBXWklQRkFKbml4MVZ5OXlpRUowQXRma2QtY1BCeThMRXo4djdFZFp3eDFLUUNabmQ5NWk3QXV3VzY4Mlp3MzVuUXBHOHJVbjA?oc=5) — **BNN Bloomberg** · 12-12 02:04
@@ -206,6 +206,7 @@ modified: 2026-12-12T20:25+09:00
 - [Energy Transition and Industrial Competitiveness in Europe](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdnBPX1RMVkZPMHJnZXd6OUxDd3phbGEyLTZwVVVJWUYzbDBWNXlfZDZ0RTVtSzlVcE52bTJ5QnVVSVlDZTdJZzdHeUU0VlU5QkVEQmgzeDlybVJ2c09qMW14M0tzaTVvZmtzV3N1M25ydUcxWWxXdXhPQ3psR3QxSnZUcWVCWVRxU1dUcGxTMlF5b2h2dVpTNjl3SEZSVUFRMUlOaDR5T01KZUk?oc=5) — **Moeve Global** · 12-11 21:08
 - [Energy Transition and Project Execution Put ITM Power PLC (LSE:ITM) in Focus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2JhRTJpY3N2RGR5eDNEUG1oY1NLdVROY2tMbk1iT2JfSTJILVYzM3FFVkZwTG41elN2YUNYLVRrNjNaQjc1RWdNcFBOei1TZF9Ra2MwbFFsWDI4RHRkZmFvX185ZXlabk83UTl0UFZSbURhYUFUMm5NLVlua24tdm8yODhhZWwyMmNnYXZhQTBWamVGdnRKRkJyaUtIQVMzRmhkMVpQUEZzc0U?oc=5) — **kalkine.co.uk** · 12-11 19:05
 - [Irvan Tengku Harja: Azerbaijan at the crossroads of energy security and the global energy transition – INTERVIEW](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVnRTOEd5ZnRYa1ZJV2RnTFpQVkJpakN2S3RyTnBxX25feGc3Um8xN1p2VEQ5TDRpWEw0MUtVM1ZrZGVuSkRfLWhZZkNNOG4wUUQ4OUJEZ1VvYURBeFQwSTd2NUlIbnQ3R1pUdlN2SHpid0RTOWJtbmlNV3I4TzJ3WWxDeTFYZnVtRm0xSFVaWkF0TDBUM2l4c01vV3gxal9NcjNYT2NSSk1sM0lYUGVGZkF3eVVabFlZMjFSTUg1cXZlZ2Z4cUpJbXdR?oc=5) — **Latest news from Azerbaijan** · 12-11 16:42
+- [Industry and regulators rally behind battery storage to power Sri Lanka’s energy transition](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2hlZWlmU29ycUk0U1dZQVBUWC10YTY1cEUyTkNYUTVqTF9UXzZLVy14WG1qRUpwV2xYNHJ3eU5Na2pQd2xrRGtGVG5jLW9HbjVXWTZMSGc2dHk1b19KN2FDRDZEVFVfT1FjYVExTVNfYmx1bFh3YkFwLUozaW5aY3ZGbTV0RzMxb1BaZ2Q5Nl92ZWFVV0g5dWw1ZVF1RkFLUlZLNDdzLUpycmE1cjlyZzNTNXZxaUhhYzRBYzlhdHVGUWdxQks2UU1PVzl5blpXS0hUUjNDaw?oc=5) — **Ceylon Daily News** · 12-11 04:49
 - [Clean Energy Transition (TSXV:TRAN) Extends Battery Warranty Terms](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3N1T2RNMl9TQ0MycmJqa1Q4UTZaazV2M3E1anFKUVA5ZjB0d2JnSFg0REpxZzYxWlJXNmxMbnFWUWF3c21ZenlrZlRyMV9tM2RyN08xWVRzVVVkQXVVMkdyNkgzVmlvZ2F6NEJ2NFdYcm8xVko3RFI4SlNpd1ZwZjFJOXVmajhTLWVZQXNRYXNTNGhKSUEyUUR4Tlp4SkZuU0otU1R5QWc?oc=5) — **Kalkine Media** · 12-10 21:15
 
 ## 지난 클리핑
