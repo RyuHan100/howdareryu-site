@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-13
-modified: 2026-12-13T18:02+09:00
+modified: 2026-12-13T18:15+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-13 18:02 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-13 18:15 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-13|12-13 클리핑]] — 기사 **107건** (국내 61 · 해외 46)
+> [!example] [[radar/news/2026/12-13|12-13 클리핑]] — 기사 **109건** (국내 61 · 해외 48)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
@@ -85,8 +85,10 @@ modified: 2026-12-13T18:02+09:00
 - ["점포 에너지 절감부터 공급망 관리까지"… GS리테일, CDP 기후변화 평가...](http://www.popcornnews.net/news/articleView.html?idxno=143865) — **팝콘뉴스** · 12-13 08:16
   - 이를 바탕으로 2030년까지 직·간접 온실가스 배출량(Scope 1·2) 원단위를 2022년 대비 25% 감축한다는 목표를 세웠다. 현장 중심의 에너지 절감 조치도 병행하고 있다. 편의점 GS25는…
 
-### 해외 · 6건
+### 해외 · 8건
 
+- [Bangladesh needs stronger climate financing, institutional capacity in post-LDC era](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwb1REdjlDYWVsWWVBbUNpdzZGNXdqOGlDZjJaLWxyOEVFVXh0SEdHUlE2UDlsWW50QzVMTE9DWjdYc1BLUUN5RGxYc1ZqZw?oc=5) — **Bangladesh Sangbad Sangstha (BSS)** · 12-13 18:15
+- [Bangladesh must secure climate finance before LDC graduation: CPD](https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2dDaXgyZUhBMm81QWVMQldnOUltRm5wSVlDekVUV0pWbVI5TTJWZE13QmE2TnA2eVNhMEdCY1dsZUZoZi1DdEdrZ1hDMENzSmNMU1A4OXYwTTA3QV80bV9LLUJ3X25vamtQTm1PbWlHRndMMmJJSWJkWWdGYi1KaU82N2EzVEJIVlhGY2hJb1FuYlFCaHZab2NYZjRybXBTOXVvWjlmRENoSWdZ?oc=5) — **The Financial Express** · 12-13 17:59
 - [From Antalya to Addis Ababa, Advancing Climate Priorities and the Politics of Who Pays](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUE9NU1E1aXAtNmY5TW5nX2QzSnN2WXd3c0lDbENuc0UyZk54Q0dzcGc2RmtCdnlmODI2WmdTeUJ0cVNQcjRpZkpwZWRvemhGYTEycE5wOWtMZi1EVjFwa1RZUFdIa0Z5THpENlZ6X3dxbVh2dllKWl9EZ0duVlAzOFJlcWtNQVpveWJHdTM3blBnczR1Z2ppeVpLMHgxOF8zQnY4b3NGenhXbkRfZllZbg?oc=5) — **ReliefWeb** · 12-13 07:18
 - [NDC National Youth and Women's elections \| 12th December, 2026](https://news.google.com/rss/articles/CBMiZEFVX3lxTE13MFpkSjJYTFdqM0xrbEpLV1BXNVd3aVJuNEpXLUpiYnEyQVlVVkZJMDRmR01PUkJXZC0tal9KV1FFc1pRVmc4d2MtdXNKVkQ3V0NxLXJrN1hsN0Y1SkIwdGF1amHSAVxBVV95cUxPRXliM2lVLXl3YUg2Z1BpUGJYOTB6WG13Y2YtakpoWXp5bVZUT09zNmZKaWtqbTN5M0tsbUJNQjlxX0VFUVFFUEVQV1VNa2xrdmEyNDQzM2g4eUNJSw?oc=5) — **Modern Ghana** · 12-13 02:50
 - [Pakistani lenders turn to technology to close climate data gaps and unlock \$500bn green financing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGpnZFNIQ2R0bE40MFRoS3NQWGRNNUpETmFBTnhKVUFlZk1ORmp2T0toREFiX0VsNWNsU1VIUldaOTRVeHVHVkc5VlpyVWRUeHJJRl90YjhDWDJGYVhaQjRYMml6RFprWVB4ckhYZldXN3NPUHpCS0RSMzN1V1Zwdks0QzRBWEtDVXRodDdheHg1c1Fqbmk5eTZubkotWmtFa3RhY2FlVkdNOFk2WjJONTduN1I1MWFHWWJlZUktODVDazAzTWVTTg?oc=5) — **Geo News** · 12-13 01:59
