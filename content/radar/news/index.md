@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-13
-modified: 2026-12-13T18:41+09:00
+modified: 2026-12-13T19:19+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-13 18:41 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-13 19:19 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-13|12-13 클리핑]] — 기사 **111건** (국내 63 · 해외 48)
+> [!example] [[radar/news/2026/12-13|12-13 클리핑]] — 기사 **112건** (국내 63 · 해외 49)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
@@ -222,8 +222,9 @@ modified: 2026-12-13T18:41+09:00
 - [제주에너지공사, 행원리 주민 대상‘찾아가는 에너지전환 마을 순회교육’실시](https://news.google.com/rss/articles/CBMibEFVX3lxTE5OTzNOYUZZU0NsSm1XNzdYTDE0d08yVjFJVU5kbkVtTUV5amFWZjQ0Y2JGNGxuVUlhYWNvbnN0aDNWV1Y5NlFKTWdxZ1dzV1JBTVdhbGJKRGZ0bXJ0UW94ZkZ2dE0ybFlVMDA2OA?oc=5) — **일간제주** · 12-13 04:56
 - [노르웨이 심해저 구리 1억 4,150만 톤 추정 — 에너지 전환의 물질 비용과 해양 생태계의 충돌](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRWHZfZ3d0aFlYdk1ISlFlMFdzcnF6bzU3aHNMU0R1VTU1SlhWZVdNdTBULWZpaFZfcU1MSnF3T3JlSkhjUVZQbnB3?oc=5) — **얼리어답터뉴스** · 12-13 04:40
 
-### 해외 · 7건
+### 해외 · 8건
 
+- [Carney Backs Oil and Gas Over Clean Energy Transition](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtRUVIVzFmREktdVBZY0dFWlZEa1JqYjkxaWlacEdxYlVieXVWbUotR1dyNkMtYlV1cWNYNUZCaTNrUkNMeHkyeEZqeVFUZGtjVFo3ekRMTy1EWXlDLWN4Yg?oc=5) — **cwibc.co.id** · 12-13 18:58
 - [WENT ETF \| WisdomTree Energy Transition Metals](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wRGR1eVFjc1JvUFE3eFZjWEtLYUs0c3F2bXVHZ0hJQVpNSkZjS2o2aXJ2Z3I4OWRNOXY0bEFhM0dlOWFNdXlyT3ZneEF0UlhPeHJNcF9ud3d0QQ?oc=5) — **GuruFocus** · 12-13 09:47
 - [Indian Oil Chairman Arvinder Singh Sahney On India's Energy Transition \#BestCEOAwards](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPY092TnRZNi1xa1I5Ykk0TTNUellhZUhRSHdsZEd1cUVoLWlFRXZrMTM1dnBHTFlhdFotUGdCWXF2Q0dVMVYwYkJYdlE1NDBMVG5scklNTW01Q29UQ08yMXBzZVR6SGRIYjVxM0hyc1JKMzdEaVhHQk9qa2JZanpCTmp0dFpqZXNlR2hLX2Q0SzFObmhWTURnblJIY3pxdTdvc3B4N3ZlWjdzRkZDNEdmaEpxcG0xRTQtSFNKcU5jYXVkb2I1OUVaVW5Tc01SSDBqYms0OWJzUHdrVVJ3d0VGY0dpVEvSAeoBQVVfeXFMTmZzYXRGMkVvMmlLeEFjS3pvVnk1aEE4bWxNSmpfNk1ZMzdJVEtsTnlDRGdIZF9XN2NoZVZVSUVvTDFZTURZSG9IVERKZGxObU9yNDNyVDR3UUthek04ODlOWFN0Z0pGLUotd0hFUFhEeFN4Yjdac0t2WEN3X2J0N3RGNU1CVzRIaTRfSlhSMHJjM3I5NnE5R0JidUE5eUdmRVVOeEdacXVsbWJHdU5Pa3JFZFhfcENzbnlqcDBlN1NIXzh5eUtHUkVaVkdjaHlZQmVvR21mUkVDd1FacHVOQ1NzdmwwUHRIaGlB?oc=5) — **Business Today** · 12-12 23:16
 - [Cambodia Faces Awareness and Skill Gaps for Clean Energy Transition, Fellows Say](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGcwbnpNTklzdXlNZ0lPUGRNUXlhTHlJanNpdTZNeDcwOTdBdUJQdFdBUjBzSU9zcF9MSTJ1d1J6bmljdURUdTN5MUxXQTdQZmwzc1gxZjkxRjNiWjNvejhiRmhTSldpUGVjemtMSDBzSzFnRVZBekNTTjBGc2ZHUGVxMS1ZbzdMSm03ME9KNGF5WmUwNkZEbTJNQVRFZVVGWVFVM2J4YVdSczFiQ3FCMFVB?oc=5) — **Cambodianess** · 12-12 22:34
