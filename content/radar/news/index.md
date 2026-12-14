@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-14
-modified: 2026-12-14T18:39+09:00
+modified: 2026-12-14T19:00+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-14 18:39 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-14 19:00 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-14|12-14 클리핑]] — 기사 **130건** (국내 76 · 해외 54)
+> [!example] [[radar/news/2026/12-14|12-14 클리핑]] — 기사 **133건** (국내 77 · 해외 56)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -33,12 +33,13 @@ modified: 2026-12-14T18:39+09:00
   - EU 탄소시장 확대 무산 유럽연합(EU)의 배출권거래제(ETS) 확대 개편안이 회원국 간 이견으로 무산됐다. 12일 파이낸셜타임스(FT)에 따르면 조르자 멜로니 이탈리아 총리는 EU 환경장관 회의…
 - [EU 회원국, 배출권거래제 개혁 합의 불발](https://news.google.com/rss/articles/CBMirAFBVV95cUxNWTVDczk3LUdxeFFtYmlWYjk4YkprOV8yU3lacUxQZ0stREFDU0IyMFRsTnJ3dWNXMm5XWnRjcGNoZ3RDQ1hGQ2thbHFHNjFKbTFwZUppbzM4QndGa3Y1YmpIY0xJcXBYS2M0Z2hpanowWGFoeUpvZ01fTnFLQWV4d0M1amtWTFc5TDZuai1XaE82aFd0Mlc2cjhKNFBFVDM2dGpjUllycHg3a1Q5?oc=5) — **IndexBox** · 12-13 21:30 · 배출권거래제 / ETS
 
-### 해외 · 12건
+### 해외 · 13건
 
+- [EU carbon-market reform delayed as ministers fail to agree](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUlg0V1dRX3NpdklBVk9XeFFiMTJLVEJxWXlsT0Jqa1Z2NXNxT0hwclNLNW1Na2pzMWRlNGlkY2IzbnpuYTVuWmFNOGtxM25ISW9maV9HWWJOaF9ici1IOFphQTNIUm9rUGs4bGVSb0FfQTBwWnpMNEJJTmxVdE5XSm1xbTFfUUVWLS1yek5vazJZOVdKR1hZaDJ5UjB0eHFMdG4zZ2lZSQ?oc=5) — **CemNet.com** · 12-14 18:00
+  - 관련 보도 1건: [montelnews](https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2p4UndBZ2dLV18yMTFqRG51MFR4YU5sb1o0ZFVNQ3Jfc21FOU5aWElHR3lkeTN3Y095MmFwcVlIZVE2N1ZIQTdCemR3ZS1VWkpxdjJWLXNmT1FXSFZCVWNPUTNfWWlZSDY2VUlwYU5jQ2lSYS1MTGFPcERDSGdVaEs5ekxqa1BSakFnQ2JmVEdBRHJfVnc?oc=5)
 - [Meloni torpedoes deal on EU carbon market as right’s anti-green push gains momentum](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWs3c2xGOGRjcWVnekZpcmJuTlhnUWh3VWc4X2poOXUzTnEtWUd6elVVcW94NjUyMWQxNlpzbzdYTGZJTHlBMkFIeFhFN25ndVgwSzVQY1RONkIwNVlRR3Y5cmVxWF93bEplMzJodE9sUXp3c19yc1dJOWhDUFVrUFBrYW9UMmxIZWw0QnJNbTNpNl83T2dXbDNGcklBU1U3NlVMRkFvQ1BvcndIbUJvWDJsd0U3Z2NiYWhrYnZwQnZ3SGd5Q1dMbg?oc=5) — **POLITICO.eu** · 12-14 02:36
   - 관련 보도 1건: [POLITICO.eu](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWs3c2xGOGRjcWVnekZpcmJuTlhnUWh3VWc4X2poOXUzTnEtWUd6elVVcW94NjUyMWQxNlpzbzdYTGZJTHlBMkFIeFhFN25ndVgwSzVQY1RONkIwNVlRR3Y5cmVxWF93bEplMzJodE9sUXp3c19yc1dJOWhDUFVrUFBrYW9UMmxIZWw0QnJNbTNpNl83T2dXbDNGcklBU1U3NlVMRkFvQ1BvcndIbUJvWDJsd0U3Z2NiYWhrYnZwQnZ3SGd5Q1dMbg?oc=5)
 - [What Malaysian Businesses Need To Know About Carbon Tax](https://news.google.com/rss/articles/CBMipgJBVV95cUxQdHJ2UFQ0RzB2T2F0QndIN0tsRkxUV3JvQTJMeGNtLUo2SDY2bnRQWUtseHZZOFZTYXBEdXBOUkJVZV9aaE1UVFR6aktaN240SVhzZVRZdHhaUUlmVXdRSWtLaGdBMGVTT0ZPR0tfY3YzX1dqa091WnZwemhOa2ZyZHdSb2FoYVM0ekJyZmxCZDkybDJiQXNOaTU3UjIxUGIyMk83OTVyeWdsRmxrRmNhbGVzcHRkb1FtdkhHVTd3NDNlUngtSnNKbDdBVUNvc2U3NVh1Yk0taHBsenIta3NHekx1Nk50QS1HMHpMRUZqTUk0amE4NWpSNXo1ejFiRmQxVnhwNDd1SVVHVVZVUWVMZ1BFRnAyZm5wLVZfZWN4Y2U4bUpUQkE?oc=5) — **BusinessToday Malaysia** · 12-14 18:26
-- [EU carbon-market reform delayed as ministers fail to agree](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUlg0V1dRX3NpdklBVk9XeFFiMTJLVEJxWXlsT0Jqa1Z2NXNxT0hwclNLNW1Na2pzMWRlNGlkY2IzbnpuYTVuWmFNOGtxM25ISW9maV9HWWJOaF9ici1IOFphQTNIUm9rUGs4bGVSb0FfQTBwWnpMNEJJTmxVdE5XSm1xbTFfUUVWLS1yek5vazJZOVdKR1hZaDJ5UjB0eHFMdG4zZ2lZSQ?oc=5) — **CemNet.com** · 12-14 18:00
 - [Why Nicușor Dan joined forces with Meloni in the dispute over carbon allowances and what it means for Romania](https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEwtRUthMHI3ZldBSGNTRHNMR0FzR3lpd0ZOWDEyZTFiM080WkpYWXpjMUMwVkRCYjgwc0hRcVpaM0JIbHpQU3hkQ2t6SFoxNWpZSEdsUE5CSWVYTkJBaDFOaUNYR3JsczNhc2FFa2pXbUJxUWxKQVNLekRtd29vQnh1akdjX2ZvYW04bWRTSGxtRFpoV1VIMEx2U1BZWGFtUHVLeF8zN2lxdWZlMlNDZS1YeXBTU2xlc0hMdnVxV3ByV1FxRl96R2hXdWF2YTl1SzEycFJKWEY5a29jQWVna2lR?oc=5) — **Spotmedia.ro** · 12-14 06:04 · 배출권거래제 / ETS
 - [The Carbon Rush: Somalia's Article 6 Framework and the Kenyan Precedent It Cannot Ignore](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVlB6dzBNeGRzNXBGRlg3SXl6RnVTVVQydU1sYnhJZ3FkUHVPMDZONUltN0dkSTZ3NmtFTTc3bkZId2dWVTlRNzQzZGs3aGVtQmRFdlpxRFhLNnZzdjZPbTVkbEljNnFKWndabHVxTlJ4QjVUOFNHb1JWamZwdG9mMVlLaXRuVG9xckJveUVIR2ZaY2tjNzVoWVduZXpHcDNqNXdrRVJIT19CRXhoRGJB?oc=5) — **FTL Somalia** · 12-14 04:59 · 국제감축 / Article 6
 - [Beyond borders: Building ASEAN’s carbon economy](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTWsxMG9lajUtR0ZQdjNTZ0ttY2hzN2J5VTlzRXpjSkp4TWl5bmtFMVZDMWszQlFUZENxRmREMkVrOFFNc3BfZkJHR0Y1NVZFXzhZOU9LS3dUNHZBcVdiYU85UDdtdndCWTU5ZG9SLS1neFJZRE9yRUhMTC1MNndXNVExcm10UQ?oc=5) — **Daily Tribune** · 12-14 01:39
@@ -191,6 +192,7 @@ modified: 2026-12-14T18:39+09:00
   - 관련 보도 1건: [Sahi](https://news.google.com/rss/articles/CBMikwFBVV95cUxOemxBZ1RielVVZ3hHTndLVEdQZ0g0SEZMRGZyRWhrWjNpYVd4S05lcHdfQTFnRGV1UGxSYkxQYWFidVYtRl96MlNWWVVEb3M3UlBBR3Zod3hNdTJDbzFIQmhVX2Z5bUFLaUVuNUtMdTQtNzRQZ1Jxc0E4RjVvTnVoSWFBelJFU0Viek5oVFJrcDZuRU0?oc=5)
 - [CATL And Return Sign Strategic Agreement For 10 GWh BESS Cooperation Across Europe](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONXNJRnNHbXVnUTRwX0E0ZmlYNUFKTWVKX2hVOWMyeUU4MzM2cnRnLVg3RWVRRTZLSVQ2WXdtaUt3OFBya0tTRDdoYXdfNHZBWU9PdlQ3SFhqclhrb0xOTWY5em9CeE5PYlIwNWpvbEo0alZFMFh2cFpfM0U3WXdEZDgyTS1QMUFyS0x0c0ZzYWIzLU9nOExXMTR4QUR5WDF2bjlYNUItQXZFTzVTbXg0bmpoaG1mRWZLdW1z?oc=5) — **SolarQuarter** · 12-14 14:33
   - 관련 보도 1건: [Energetica India Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFBBaVVBRmlEbmNJOFRvbFRlTG9XUkpIeE51bFBBeGVRTEp1MmNjcGFhSWdMYS0zWDcxeWdBT242djdicVJIdHVBS0dta2hWYXJWcFA4RnZDRTNUa2x0VllhTHFoX0t6bmdYSGNsMTAyV2x6eElYTGgwNmZ6N1p3VnRyUFJWWkJSalF3QmgyNWpseW1GNEZXZ0l6QQ?oc=5)
+- [EBRD and partners back Egypt’s first standalone BESS facilities](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVliS3NwUjJPYlNKLXZZY2pUR0YwNGRTdjZ5aGpaeklZdDg3eUpiaHZ6b2F0OUR4WHJFTUNOSW5CMnVCN1p0S3pVVko1LVVNWWVFeDlEUU12b25yY29zTkVtQ3BHcjJzeTVGbVd1ZmZ3a2Npb1RleHFsd212OXZyUVVlTTM1eEQ2Z0xpLUlrdDYxcXdCTUZydEJtVU1aaFhsX19SRURNSFpZRWdtLWswN0gtU0lXUG9ydWhqMmphYVUxQ2tKZk9DQ1dDWHpfVkp6TFdTTklaRXM4VTQ?oc=5) — **EBRD** · 12-14 18:55
 - [Chhattisgarh Offers 7-Year Charge Waivers for Solar-BESS Projects Commissioned by 2029](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNnNSOHVIYzFsZmlFT0VMNWZKVzloT3RONDVnYkVkaUo0Rm9yTGNnT2ttQ1FnNXc2Z2dFV0xUV3c2Z09SVFpBcGRRSmtqbUhjSzZEQ1RTanpQcEx2Smk3U2dBZF9WU0VNUHpMOFB5bEdGQVp4bElOSEtwTnQ2eUdTcEpRNURsYVBmaFRtWlRORDFHSHdBLXF1ZWZQRlRpYVRlX2ljaktKeG0yTlczRXViZWVCZzFhelpvY3VZZzJETUw3dVRicFRNYk1DVkNYS1FCODBtLUVnQQ?oc=5) — **Saur Energy** · 12-14 18:13
 - [VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNmJ2VVY3TWEyNXFsSTJkeTllT0ZTOEZUYllJSmMtZEk4NTE4TVVOQWpWQzVid2ZUZEJuTUdBcWdoZEhsMXdhemZSQy1SaE50QjFtRkNVQkk3N3ZSQ083X0g5QlhKR3lQd2FCX1lfbXJ2U0djVkVSVTlnbE4xV3lQQW50TF9Qb1B6aGxhYnF4NlBfY3lDQXNpV1paeXRHZ3UxaE1HQlZ2ZTJreGZhVnoyOTZsdlVTY0wtazc2UkhvUV9qdWVoc1NYSg?oc=5) — **Energy-Storage.News** · 12-14 18:01
 - [AMEA Power secures \$326m for two BESS projects in Egypt](https://news.google.com/rss/articles/CBMifkFVX3lxTE5vcnFkTDM5VHVRem9FQUNXdjNpVzFEYU5vWTFMWnJwQjZRYWFsM2NUMUpwc1JCR3dMbjN5UnJ1dXEwSXBYSVZna1NXWE1CVlJKRy1kZk02NjJsTUNEOFhzVXdXQ3VfV2o1RUpOYU5pZllMVHptZ0ZlLURmUGV4dw?oc=5) — **Power Technology** · 12-14 17:16
@@ -199,7 +201,6 @@ modified: 2026-12-14T18:39+09:00
 - [Telangana Plans Solar-BESS Microgrids for 85 Tribal Regions, Targets 2,020 Households](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbU1rOEktRWhFSlY1dm50OHlPMXNoWmFQcExSVmk4TUtkbTBWQW54VlFXYW9TUWRQSWx6MzJOaE1vVTJiY29EVE56T250TDJOblpjb2FTQ0hrdElWekZKdWQ4YVpXQngwNUpSRU1RNldvTFlGV3pFRzdBR1hZeW5IQmZjbnVYMkVSemhYYmxBcGRxRUdlVjdyczFXOFNMVTllazRVLW5KV1hhaGVUcExyVHRZRldBREpqZEZCZF9wTGI5dFk0UERsREkzSl9ZZVVrZ0s0?oc=5) — **Saur Energy** · 12-14 16:15
 - [MSEDCL Floats 1,000 MW/4,000 MWh Standalone BESS Tender Under Phase-4 In Maharashtra](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlVmRDJySGZzZ1FBS0xxX0RscGFnTHgzV2FCZG1jXzRWeUplcTdlZVljRFI1YXNTVXdvb0V2RU0tYWNvb0ZLaS1GeVQxekEzcE85OTdqMlk1NHo4cmZHY2NITi1fZ21BUGJzQkhjdExPTVdubmxVWUhkYmZsQ3BycHRKYlJDU0dsWldnYlFuc2wzVmJ4VXNneHJyR0hpQlNaWDNZVThyV3NXeTZjZlgwNUZ3cVZnR2wtTkdv?oc=5) — **SolarQuarter** · 12-14 16:13
 - [Chhattisgarh Mandates 20 Percent BESS for New RE Projects Above 5 MW from July 2027](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnVkeS1xbVJ2a0NreXBwQjhLNHh6MEpsVjBQU29zUTRvNVQ0azdBemRYamtid0dsMVJWaHZuMTJPYUZMY1ZGNFZTdnZhUWlORmRfMTV2amtKTTM3SGZ1dGJqMmlBaE42ZGcwaDFySWNVS2ZLMnFQUllDTDF6YXlfblk0Z2psdzIyQXk4OXJ2bjh2VmNKN3RzMWEzZHhqTEF6eTNYaldEZllWdFJlaFN4Z3RMbzVkTHZuUzNKMTFn?oc=5) — **Energetica India Magazine** · 12-14 15:50
-- [NIRL secures 1 GW solar project with BESS in Rajasthan](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVm8xaDNyWXU3QWN4NVA3R0JTSjROc3puS0V2X0xsWVJCZFRPcmoxS0JZTlZHbjA2MXBfZ0ZWUnFWeFR2Z3Z0eDRabWZqLUFvUWdXVHNPSFEycC13UDNfZTl0d0IzWVJacm4zR3pjME5PTFJtQXd6ZUxQSUpLNTVBcEhxOEJoOGg0bVQ4NnRRbFpSVGxYbmhsTkRRQnVKdHNydmQw?oc=5) — **Indian Infrastructure Magazine** · 12-14 15:48
 
 ---
 
@@ -213,6 +214,8 @@ modified: 2026-12-14T18:39+09:00
 - [충북도, 한전에 국가기간 전력망 제도개선 건의…주민 참여 확대](https://www.gukjenews.com/news/articleView.html?idxno=3780877) — **국제뉴스** · 12-14 15:10
   - 이재한 충북도 정무특별보좌관은 14일 한국전력공사 본사에서 이광직 전력망입지처장에게 국가기간 전력망(송전선로) 건설사업에 대한 도민 의견서를 전달했다고 밝혔다. 최적 경과대역 구축에 필요한 제도개선…
   - 관련 보도 1건: [충북일보](https://www.inews365.com/news/article.html?no=947978)
+- [충북도, 한전에 송전선로 입지선정·보상제도 개선 건의](https://www.ccdn.co.kr/news/articleView.html?idxno=1117581) — **충청매일** · 12-14 18:42
+  - 국가기간 전력망 건설사업을 둘러싼 주민 반발이 확산하자 충북도가 한국전력공사에 입지선정 절차 개선과 피해지역 보상 확대를 건의했다. 이재한 도 정무특별보좌관은 14일 한전 본사를 찾아 이광직 전력망…
 - [후티 공격·전력망 부담에도 유럽 가스 가격 두 달여 만에 최저](https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRUZ0RmJGVnBXeHNZcVpjeEUyOXMwMXNiV3Z6UVBHVTdsOWh2cHVrM01abmUxYUQwazJCbVd5UGx6ZXpHTWZvQmJRc0RiRnhhb19wQ29GMzZURm5IbzczNGliWlM4S1pJMUYzTkkzaw?oc=5) — **Investing.com 한국어** · 12-14 18:35
 - [송전탑은 충북에, 부담은 주민에게?… 충북도, 한전에 제도개선 요구](https://www.thepublic.kr/news/articleView.html?idxno=331457) — **더퍼블릭** · 12-14 18:34
   - 국가기간 전력망 사업과 관련해 주민 참여 확대와 송전선로 피해 보상 강화를 한국전력공사에 요구했다. 14일 충북도에 따르면 이재한 정무특별보좌관은 이날 한국전력공사 본사에서 이광직 전력망입지처장을…
@@ -229,7 +232,6 @@ modified: 2026-12-14T18:39+09:00
   - 14일 충북도에 따르면 이재한 정무특별보좌관(정무특보)이 이날 한전 본사에서 이광직 전력망입지처장을 만나 국가기간 전력망(송전선로) 건설사업과 관련한 도민 의견서를 전달하고, 최적 경과대역 구축을…
 - [프랑스·아일랜드 700MW 해저 송전망 구축…2028년 가동 목표](https://www.aitimes.com/news/articleView.html?idxno=218401) — **AI타임스** · 12-14 15:14
   - 프랑스와 아일랜드를 잇는 700메가와트(MW)급 해저 송전망 구축사업의 아일랜드 측 변환소가 국가 전력망... 국가 전력망에 연결했다고 발표했다. 프랑스 송전망 운영기관 RTE와 에어그리드가 공동…
-- [부탄 신도시에 전력망 까는 LS…현지 중등학교에 스쿨버스 기증까지 ‘상생 보폭’](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lTW5XTG5UazIzVVN4TlJvbDMyRDJoUEJOQWplaVZJWWRlMUQyM2xGZFZ6OFBHRmxiemNRdEJhMUpHUlFJYWN1cWpTalMzNEdmS1ZVV3NvVkxZajdJa1ZZ?oc=5) — **저스트 이코노믹스** · 12-14 15:07
 
 ---
 
@@ -258,8 +260,10 @@ modified: 2026-12-14T18:39+09:00
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 5건
+### 국내 · 6건
 
+- [농어촌 기본소득서 AI 국민배당까지…“AI·에너지 전환이 창출한 부 국민에게”](https://www.kado.net/news/articleView.html?idxno=2091333) — **강원도민일보** · 12-14 19:00
+  - AI와 에너지 전환으로 창출되는 새로운 부(wealth)를 사회 구성원에게 환류하는 제도적 장치를 마련하고, 이를 토대로 기술 진보와 사회적 불평등 심화가 공존하는 시대의 새로운 사회계약을 구축해야…
 - [인천테크노파크, 주차장 활용 407.54kW 태양광발전소 준공…산업단지 에너지 전환 확대](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92aDhaX21STjlmSjNmSER5SlRES3Q5elJObUN2ODBySzE1bEJmUUJGRjVrVk5WNEFsQVF1dHVYUUM0dzMwam56U3Z1eXc1TV9OdDhqS1Jyb1hoYzVFb1hr?oc=5) — **자치의정브리핑** · 12-14 16:07
 - [현대건설 이한우 불가리아 원전으로 에너지 전환 이정표, 미뤄진 공사비 확정 위한 '수싸움' 시작된다](https://www.businesspost.co.kr/BP?command=article_view&num=454407) — **비즈니스포스트** · 12-14 15:40
   - 이한우 현대건설 대표이사 부사장이 불가리아 코즐로두이 원전 추가 설계계약을 마무리하며, 그동안 제시해온 '에너지 전환' 비전의 이정표를 찍었다. 이번 계약으로 이한우 부사장은 그동안 이어진 사업 지…
@@ -268,10 +272,10 @@ modified: 2026-12-14T18:39+09:00
   - 한난은 청정에너지 전환과 함께 투명한 지배구조 확립, 이해관계자 소통 활성화 등 ESG 경영 전반의 실천을 강화하고 있다. 올해 한국ESG기준원과 서스틴베스트의 ESG 평가에서 각각 상장공기업 중…
 - [고온용 케이블 시장 2035년까지 성장 가속…에너지 전환·산업 전동화가 견인 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlNSakw4UDNBcVo1X3pnR2RWNWFqV1hCdjlISmdfOENneW5NcEdoVjA1T3ZkUjFCeGRwNFdfYVVielZKQ0wzS0FBczN5cWxOOVkxWnNpeElJS3NMeFE4ZUJhcjM0SHRMb19VN1I0eFNzdV9fWE9NVkdKQWU0ZjVaak9ONDBkVWVpVXpreXlsMDNGRWZkTEg5NG5wWnZERUo0RUZoS1dFT0w1ZGQ4SF9ESHBrQkNzQlNZQkJFWjJtMHkxTmo0SGpFR2I3ZVpxaTEzU2J3azdsSjktNmZt?oc=5) — **IndexBox** · 12-13 19:16
 
-### 해외 · 13건
+### 해외 · 14건
 
 - [Baseload power from Minesto’s Dragon Technology vital for a low-cost energy transition – New economic insights from energy system analysis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcG9GbXBZeV9lUWxycUh2b2Y1Z24yZE1Nb0xwazhSdjhMVVREQlVRY0tGVnlySW0zNUFwRUFDUmx4U0FxekZuaS1UazNNM0daM1JiaXBONlBvLVJKVWM3TDVJcThBckNRMUJ6Mmo4SGl4ZjZ0ZEZSUTZrZDl6OGE2RmNRM0owTERiaEp5bkdIb3R1enpZVHBLTmVSNmVNellOalRmajA2d2FkYXBxb0RUYjJnZzlCbF85YzFxY3c3bHRtSi1MTjlyNzIwMkRGcmRkbnItSzY1bXV4Tk50M2tn?oc=5) — **Cision News** · 12-14 16:59
-  - 관련 보도 1건: [TradingView](https://news.google.com/rss/articles/CBMiowJBVV95cUxPVEZuY3c5eWFGNTBmcUhJbVdDajRvci1TX2JDaWVjeWltVEZRVUJVbjVpWDlXZUhBa3dKOE5KX2VPOGZOanM4LVkzTHpDWnMwVE9iVmpQVHNOT0Y4SFFHTFc2cTFEaWJtUDlJd1YtRWFGTWtEbzllcW4waDROT1RINVBwNG0tOG02U2d6N0pXYkdlVWZBeEM3S1BvZlVjbldVUGN4ZThtN3VhTVJybWlyYWhuaHlMamNtR2J2Ny0zNXNFMUIwSGsxTkpmVjJxa3RiVUgxdEdwQjZnODZnS0dueGdieWFDeUc3bXJBNVZJbkpDbzlqUTMyX1hBc3Y5RnRVdVBmU3RlbGRRc19wNDVnVVc3Y0hlTXFaLVZJd2d0cDJzZFk?oc=5)
+  - 관련 보도 2건: [TradingView](https://news.google.com/rss/articles/CBMiowJBVV95cUxPVEZuY3c5eWFGNTBmcUhJbVdDajRvci1TX2JDaWVjeWltVEZRVUJVbjVpWDlXZUhBa3dKOE5KX2VPOGZOanM4LVkzTHpDWnMwVE9iVmpQVHNOT0Y4SFFHTFc2cTFEaWJtUDlJd1YtRWFGTWtEbzllcW4waDROT1RINVBwNG0tOG02U2d6N0pXYkdlVWZBeEM3S1BvZlVjbldVUGN4ZThtN3VhTVJybWlyYWhuaHlMamNtR2J2Ny0zNXNFMUIwSGsxTkpmVjJxa3RiVUgxdEdwQjZnODZnS0dueGdieWFDeUc3bXJBNVZJbkpDbzlqUTMyX1hBc3Y5RnRVdVBmU3RlbGRRc19wNDVnVVc3Y0hlTXFaLVZJd2d0cDJzZFk?oc=5), [The Manila Times](https://news.google.com/rss/articles/CBMisAJBVV95cUxPaFNuUlVZSEpEcU5wWjlhM2xuMUpzOGxQd1NaZXNZTGdDWnRxYUFqUjViVjllUU95bC01QjJHUFhIb1JYRzREZzhjZkg5aU1qX0FUUFoxU3lIVUJSQkhyeTlIN2hjSmoyUWFkaWFVXzlWQURZRV9Tcm5xX08xcFVXeTkzLXhXTGR3Z3F6SUdTOGNRclJFc3BGaWFjbDNpSG13RF9idURsYllzRHFnOGNXdTBTVzZMUURxY1E1R2QtNVN0U01DQXIybmhNYVVfUUxMYnpnVXIwdDQxYUdpTDYxQkxlQ2EtaVR4UDZVeDJfaTJvMUtHakE2Zmw3c0xhT1pJVkhJVkVnY19WQ19XX2NJOVhJWXdEdVNDU1lBXzNnbGlyb0dIcWlaVmZsTWVnOV9p0gG2AkFVX3lxTE9PNnRUb000UTU0dWJxR1BpVGVfUDlSSWgyVnlzS1lHb3NNZ0tKd3did3lWUTJfS0JSdXAwd0tseWpiOUlEbG9uMzRMMDNXVE9Ed2tKMmpaTzFoYklsLVdUTHo5Qkg4bkVLdEd1NDByaXdYTUs1dEtTZ3ZoNTFCVmJjd1JlTjRIM2dSYlg1a3V6ZXdNTDZ3STJtZ1hFM2pBTndSVEFZTzQ5dk5NZTZMM1ZIVEFXNDA2NDJKQU1NTy1tdTZGTVo1eW5QanBTWktkQWJhWXFCWEV6VWtRdHNXSl94QVZSc1J3MzBJOHdVVHZ4dURQWUsycU9yX19oMEE1dHpQQTJ4NDEydW5LWmNSN19QLXlYRkpDMWRPdXVXWHpiWkpLeFlkZlpHTnZUSWZ6TXdnSHY4R1E?oc=5)
 - [Who Will Verify the Subsurface AI Behind the Energy Transition?](https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVlhQ3NWSVg4d1c1Ny1WMWpFd1lmRXlsT2dEV21tZ3pKeHBjTjluTHJHejNTdEFjV3dzVF9UZERJSGozSGdiRjliMlpNYlNMMUJPb00xZ1ZfME5CeU9HZkVxaFNNUWh6WmhYTzljbEtUUFJYLUxkVVlaMk0wRXo4ek1RQmxsWXZKTXF3c0dlZw?oc=5) — **JPT Homepage** · 12-14 17:10
 - [EU Energy Transition: Technological Foundations Are in Place – Fraunhofer Urges Policymakers to Push Ahead with Implementation](https://news.google.com/rss/articles/CBMimAJBVV95cUxQUGF4bUQwYkdDUHFBZmFfM2ItdzR1R0RDOWo2UDR5djBJcXBrX1Bwbm9MMnRiTUE1ZmhLQzdJa29QM1FPbFh6WmJTOGlvUjN4VEptMzMybTRMSGRZTl9TMHdSMmNSamZoMUlHRmZMM1JxRlFhMlVxcjE3Vy1jUW1fWEdDRC1qeGZZRDZKcGZpWkVhbE9MUUVBNEItaWhJTFZkcTFEWGxDYzEwM2Y1cGxaRmpiN25oczBpMGtfWFZ4WktDWG96YUdSVFRfb1ZvV2VaQ2dVYmYyR0xfRUU1NWotdnEtTHdoMzRPVjFOY2JaX3IzQWZ0XzVKMmgxVjYtUHYxblBObEttSl9fMVRwXzlDb0xwQURQZ0l0?oc=5) — **Renewable Energy Industry** · 12-14 17:07
 - [Marico strengthens clean energy transition with 77.3% renewable share and carbon-neutral facilities](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1RSa3RVOVlwRllJUFBpOGUwREFjbUprcmt3SXp5VlZIMWhXSm4yLTY3anBDVW0yaGRFTHI2dVM2WENBd2FrbnJaRHF6QmtrT3gzeEpRekgzQ1RxTWVtMlMtMmY0LU9RREVoSmJGSlZCdWFWWlJOZENZOFAtUDBpUlRLd2VDZ3FTZmlBMzNaVEczYXhrb0t1QU8wMzNtcEFZSVdVVjRMS1dsZ0JvdjVzV09rMlVVSDJkVlRzeVRtallMcFhzcEhhSGNySlEtN0ZhT3lMUk9B?oc=5) — **Business Upturn** · 12-14 16:07
