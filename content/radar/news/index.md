@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-18
-modified: 2026-12-18T09:22+09:00
+modified: 2026-12-18T09:56+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-18 09:22 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-18 09:56 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-18|12-18 클리핑]] — 기사 **205건** (국내 110 · 해외 95)
+> [!example] [[radar/news/2026/12-18|12-18 클리핑]] — 기사 **209건** (국내 114 · 해외 95)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -24,13 +24,14 @@ modified: 2026-12-18T09:22+09:00
 
 ## 탄소시장 / carbon market
 
-### 국내 · 7건
+### 국내 · 8건
 
 - [소규모 재생에너지 사업, 국제 탄소시장 참여 문턱 낮아진다](https://www.electimes.com/news/articleView.html?idxno=376215) — **전기신문** · 12-17 13:18 · 국제감축 / Article 6 · 자발적 탄소시장 / VCM
   - 국제 탄소시장에서 소규모 재생에너지 발전사업자의 참여 기회가 확대될 전망이다. 17일 업계에 따르면 유엔기후변화협약(UNFCCC) 파리협정 제6.4조 메커니즘(PACM) 방법론 전문가패널(MEP)은…
   - 관련 보도 1건: [Traders Union](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc0Fpc2pOVWdVYUtxNlhFeUlkY3VhLWtsck9TTXZfQTZGOVZUOEhqX3NFSUFGSm1mN3JoOWRPSzBYdzcxS1doWk9RWFdHWUZGckVvMGJIMnRVZUhrcHRLVV94NFdaNW9rMXFHR2FZSWpES0lVN1BJVjdiSlNESVRvaWJUcElUTVpuaUtFZDgzMlNMQ2ZvaWVMQ3hGNzlqZFhrbDI4?oc=5)
 - [英총리 "EU 단일시장 복귀부터 재가입까지 모든 가능성 열려 있어"](https://www.news1.kr/world/europe/6390988) — **뉴스1** · 12-18 08:22
   - 지난달엔 EU와 영국 식품 수출 검사 완화, 청년 이동 촉진, 탄소 시장 연계에 관한 협정을 체결했다. 앞서 버넘 총리는 자신이 살아 있는 동안 영국의 EU 재가입을 보고 싶다는 뜻을 밝혔다. 하지…
+- [국제탄소시장 참여 활성화를 위한 실무형 해설서 발간](https://news.google.com/rss/articles/CBMie0FVX3lxTE9VY056OHlxRHlFMEM4cHpheVRRZlM5WHJUc01fRGpnY0EtSlhtNVJWaWFpVVRid1VaZXlNQXpzSUw3dnZ0NkpDdEFibUVqTUJCbXRGUjBBRjFYUldZeDBtV0pGV2c1akxZY2QxWklwZ09BZEtBSWZFS29kZw?oc=5) — **서울Pn** · 12-18 02:20
 - [후시파트너스, 해외 공장 감축사업 Verra VCS 파이프라인 등재](https://www.mt.co.kr/industry/2026/12/17/2026121709554428360) — **머니투데이** · 12-17 17:52 · 국제감축 / Article 6 · 자발적 탄소시장 / VCM
   - Verra VCS는 전 세계 자발적 탄소시장에서 널리 쓰이는 인증 프로그램이다. 후시파트너스는 이번 사업에 사업제안자(Project Proponent)로 참여해 Verra의 검토와 등재 승인을 받았…
 - [임업진흥원, 숲이 마신 탄소가 돈이 됐다](http://www.paxetv.com/news/articleView.html?idxno=289712) — **팍스경제TV** · 12-17 16:04 · 자발적 탄소시장 / VCM
@@ -67,6 +68,12 @@ modified: 2026-12-18T09:22+09:00
 - [한-페루, 온실가스 감축 MOU 체결](https://www.yna.co.kr/view/PYH20261218016300013?input=1196m) — **연합뉴스** · 12-18 04:04
   - 페루 리마 대통령궁에서 열린 정상회담 직후 열린 MOU 체결식에 참석해 박윤주 외교부 1차관과 블라디미르 우아록 페루 환경부 장관의 온실가스 국제감축사업 이행 세부절차규칙 MOU 체결을 지켜보고 있…
   - 관련 보도 1건: [뉴시스](https://www.newsis.com/view/NISI20261218_0021572634)
+- [韓·페루 정상회담 계기 MOU·계약 총 15건 체결…조선·방산·핵심광물...](http://www.joseilbo.com/news/news_read.php?uid=582123&class=32&grp=) — **조세일보** · 12-18 09:47
+  - 이재명 대통령과 후지모리 페루 대통령은 17일(현지시간) 페루 리마 대통령궁에서 열린 정상회담 직후 '온실가스 국제감축사업 이행 세부절차규칙 양해각서'를 시작으로 총 15건의 MOU 체결식과 잠수함…
+- [韓·페루 정상회담…방산·핵심광물·인프라·AI 협력 확대, MOU·계약 15...](http://www.joseilbo.com/news/news_read.php?uid=582119&class=32&grp=) — **조세일보** · 12-18 09:31 · AI 온실가스
+  - 기후위기 대응과 민생·치안 분야에서는 AI·디지털 기술 활용이 포함됐는데, 양국은 한국의 AI 등 첨단기술 기반 기상·기후 감시·예측 모델을 페루에 전수해 위험기상 조기경보 협력을 구체화하고, '온…
+- [李대통령 "페루와 핵심광물 공급망 구축 성과…방산 협력 확대"](https://www.newsworks.co.kr/news/articleView.html?idxno=907236) — **뉴스웍스** · 12-18 09:28
+  - 양국은 기상·기후협력 MOU를 토대로 엘니뇨 감시와 위험기상 조기경보 분야에서 공조를 강화하고 스마트농업, 식량안보, 온실가스 국제감축사업 등에서도 실질적인 협력을 추진한다. 후지모리 대통령의 주요…
 - [【데일리 ESG 정책 브리핑】2040년 원전 발전비중 30\~50% 미만 권고·순환...](https://www.impacton.net/news/articleView.html?idxno=31181) — **임팩트온** · 12-18 09:22
   - 산림 국제감축사업 운영표준 의결…감축실적 이중계산 방지 산림청이 개발도상국의 산림전용 및 황폐화 방지를 통한 국제 온실가스 감축사업(REDD+)의 추진 절차와 실적 관리기준을 마련했다. 산림청은 제…
 - [李, 페루와 방산·조선 협력 강화…K-방산 중남미 진출 확대](http://www.newsprime.co.kr/news/article.html?no=759770) — **프라임경제** · 12-18 09:18
@@ -81,12 +88,6 @@ modified: 2026-12-18T09:22+09:00
   - 2026.12.18(ⓒ뉴스1, 무단 전재-재배포 금지) 이날 양 정상 앞에서는 온실가스 국제감축사업, 농업, 무역촉진, 창업교육, 제조업·조선업 숙련인력, 기상·기후, 조선·해양 및 방위산업, 항공…
 - [李 "페루와 방산협력, 잠수함 건조 성과로 이어지도록"](https://www.nocutnews.co.kr/news/6623787?utm_source=naver&utm_medium=article&utm_campaign=20261218061758) — **노컷뉴스** · 12-18 06:18
   - 온실가스 국제감축사업 이행 세부절차규칙 MOU는 파리협정 이행을 위한 세부절차 규칙을 규정함으로써 양국이 온실가스 감축목표(NDC)를 달성하도록 하자는 것이 골자다. 농업협력 MOU에는 스마트농업,…
-- [아연 공급망 묶고 탄소감축권 확보…페루 지렛대로 남미 통상영토 확장](https://www.dt.co.kr/article/12101297?ref=naver) — **www.dt.co.kr** · 12-18 06:05 · NDC
-  - 기후·환경 규범을 새로운 산업 기회로 연결한 온실가스 국제감축사업 이행 세부절차규칙 MOU도 눈에 띈다. 박윤주 외교부 1차관과 블라디미로 우아록 페루 환경부 장관이 합의한 이 규칙은 한국 기업이…
-- [한·페루, 13년 만에 FTA 공동위 재가동…잠수함 이어 상선도 공동생산...](https://view.asiae.co.kr/article/2026121804284239720) — **아시아경제** · 12-18 04:28
-  - 엘니뇨 감시, 기상재난 조기경보 분야에서 협력을 강화하기로 했다. 온실가스 국제감축사업의 허가와 감축실적 발급·이전 등에 관한 세부 절차도 마련해 국내 기업의 페루 온실가스 감축사업 참여 기반을 넓…
-- [한·페루, 온실가스 국제감축사업 이행 세부절차규칙 양해각서 체결](https://www.news1.kr/photos/8269807) — **뉴스1** · 12-18 04:02
-  - 박윤주 외교부 1차관과 블라디미르 우아록 페루 환경부 장관이 17일(현지시간) 페루 대통령궁에서 이재명 대통령과 게이코 후지모리 페루 대통령이 임석한 가운데 온실가스 국제감축사업 이행 세부절차규칙.…
 
 ### 해외 · 2건
 
@@ -96,6 +97,10 @@ modified: 2026-12-18T09:22+09:00
 ---
 
 ## 배출권거래제 / ETS
+
+### 국내 · 1건
+
+- [2035 국가 온실가스 감축목표 및 제4기 배출권거래제 할당계획, 국무회의서 확정](https://news.google.com/rss/articles/CBMie0FVX3lxTFBlcmhnZ2Z1Ri1lRk5wY293ZHB3NXpvUkhDbVRwb3Fmc2NfWWxGTzJ5aE44VUtZbGVMY19RMnJsSW1GNGJ5RFlJZHo2ZUIwaEtXbWd3WHVxZnp5Q3cxcUhPc1NfaWFMSUZaQzFEQzVMOWJBNnFmSjBIVlFzbw?oc=5) — **서울Pn** · 12-18 00:45
 
 ### 해외 · 7건
 
@@ -153,9 +158,10 @@ modified: 2026-12-18T09:22+09:00
 
 ## CBAM
 
-### 국내 · 3건
+### 국내 · 4건
 
 - [충남도 전국 최초 ‘수출기업 탄소국경조정제도 대응 지원’ 조례 제정](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05djdXR2lkSUpBRlBhYkJKMFNoQ0ZqWVRSY05ORFBzakl2LVB3eWtQME0yRkhTbUV6Q1kzNFRwcU5pUHhVT1BUanFSTjB5blRiOC01dHFRY0JVUU9pQnVF?oc=5) — **누리일보** · 12-18 08:10
+  - 관련 보도 1건: [뉴스1](https://www.news1.kr/local/daejeon-chungnam/6391248)
 - [유럽연합 탄소국경조정제도 확대에도 철강 가공업체, 수입 가격 압박 우려 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMinAFBVV95cUxOdUJvWjRCdlloS08tRTc2ZkZWRExPSDFiQUx5aGUwZzdKQmFNMjVaTDVjTUNBZWFiTC1VdFkxeFVLUi1KazFpNmlWUHhTa1BpbG45dWtzRDZVVlMyb0tRd1dXZTI4cHdqakpWakdzZXAxU1k1WGpwa2tuVVZhMi1IcU1hbWNtdktNV0RXdHJKZFQ5RFplbXI3SzhrdW8?oc=5) — **IndexBox** · 12-17 22:22
 - [인도, EU 탄소국경세 최혜국대우 확보…미국과 EU 협상에 촉각](https://www.impacton.net/news/articleView.html?idxno=31165) — **임팩트온** · 12-17 16:58
   - 탄소국경조정제도(CBAM) 관련 혜택을 제공할 경우 인도에도 동등한 대우를 보장하기로 했다. 인도 기업의 탄소 감축과 산업전환을 위해 향후 2년간 5억유로(약 8500억원)를 지원하기로 했다. 특히…
@@ -212,7 +218,7 @@ modified: 2026-12-18T09:22+09:00
 
 ## ESS
 
-### 국내 · 21건
+### 국내 · 22건
 
 - [한전KDN, 정부 ‘AI 활용 ESS 구축’ 2차 사업자 선정⋯ 강원·영남까지 사업 영토 확장](https://www.kwnews.co.kr/article/20261217501295) — **강원일보** · 12-17 17:06
   - 에너지ICT 전문 공기업 한전KDN(사장: 박상형)이 기후에너지환경부와 한국에너지공단이 추진하는 ‘2026년 AI 활용 에너지저장장치(ESS) 구축지원 사업’ 2차 공모에서 4개 배전선로의 사업자로…
@@ -221,7 +227,7 @@ modified: 2026-12-18T09:22+09:00
   - 한전KDN 나주 본사 전경 한전KDN이 인공지능(AI) 기반 에너지저장장치(ESS) 구축사업을 강원·영남 지역으로 확대하며 재생에너지 수용성 제고와 배전망 안정화에 나선다. 자체 에너지 정보통신기술…
   - 관련 보도 3건: [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=515359), [포인트데일리](https://www.pointdaily.co.kr/news/articleView.html?idxno=330482), [로이슈](https://www.lawissue.co.kr/view.php?ud=202612171940395589f34b3b3f63_12)
 - [동화일렉트로라이트, 美 ESS용 전해액 3만톤 추가 수주](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XNXJZV2t2UHZvLW9WdWI4czNHSVQ0XzZ4d3RqelAxdU9BUDFiczVQZ3FCTUNmRzNnY0w1WFZtRzdRTjkxVnJBZ2hRbEsxRWJ3aXJTODR3?oc=5) — **지디넷코리아** · 12-18 08:40
-  - 관련 보도 1건: [한스경제](http://www.hansbiz.co.kr/news/articleView.html?idxno=895859)
+  - 관련 보도 2건: [한스경제](http://www.hansbiz.co.kr/news/articleView.html?idxno=895859), [이뉴스투데이](http://www.enewstoday.co.kr/news/articleView.html?idxno=2505919)
 - [LG에너지솔루션 폴란드 공장에 EU 정책 변수 : 김동명 ESS·원통형으로 활로 찾는다](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qUlRJQXVPMTdyZmhGUjNsR09yVU9GcjYzb1d1LVhhR3I3cXJZb1kxcEJFTWdZeG5zaEtMekwyN0pTLS1xWmxZNVZLdkExemR4dUFMTm0tbw?oc=5) — **허프포스트코리아** · 12-17 17:19
   - 관련 보도 1건: [허프포스트코리아](https://www.huffingtonpost.kr/article/263026)
 - [한전KDN, 배전망 ESS 사업 호남서 강원·영남까지 확대](https://news.mtn.co.kr/article/2026121717544517322) — **MTN 머니투데이방송** · 12-18 09:06
@@ -274,19 +280,20 @@ modified: 2026-12-18T09:22+09:00
 - [신장수\~무주영동 송전선 최적경과대역 '장수\~금산안' 결정](https://www.newsis.com/view/NISX20261217_0003913072) — **뉴시스** · 12-17 13:49
   - 수도권 전력수요를 채우려고 정부와 한국전력이 추진하는 국가기간전력망 구축사업의 충북·충남·전북 5개 군 송전선로 최적경과대역이 확정됐다. 345kV 신장수\~무주영동 송전선로 건설사업 입지선정위원회는…
   - 관련 보도 1건: [뉴스1](https://www.news1.kr/local/sejong-chungbuk/6390304)
+- [전력망 운영에 디지털트윈 접목… 발전량 예측부터 설비 진단까지](http://www.engjournal.co.kr/news/articleView.html?idxno=4098) — **공학저널** · 12-18 09:48
+  - 특히 소규모 분산전원이 여러 지역에 연결되는 환경에서는 개별 발전설비의 상태뿐 아니라 전력망 전체의... 전력망의 운전조건을 가상환경에서 모의하고 고장이나 출력변동에 따른 영향을 사전에 분석할 수…
 - [전력망 포화 ‘병목’ 뚫는다…한전KDN, 호남 넘어 강원·영남까지 ‘AI 배터리 고속도로’ 확장](https://news.google.com/rss/articles/CBMiakFVX3lxTE9mT280MTEzaWJsckF5a01mVnhuQjFsQmhFSTctVjcxMHZKUVdDdktlWkdOUHh6VUd1T0x4RGZiNi16MGM5ODhWaW93aFVTaExfRk5yMWI1SjhwQy1MMVZUWnRmdkVvVkNUMGc?oc=5) — **청년투데이** · 12-18 08:09
 - [미국 송전망 확충에 일감 폭증… 한국 전력기기 기업도 수주 기회 열리...](https://www.pinpointnews.co.kr/news/articleView.html?idxno=515498) — **핀포인트뉴스** · 12-18 07:28
   - 미국 건설·엔지니어링 업종에서 전력망과 데이터센터 관련 사업을 영위하는 기업들이 투자자들의 관심을... 회사는 데이터센터와 첨단 제조시설의 전력 수요 증가, 전력망 현대화, 재생에너지 연계 사업을…
 - [\[칼럼\] 전기의 시대, 전력망은 누가 건설하나?](https://www.asiatoday.co.kr/kn/view.php?key=20261210010002199) — **아시아투데이** · 12-18 05:00
   - 그러나 값싼 전기를 약속하는데는 몇 마디면 충분하지만 그것을 전달할 전력망을 건설하는 데는 십여 년의... 전력망을 더 이상 공기업만의 설비투자가 아니라 첨단산업과 지역균형발전을 위한 국가 인프라로…
+- [첨단 전력망 국제표준화, 한국이 주도](https://news.google.com/rss/articles/CBMie0FVX3lxTFBFX1pyN3VQSjVfS1F2N2EwaDJscXJUdWIwZEEydXA0YmRUemd5QWV6UXJKQzlaUTVYWjlxRlJ2eW92VkZiQTFIWXRzNGIyNjhUTzlEOU9JSXlvNEIxSjMxODdKTXN2SDFhSWtfX3RDQ0lMT294dHlUcDAtQQ?oc=5) — **서울Pn** · 12-18 03:23
 - [전북 햇빛소득마을 93% 전력망 보완 조건부 선정… 송·배전망 확충 과...](https://www.kmib.co.kr/article/20261217502163) — **국민일보** · 12-18 00:04
   - 전북 햇빛소득마을로 선정된 10곳 중 9곳 이상에 전력망 보완 조건이 붙은 것으로 나타났다. 생산한 전력을 내보낼 전력망 확보가 과제로 남았다. 17일 전북특별자치도에 따르면 정부의 햇빛소득마을 1…
 - [순창 햇빛소득마을 두 곳, 태양광 수익 내려면 전력망 연결부터](https://www.vegannews.co.kr/news/article.html?no=424366) — **비건뉴스** · 12-17 22:04
   - 보낼 전력망 연결은 남았다. 기후에너지환경부는 17일 순창 현장 간담회에서 배전망 에너지저장장치(ESS)를 활용한 연결 방안을 논의 대상으로 제시했다. ◆ 주민 동의와 자금 마련, 다음은 전력망 기…
 - [전력망 투자·철도 전철화에 힘입어 GTO 사이리스터 시장 2035년까지 성장 전망 - 뉴스 및 통계](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNkMtc2FfQnR4cklERnlKZk8tQ0JRei0zNjZaeGs3WWswczM5LW8tcGFXdTA3b0hjV3oyNFpaczZPd2xlNWwyN2dtazRpbG1DekhpdTlLbWR0anhrcFhQQ2N5VjdCeUQtZmloaXB4ZzV4d0IyUWU1cUdfeTdYQTl5YkZNQ2tWdEN6U2FkbGFFSF96R2hMVnRldkMxdHlBdXVkY3J4MzhTYm1yeVdJaWN4MlJSZnluVHlBOC0zZURuYWswYVFxSllZ?oc=5) — **IndexBox** · 12-17 21:56
 - [이원택 도지사· 김성환 장관, 햇빛소득마을 조성 속도…전력망 확충·국비 확대 건의](https://news.google.com/rss/articles/CBMiakFVX3lxTE8zdmliTXl1Z0p4eFFWaXpkeGhiNHVUc1BZeGpBYU0wdnc0cm11ZWg4bW5aY3RQaHFydC1fVWdqeGNpaHJPOE1UbmlkNTNzZDcxT0cyTERGZk9UNHZiX1FIeEJDRy1zMmtwSHc?oc=5) — **투데이안** · 12-17 20:47
-- [변화의 속도에 맞춰 전력망 투자 결정하기](https://news.google.com/rss/articles/CBMifEFVX3lxTE10aFRQcVdZWjdQQXNJcDVRdVhzTTRVbDRGd0JnTTZQbkF1N2VGMTUxbV9kaU5KYmpYQUhFcDZnZnRJUDRlOGYtNDc0M3BNdVh6bGh2aVhQN1pweU1pVjBCWVk4VnJDTnRYRklHbmp1dC1aRUV0a2kySnBhdng?oc=5) — **Unite.AI** · 12-17 20:25
-- [\[양수세미나\] 정병수 한수원 수력본부장 “양수발전소 이용률 향상이 전력망 안정성↑”](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DZXBWdjNjTFY3WGVUSFJjTERnOGplLVdlNUtPa2RTamtFM0xhX1F0ZFJfcHRUbnVHZThKVmdDd09wdTJ2cWhKZVpEUkYyWnUycnU3SjA1N0hDTHFSNlE?oc=5) — **기후에너지데이터뱅크** · 12-17 19:10
 
 ---
 
