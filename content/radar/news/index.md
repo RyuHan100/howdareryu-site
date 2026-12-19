@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-19
-modified: 2026-12-19T09:16+09:00
+modified: 2026-12-19T09:51+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-19 09:16 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-19 09:51 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-19|12-19 클리핑]] — 기사 **260건** (국내 172 · 해외 88)
+> [!example] [[radar/news/2026/12-19|12-19 클리핑]] — 기사 **266건** (국내 175 · 해외 91)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -81,18 +81,23 @@ modified: 2026-12-19T09:16+09:00
 - [온실가스 국제감축사업 교육으로 해외진출 지원](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoRkFUTXNaSjBheUhGWUU1bkxYaHY5dnlLcEt4YllDOFVLcy0xOTlmZHcwOVk3RThFNnhaMFB5ZTVrck1SbnNhd3pBMG1DXzZQUXZVUm5pa2dMR2JtRXRTbWlxRHZ2VmpmcWpVemJ3WW5HNURtZFlMVUlYQQ?oc=5) — **서울Pn** · 12-18 10:22
 - [환경부-산업계 국제감축 목표 달성을 위해 힘모은다](https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUVnZ0tfY3YyLWNVMFVaOWJDVlhXNDRxR3JoOVcyUVJkQ1psOWg4dkZuUDlmV1huYmtLcHgwZi1nWTF0UU5pVDkzV2Y2ZVRCME9rNjFaUkk3Ym53V0RTZDVfdzZtVmd1VzZ1UFRwcU5CT09KWmJ6TG9ZbzB1aERiemthUHg?oc=5) — **서울Pn** · 12-18 10:16 · NDC
 
+### 해외 · 1건
+
+- [Canada’s carbon removal year: From momentum to assurance](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnVpUVotTWhWX3lwSmZHc2lnYkRFZDhleElBVE9HOFBFeExZa1FGc1JPeUJtLW9VN3VET0lkVG9YN0ExVDFTRmtnUWp3WlBPLWZwOEdOTFFENXRjUU9VTThRTWZ6eE9YYmpwY214RF9wN255T1B2TV90bW9OR3dLUw?oc=5) — **Pembina Institute** · 12-19 02:53
+
 ---
 
 ## 배출권거래제 / ETS
 
-### 국내 · 8건
+### 국내 · 10건
 
 - [포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다](https://news.google.com/rss/articles/CBMic0FVX3lxTFBidjNhSjcxaXlMUTUtTno2SXI0M2czTy1qR0dzRjljQWpVM2E4RXNvVXF1WnlWUlZfc2F4WVcwZ3oxeFJKR2NJejVtTmFUdldGbmc5RkdqY0pPWVF0XzcwRVgySFVwUlotdmxIYk9NVGt4QW_SAXdBVV95cUxNZWNaQ0tfS0VVRHQ4RWN1RFFNYkNRSUtCcHVqTUs0Wl9mMHNJOHZLQ0tSWEgzeUFpMHFrUU5wZnR1bnRDbGJkN191MVlqMjY1c2xZbDF0aUwxc1pqWHdKS3dwejZveTFTbEFJUEg3Yy1wVGVqTzJGaw?oc=5) — **스트레이트뉴스** · 12-18 15:46
-  - 관련 보도 4건: [인디포커스](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5zdllLRU9kSE1RcWp5YlVoaWRJa3g1Z3pxMnRZdjR5amZmNXF2bEQ0SUJTT3YyQzNlQWxDejlDNmhDbzQ?oc=5), [OMATE 시니어](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZWE1KWExmUHg1Um03cHJCWTJueWNvU3AwdlBiVGF2S2xBWlgwVHgxbnczaUthQm5BVUF4eFhRYU94UFVIQUtfYk54SU5JSDl6SjNHX1RZeS00SnBRYzZBdFU2aGY?oc=5), [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTE5KNGgwSVVlT3hEMGZxd01PMFVMY2NIZXRPQzhteV9lalRfOUdWSGFtbUlYOTl3N1R2WHB1VW03TkRwNUxfQm9mb2tKY3RiSnF3RGtfdy12T1BrUVVkUFVja01QRmFqQld3Tmp1b1ZXNXJVZw?oc=5), [베타뉴스](https://www.betanews.net/article/view/beta202612180151)
+  - 관련 보도 5건: [인디포커스](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5zdllLRU9kSE1RcWp5YlVoaWRJa3g1Z3pxMnRZdjR5amZmNXF2bEQ0SUJTT3YyQzNlQWxDejlDNmhDbzQ?oc=5), [OMATE 시니어](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZWE1KWExmUHg1Um03cHJCWTJueWNvU3AwdlBiVGF2S2xBWlgwVHgxbnczaUthQm5BVUF4eFhRYU94UFVIQUtfYk54SU5JSDl6SjNHX1RZeS00SnBRYzZBdFU2aGY?oc=5), [웹이코노미](https://news.google.com/rss/articles/CBMickFVX3lxTE5KNGgwSVVlT3hEMGZxd01PMFVMY2NIZXRPQzhteV9lalRfOUdWSGFtbUlYOTl3N1R2WHB1VW03TkRwNUxfQm9mb2tKY3RiSnF3RGtfdy12T1BrUVVkUFVja01QRmFqQld3Tmp1b1ZXNXJVZw?oc=5), [베타뉴스](https://www.betanews.net/article/view/beta202612180151), [글로벌경제신문](https://www.getnews.co.kr/news/articleView.html?idxno=891296)
 - [철길숲 온실가스 배출권 승인..도시숲 7곳 연간 96톤 흡수](http://www.phmbc.co.kr/www/news/desk_news?idx=205982&mode=view) — **phmbc.co.kr** · 12-18 20:42
   - 포항시는 최근 철길숲이 정부의 온실가스 배출권 거래제 외부 사업으로 승인받아 흡수량 2톤을 인정받는 등 포항의 7개 도시숲에서 연간 96톤, 30년간 2,880톤의 온실가스를 흡수할 것으로 예상된다…
 - [포항 도시숲 7곳, 30년간 2,880톤 온실가스 흡수...탄소배출권 외부사업 추가 승인](https://www.wikitree.co.kr/articles/1184470) — **위키트리** · 12-18 16:14
   - 포항시는 18일 포항철길숲광장 조성사업 도시숲이 온실가스 배출권거래제 외부사업으로 추가 승인받았다고 밝혔다.이번 승인은 기후에너지환경부 배출량 인증위원회 심의를 거쳐 이뤄졌으며, 포항철길숲광장 조성…
+- [제3차 배출권거래제 시장 정보 온라인 포럼 개최](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTGZaaHNIWWxvT3dMMEluVUR2VnZ6Vm5Nam1ORFhYUHJwWUNEd3pBa3hxbUotYjB5X1YzNFQ4bXR4aDY3MVZkQXpvYWpLamtFQW5mUkswWm5hZ1VfcUhjZ2JYY19hdDVpVkxLcGxoN1ZqdURaYk14VGU5YWpjQ0tuRDlxRFBldVJzSzIyYw?oc=5) — **서울Pn** · 12-18 13:37
 - [배출권거래제, 탄소세보다 물가 더 흔든다](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MQWxXWGZuQWo0LUxnMV85S2FqMzdkQjZyUWZFQWpONmdwdm8tT1lqRElpRnFBTDFqaE9hS2N2NFY4SnlkNnN2bEZCcGh2MHM5TktPbA?oc=5) — **:: 위즈경제 ::** · 12-17 17:00
 
 ### 해외 · 13건
@@ -210,18 +215,20 @@ modified: 2026-12-19T09:16+09:00
 - [SK하이닉스, 기획예산처와 '기후테크' 기업 키운다…초기 시장 확보 지...](https://www.it-b.co.kr/news/articleView.html?idxno=91197) — **아이티비즈** · 12-18 14:20
   - 양측은 유망 기후테크 기업의 혁신기술 발굴·성장 지원, EPC 등 미래 감축성과 기반 선구매 모델 확산, 탄소크레딧의 신뢰성 확보를 위한 검증 체계 활용, AI를 활용한 탄소감축·제거 기술 개발·확…
 
-### 해외 · 11건
+### 해외 · 13건
 
 - [Connected vehicle data could turn fleet emissions reductions into carbon credits](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTRPclBpa0JWeExBRlp5TlRaTTJhS0libXp5T1BBZEJ5ZzZtYl9wTjZzRVVFSTdBclBHVURwUGdvZ2dwT0pmVDN0YTZLRWNIcjFEUjI0Nk5oRmlqRWFHMWpCUlZLd3pqQUx5b0M4bV9NTEpKVVQzTUVMeDYtQ09zajZCWHc5TFVCR1lJRDZZbGJVcldscmhpMXpiWUMxOEhVN19Jd3FsQ3Z6YkJNZmk0VUlGWnYzQjBFeFo1bU8wbFF6RmN4R1A1MnIteGZiSUVFS2xPMGxRUzNvLVVpYW9iZUZlRDJEc1FDcFdv0gHwAUFVX3lxTE5FNUhJallCNU1wYnY3amRGZFJMY1pMejRtTFhpNTZqaW03aDdhZVVTUF8yaWVpNjhOVTMtbWRJaHM3WXpiWVVuVFBndVFxdFVfV2oyVnExLTVRdFktOGJTd2Z5Z3ZBOHQ1VjBIeGV5YVpoQ0dCN2NpZEczUUVZUFdOWTYtQjZHanF3NHlzUXoya0VyYkppQ3E2QlBQZTZwRzZmUXBGMlRDeUtTMmNvRDJEenYtLUJDVkE4OWczN1NSVlFpQ2lvUGhlYkI0ejlmVVdOSGpzNjFLQWc2bVpqekNzYzhpVzNIMHhVcEswTEdjMQ?oc=5) — **The Manila Times** · 12-19 01:56
   - 관련 보도 1건: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSzVIZ2U2bUJLVE5NYUYyNGRwYUpyWWlSVUExSFF6N2RnQVNTTDRnLS1FY3NQWXR3VW52VTNDN2p0QzY3cC1hZF9QbGtBeDUyTGV1LXZrZ256TGlvaUFsTGpHZ1BrZHV5dm1nb1lxeFpocUtWeTVCR1g0V2dfQ3dUclc4MDFxbTdFVVMxakl5eU1RVkxVMHlmM1g2bkpvNnI0em1qZVVacmdoSTVpZXFBb2xIRWxyczQ?oc=5)
 - [SK hynix, Ministry of Planning and Budget Sign MOU to Foster Carbon Removal Industry](https://news.google.com/rss/articles/CBMieEFVX3lxTE1uaDJnZU43UlpPWndLMkxLQ3gxbUx6WFhkUzVVdzEwZ054bnJJRzhBVG9pTnNrWEEyNGszRmpJZm9sbS1YLXc4VWp3aG1TN0FndzF3QS0xU2hIaTAzZWgySlZQNHJma3puOTdDRERqTV9QWG4zZTBNTw?oc=5) — **아시아경제** · 12-18 12:00
   - 관련 보도 1건: [뉴스웍스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkQW5CR1MwbWM4Yl9NdnZlOUY0cHZrNnN3YWJRZjVMVEYwVUJPSTdrUWtJUDN4bUZVSmRYa3EwbFlld1p1TWY5VzhHUFZnWENzSTNNUnhNTlVINU1tVzRrSTZOWE44RXFYOEw4OA?oc=5)
+- [LCDA Encouraged To Venture Into Carbon Credit Sector, Diversify Agricultural Activities](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjg4ZExpLWxNSDBURnRPcjhHU2t1dXdRSm1UY19FcmJjOEJUeDFjb2ZRZlJWNGhHcEhmcG9UWXg5cGhtY0pOOUhSRU1CMWhPSTVVNG03N3F5UGVzN1QwQlF5RDB3dlNNbmdKV3VyQ3B0ZFhYSFBDcEE1NGkxNlQtWXROUnFmZWMzMHdadzJSU0UxOWxCNXJBZXhSTnVnNEE0U2RSWFFtaEF0b1ktQi00aDJJejltNVZBdXc?oc=5) — **Sarawak Tribune** · 12-19 09:40
 - [Carbon credits could help pay for wildfire prevention, study suggests](https://news.google.com/rss/articles/CBMingFBVV95cUxQMGowem9iaFc3M0RqM1VqRDNGdDZYSE83Qk0tTU5WT09iSHRsLUZYN2Z0eGdELVloQVpfMm5kbGNBNGtrbk5OZEdJbEZ6MDYyYlJxR0c2dzh5dHhNa3BUTkl6N0tfTV9jVFE1STVMX0sycnJhTWx6OHNkenYzbkllQkdZZVEwQzVuY3hxS1JYMTlCMUZPd05YUEpqejZ3QQ?oc=5) — **UBC News** · 12-19 03:21
 - [SK hynix, Budget Ministry Back Carbon Removal Industry, Expand Environmental Performance Credits](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aUmJHUUdJLWxoekxTaE1VYWlzTy12emtEcDNDVUpiUG5sSUx1bjRadkF1bURTcEl3TFRYaHA5aVdwTUxzVXY3aVd5aG9JNkUwekI2YWhXLS0?oc=5) — **파이낸셜뉴스** · 12-18 14:14
 - [Investing in forests without betting on carbon](https://news.google.com/rss/articles/CBMifEFVX3lxTE5XcTZsZ0JGZmlib1U3ZHJCTXZXZ3pVYWEyVmRkVGxvOEJfTS1nVUdqeHAxVU5Yc1Z0NzdvSHlPWTlNaGwtc0dWTElYa0d5NFY2eUVUaVRzbFVMZ3dBQXE0SFptSXJoR2J5aGozQWxadXBHd2NSWm1Ka2w4ZWY?oc=5) — **Paperjam.lu** · 12-18 14:05
 - [Carbon Economy and the Future of Indian Business](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYXkxeVhyQTBqNExWWFBJbmxnSVRqNUN3X05HdlZfQ25UcmpTUk9kV1FLcm9QUzFGOUJqQ0Y4cUd3YjhlU0EwSnFEb2I0X1JTUi1Za1IzcTA0eGpQOFlUdGUtTklnaEt3Tl94N3JxUmN0Um15LUFxX2NidXFvV3U1dWlndnZsc1NwZ3FlRUk0UjhuSV9YREtZSTlZckF6MUEyMkpZYXFDWFhDZFJEYzJxV1F5akNXS3FYMERCekNjQmx0eGR3NUd1Q0Q0dk5PWldWVGhINA?oc=5) — **Business News This Week** · 12-18 14:01
 - [SK hynix, Budget Ministry eye advance purchases of carbon removal credits](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HQl9kd2R1RU43LTNPN1lYaXd3alV4YU1YVHVSNTNPbzNHbG1CUG9vd2tLS0I4bnljUmxCVDZhaVlMMy1mX2dTLVcwQ0N4OW1CZjFDdy1INA?oc=5) — **The Korea Herald** · 12-18 12:00
 - [MS Re and Climeworks sign carbon credits agreement](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSjhFdGdaSVJfcVBBUDN2ZlotclFYejBTeDIxdWpWOUF0QWhnSHk3aXZfZFpWemJ4S21LOFVESjYwdGhaVUI1NjlIRGZzSk9jSmN3d3BUdUhua1NvcHNVV19CSnlmd3Mtc2FYLUJQOGVWWE1pVVBVSzhmRGNFbjBZdDRzTlU4UzB6X0hxOHRjcUlKSUk?oc=5) — **Insurance Day** · 12-18 00:29
+- [CNC clarifies voluntary carbon credit accounting in Luxembourg](https://news.google.com/rss/articles/CBMivgFBVV95cUxNeFJBMl9PdWRBWDN1MnJKQTZvdHJxbmpjS0NsQXBQTzFwUDR3dXViekJ4bXZEOG1WbE5wN0RyMURvUm12cE1Ma2lQaGtuM3JvZTdaVmNrYU04THpOME5ncDZ4QVRnMnFOdjhNRkNZVHJKRkNfVFRkRGR5MFBYZ3RkdE56RWliQ1hReWdCQXNEZHY3S1daSTkyOEpwLW93YjFsaVhfNWlwanotX3NNdnZGbmxLOWNKT01SNHQycUJn?oc=5) — **Deloitte** · 12-17 23:41
 - [Revolutionising carbon credit monitoring with CO2Sink](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2kzckNaMnA2dEc1NldBOGc2ZEtjU0tkWEJZa3RMSzcyekdSMlB4dkZPMzc0S2N4Q2NDV1BNNmRXM3VyZk9KRElwc1NadFpmMDlRNmhKU1BuT1JuYTREZzNqcnFFcjBKQ1dlQ2hsZnNEMktwUlBCTHBlRTh6X2x5dnA5SDMzdnpoS1RTUFdYS3VIWEN0SGdPLUo3TWNsTGlXbHdsZlA1RHM?oc=5) — **NTT Data** · 12-17 17:50
 
 ---
@@ -303,6 +310,7 @@ modified: 2026-12-19T09:16+09:00
 
 ### 국내 · 12건
 
+- [메이덴샤, 영국 BRUSH 그룹과 'SF6 프리' 진공차단기 판매대리점 계약 체결…유럽 전력망 탈탄소 공략](https://news.google.com/rss/articles/CBMiaEFVX3lxTE15eTlmSUlsM0EtU3JBRldGaFV5RUhmTElyV0J3Q0tkOURMMTFkR0F0cVcweG5oQW45c01zYWQ4RjUweXhFM1FEOTh4bjZNN3R6ZnNSMGxQUFVJTTVDeXhEWmxlSExJaVAt?oc=5) — **www.2news.co.kr** · 12-19 09:24
 - [‘RE100 도시’ 꿈꾸는 부산…발전소보다 전력망 확충이 먼저\[부산톡톡...](https://www.sedaily.com/article/20128458?ref=naver) — **서울경제** · 12-19 09:01
   - 나를 전력망(계통)부터 뚫어야 한다는 진단이 나왔다. 역내 발전만으로는 산업 수요를 감당하기 어려운... 분산형 전력망, 산업단지, 주거지를 묶어 ‘지산지소(지역 생산·지역 소비)’를 구현하는 모델…
 - [텍사스, 비트코인(BTC) 채굴·AI 데이터센터에 월별 전력망 요금…15년 최소납부 도입](https://www.jemin.com/news/articleView.html?idxno=853108) — **제민일보** · 12-19 07:20
@@ -318,17 +326,15 @@ modified: 2026-12-19T09:16+09:00
 - [EVNHCMC 산하 붕따우 전력 회사, 푸미에서 꼰다오까지 전력망 현대화](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUm1fMmkyM00yQ1ZkYnFCbWtBUnFiZ3A4RFpGenc4M2hRVm5vQ09YdWVYd2Mtd2wyTnY3NmczSjVrbWVBb0lscVRUNk1hYnFnZVhxY2VfYWxjamtlVGFGTFJON1AtSzVYQXN0QmhfYWdrci10TkdxYTd3Y3BPZm9NQUNrSUtWcU5mZ3JRNnU3NXlhTXFZV1F2ZFhUa2Y4dklBZnFhZ1lXZXp3ZXl1MXg1VDhMNVdSUmlLcnVheUVJckZaSzdKaTBrVDRvREhqV1dnWmhhcmJ2UQ?oc=5) — **Laodong.vn** · 12-18 17:09
 - [AI 기반 지능형 전력망 구축을 위한 실시간 통합관제 체계 본격 가동](https://news.google.com/rss/articles/CBMie0FVX3lxTE1yUjVKbFpPOVZtRXZwWVFWSFE4LW5yM3Zaa01jT3pkdVFHQWdVLW5TRllFcWpSMklmd1NmTnJaQkxka2F4Q2VaWDZBb2t3ZEJXVktLSzNlSWh5VW5VLVNVYUNWMFE4RFRZUDZzVGp6SDNlZ1pSbld2UHh1dw?oc=5) — **서울Pn** · 12-18 16:35
 - [현대차그룹, 새만금 AI 밸리 전력망 구축에 3442억 투자](https://news.google.com/rss/articles/CBMicEFVX3lxTFBneEQ2S3IxLWFHV2h6RlFteWxRQ3BQeHBDbDMwZF9Cc2pKSGljMkRVbFA5RXUySTZMUE9yLVhpVUdhOU9HZkVsRDQwa0VCMUFTcTFSSjB4VHphb0JlQzU2NF9sWUlRVE5FVHl5MnRZXzY?oc=5) — **팩트인뉴스** · 12-18 15:54
-- ["지역 관통 송전선로 반대"…청주 옥산면 주민들 뭉쳤다](https://www.newsis.com/view/NISX20261218_0003915321) — **뉴시스** · 12-18 15:46
-  - 충북 청주시 흥덕구 옥산면이 국가기간전력망 송전선로 3개 노선의 통과 후보지에 포함되자 주민들이 공동 대응에 나섰다. 옥산면 15개 마을 주민들은 18일 옥산면 행정복지센터에서 '송전선로·전력사업…
 
 ---
 
 ## 메가특구특별법
 
-### 국내 · 1건
+### 국내 · 2건
 
-- [‘기간제 4년·주 52시간 예외’…노사정, 메가특구 노동특례 재논의](https://biz.heraldcorp.com/article/10974305?ref=naver) — **헤럴드경제** · 12-18 17:09
-  - 노사정이 18일 초광역권전략산업특구(메가특구)에 적용할 노동특례를 다시 논의했다. 특구 내 기업이 같은 근로자를 최대 4년까지 기간제로 고용할 수 있도록 할지, 일부 고소득 관리·전문직에 주 52시…
+- [‘기간제 4년·주 52시간 예외’…노사정, 메가특구 노동특례 재논의](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mOFJjN3UzMTNYMkNuX2NRQ1RvVXR5U1NoUmF6Qm9rZXM5TE92U19qbDlXX2ZWX0NLLUdzaWkzODVFeTZnamhja1o2QWZDNHpvMk5QMVJQc3NNZVlWOFB4Sg?oc=5) — **헤럴드경제 미주판** · 12-18 00:09
+  - 관련 보도 1건: [헤럴드경제](https://biz.heraldcorp.com/article/10974305?ref=naver)
 
 ---
 
@@ -395,9 +401,9 @@ modified: 2026-12-19T09:16+09:00
 - [100% Clean Renewable Energy Transition Can Prevent Climate Change and Create Jobs](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb2s1ejhDZ09hZnhtUU5WZC1HY25WMHhuckJvOC1WbEpPZUpvTm5DNkFkaUZMNzhWY0hHNjF4bms3YXRqWWd4Y1oyWFdDRlZGQ3llMDNBTjR4Rm95Y3Z5TUx2UnNqSDlzcUVGM0I5cEpJX1daa3VRREI1S1lTYUJvVWJfdU5aU3JoVVJaVw?oc=5) — **조선일보** · 12-19 00:51
 - [Clean Energy Transition LLP's Otis Worldwide Corp(OTIS) Holding History](https://news.google.com/rss/articles/CBMihgFBVV95cUxONTdMZ3JmMEFZSG5kcVF3NDhrR2pSdmttcTJyOU1POVgxajFoVlhHQlpRV01kMnBsYWdxZWRVdEhoZWxaVmYtdXF0b1haRWhkUUcyaXFNVm1PYlUzREFmWXE3ZlZ1SzB3YVprc3EtaEluNFRscms4NHZMaTdfZVE0S250RV84Zw?oc=5) — **GuruFocus** · 12-19 00:40
 - [First Nations-led energy transition in NSW](https://news.google.com/rss/articles/CBMiygFBVV95cUxORms5NG10WXZCYUtvSUJON3g0TlhuTUZXaWVwVXNrSnhmQ2R0Sm9XNnJjQUl5UVI1bDVQMnBIaHE3TXg3UGZGVk9NdV9zT09sa3dMN0gzWmR4UVpmeE5UWks1Q25VTWlWNFhSVVFYMHo0b2w5ekgwaWxvNHNEZnFXQy1lV3hhMzhVcWZmSmZSSkVQcDJnOXk1YzM1NjBhdUVfbmg0ZHJJdGQyeklianBsNjZrdUR0cU9rLVJKdG16UXVoUHpTN29rb1Fn?oc=5) — **UNSW Sydney** · 12-19 00:19
+- [Alantra Partners S A : Energy Transition fund Klima I announces successful exit from enmacc](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQWkJNaTg3SThpNndWNFZXanJad2JLNExhcnVJeVRHaklHR0tQTjd3SENmNlRwSkxPSzRaalNVWnBhaHdPNkhRWjlJWkFSUGZCU0NKcmdIVU1RbzJkVms2SVhkWVNDcHNoWUhKVjNpOU9LUGpxZ20tTG1RUVIxd1hSeWNlM2Q1a1JjS3ZRZFZkMENyNFFjOWJrWjVpTWJQWGRZWTRoTFl0bjNxOEZReXZ5VFRXdUpQMlJnTmdIUjNMNlVpMXA2ZVd1TjRVcnFtS1JwajRLcy1qbmE3bHIwbE4xWFNnNGRrQUVoV3I3ZzNZNWhIWGtYbmcyby1TRlpqRXFXTkdjb2tPRXBKWmNFSEhpREtsZG1ZU1lkYkVPdXU5QXhaaXFnTWdMeXc4R25KSTlCYVRZQVZyTzQ2cmwxa3h6UXJMQ3c5TE5sUUtNVi01R3RUZw?oc=5) — **www.marketscreener.com** · 12-18 22:42
 - [What Does the November 2026 ASX Data Show About Betashares Energy Transition Metals ETF (ASX:XMET)?](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY3lYMW94UjVXSFRuWkQtWXl0QTZucHpSNHBpVmVKSDhUZHdSWHMxcU9jNWxzay15MXZWNHNjQ3hHZXo4dmUzblk1b3NaczNUNVFSNlhlOW40SUZSUURPUXVGVlRaMlpFWVFFVzg4b0EwdlowQVZKQldqNUcwN2RsTWtCMUlldlJsYnRvdVM5T19kZFotTWxJUFBYQWNxUUo1eXpWeU9QN2pwa2wwYzhvQm1VSHZMZWM2R0k5OE0ybmRqXzh6OElvNkxjenVuaDZ0THVSYlRnQ2U?oc=5) — **Kalkine** · 12-18 21:59
 - [Artificial intelligence scaling competes with the clean energy transition for critical minerals](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5) — **Nature** · 12-18 21:41
-- [Pljevlja expects a World Bank grant for a just energy transition, an investment phase worth around 50 million](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTnhCY2NkM21WWUdZZTM4eVpJcU9iWnBVcGhmVlpWak04RV9WSHpIdWJpTlFoTEU2UHVMcmlxYVljV0k3Q0liVm5STWllQ1VUVnpXcWtSRnQwRW5zNDRBWHpOZXY2SFlEbnRibWhMVWhLZzRNbGFialZ1U0d0SFBXeV9VYUdBRXV4LS1UcXcyb24xdkdLQzI1dUVHR2ptVm12eG1WSENPekdXV19NdEtQUTZqV2R6WWZrVm8xYmFpRGRjTE9HMDRrVU5yZXNNNE9MVFR0SjRaVWFKZUJicG1PN0dTVVRRd2tUWDdRR1lVbGU4V1nSAeIBQVVfeXFMUG5hNlJ1X2FyY3QxUk5qT1lmZ2xtVmdGRjM0MkF3MDctVVBWb0JmVjBidjBkNm1xWWVKVk5yU05mQkp3RGhhNEJMX0c1OHlWeWdTUzd1U3FpSzJsN01pWXBZd0NYNTVlM2cxTTRHSDVxNW1kMV8tTUtQWFRXOXhKc1huZ182TkctQWNwd0FXYkJ6MkJXUS1RLVl3Y2hCa2tQazBDMldhbDIwbWFkei1OWjJEM0dNMkZtUjhPZjlqaTI0QU9nV1cxQlpCRVR6WkZRd0syNjlRYnNTVGFRN3AteWJiUQ?oc=5) — **vijesti.me** · 12-18 21:29
 
 ---
 
