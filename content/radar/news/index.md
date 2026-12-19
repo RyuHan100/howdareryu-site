@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-19
-modified: 2026-12-19T08:45+09:00
+modified: 2026-12-19T09:16+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-19 08:45 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-19 09:16 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-19|12-19 클리핑]] — 기사 **257건** (국내 171 · 해외 86)
+> [!example] [[radar/news/2026/12-19|12-19 클리핑]] — 기사 **260건** (국내 172 · 해외 88)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -67,7 +67,7 @@ modified: 2026-12-19T08:45+09:00
 
 ## 국제감축 / Article 6
 
-### 국내 · 7건
+### 국내 · 8건
 
 - [산림청, 베트남과 국외산림탄소축적증진(REDD+) 협력 강화](https://news.google.com/rss/articles/CBMie0FVX3lxTE4yMlZRd3ZtOUdNZnh0UGppZ01zeGd4VDBvWXhQSXVGOEpYUXZWbVdGWjJvRXFNNkx1eGxwaVNZLUV2SUc0dW11UXVtSVZjcnFkM0stWnVkS19NaTJHZHdOQUV6R3ZrLXRYeGx0SHQzX19Ndkk2bjkybU5RSQ?oc=5) — **서울Pn** · 12-18 22:02
 - [국제 산림탄소감축사업 제도 기반 마련](https://news.google.com/rss/articles/CBMia0FVX3lxTE0zVWR5dkNzWWtKYkNqNzkzMXB2c0RrQ1dpSlF4bGRQNUMxLUVPSXpmekNFVW1QSk05RG9mOVRaQjNfOG8wWnFWZ2tCYm9JNFFnZVNGVlhmTjh1Umd1dmRiVEFCeUt1S1NNT1JF?oc=5) — **농어업경제귀농신문** · 12-18 20:36
@@ -78,6 +78,7 @@ modified: 2026-12-19T08:45+09:00
 - [2023년 온실가스 국제감축 시범사업, 엔지니어링 수출경쟁력강화 지원사업 통합 공고 실시](https://news.google.com/rss/articles/CBMie0FVX3lxTE4waHJjUlhubV9YVVZZVy1YczBEU0F1VVNOTXlIa3JxTzBoVjJjeXptcndiZlRYYW90MGlMSzFjNVhDT1RrRUJ5cXFfaGoyOWFrM1VlNDlUblVuS1hWTmlkLUs0MlprejNtV2V0c1JlQjRlMnJ4b3lVN1ZnZw?oc=5) — **서울Pn** · 12-18 16:47
 - [고려아연, 페루 SIMSA와 아연정광 10년 공급계약 갱신…핵심광물 공급망...](https://www.ziksir.com/news/articleView.html?idxno=157574) — **직썰** · 12-18 14:32
   - 온실가스 국제감축사업 이행 세부절차규칙 MOU 체결을 지켜보고 있다. \[연합뉴스\] 최 회장은 이번 페루 방문 기간 현지 에너지광업부 장관과 만나 핵심광물 협력 확대 방안도 논의했다. 앞서 지난 14…
+- [온실가스 국제감축사업 교육으로 해외진출 지원](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoRkFUTXNaSjBheUhGWUU1bkxYaHY5dnlLcEt4YllDOFVLcy0xOTlmZHcwOVk3RThFNnhaMFB5ZTVrck1SbnNhd3pBMG1DXzZQUXZVUm5pa2dMR2JtRXRTbWlxRHZ2VmpmcWpVemJ3WW5HNURtZFlMVUlYQQ?oc=5) — **서울Pn** · 12-18 10:22
 - [환경부-산업계 국제감축 목표 달성을 위해 힘모은다](https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUVnZ0tfY3YyLWNVMFVaOWJDVlhXNDRxR3JoOVcyUVJkQ1psOWg4dkZuUDlmV1huYmtLcHgwZi1nWTF0UU5pVDkzV2Y2ZVRCME9rNjFaUkk3Ym53V0RTZDVfdzZtVmd1VzZ1UFRwcU5CT09KWmJ6TG9ZbzB1aERiemthUHg?oc=5) — **서울Pn** · 12-18 10:16 · NDC
 
 ---
@@ -119,6 +120,8 @@ modified: 2026-12-19T08:45+09:00
 - [강남구, 구청·강남역에 '기후위기시계' 설치…탄소중립 실천 독려](https://www.job-post.co.kr/news/articleView.html?idxno=246369) — **잡포스트** · 12-18 13:14
   - 탄소예산은 지구온난화 제한 목표를 달성하기 위해 추가로 배출할 수 있다고 추정되는 이산화탄소의 양을... 이를 통해 온실가스 감축의 필요성과 기후위기 대응의 중요성을 직관적으로 전달한다. 구청 제1…
   - 관련 보도 1건: [헤럴드경제](https://biz.heraldcorp.com/article/10974452?ref=naver)
+- [\[기후·멸종 콕콕\] "정부, 개발 폭주 멈추고 정책 기준 바꿔야"](https://www.newspenguin.com/news/articleView.html?idxno=22603) — **뉴스펭귄** · 12-19 09:00
+  - "국내 주요 데이터센터 운영 기업 5곳의 온실가스 배출량과 에너지 사용량이 1년 새 4분의 1가량 늘었지만... "2040 탈석탄은 2035 NDC 수립 과정에서 53% 감축 목표 달성만을 전제로…
 - [\[KIST, 기후를 읽다②\] 30년 뒤 더 값질 '홍릉 숲의 기록'](https://www.sisaweek.com/news/articleView.html?idxno=239627) — **시사위크** · 12-18 16:52
   - 국내 역시 국가 온실가스 감축목표(NDC)를 달성하는 데 산림을 활용하고 있다. 산림청이 2024년 발표한 산림부문 추진전략에는 국내외 산림의 경영·조성과 국산목재 이용 등을 통해 2030년 국가…
 - [강남구, 강남구청·강남역에 '기후위기시계' 2대 설치… 생활 속 탄소중...](https://www.fntoday.co.kr/news/articleView.html?idxno=409091) — **파이낸스투데이** · 12-18 14:58
@@ -136,7 +139,6 @@ modified: 2026-12-19T08:45+09:00
 - [SK하이닉스, 정부와 기후테크 육성 … 탄소감축 성과 선구매 추진](http://www.worktoday.co.kr/news/articleView.html?idxno=94047) — **워크투데이** · 12-18 12:42 · 자발적 탄소시장 / VCM
   - 조용범 기획예산처 차관은 "국가 온실가스 감축목표(NDC)를 달성하려면 대기 중 탄소를 제거하는 기술을 적극적으로 육성해야 한다"며 "국내 기업이 독자적인 기술을 확보하고 새롭게 형성되는 탄소제거권…
 - [기후변화대사, 유엔 사무총장 기후행동특보 면담(8.27.)](https://news.google.com/rss/articles/CBMie0FVX3lxTE94dHpYMExoN3E4LXhJbkJybzZJTjRyOEZTV2pTcDFPbEthemhoSnl1MWpiWDRjWGtMYjBhV2Q0OG9xb0pYTlZOaDZETWxybUNqeVNJQzJjYk0tcmhIMmh4MFFBd1ZmN1owazBQQU9NSnVnQ2QyaURkMjM0VQ?oc=5) — **서울Pn** · 12-18 10:31
-- [환경부 차관, 유엔사무총장 기후특보와 기후위기 해법 모색](https://news.google.com/rss/articles/CBMie0FVX3lxTE9oTnJpUF9HOVNyLUtYYk00NEZPYmJRTUtNV0pISzlJaU5xMThKYlo0NGY0aEo3RlU2QUYxc0swS0p3OEpSVWhETzViOGtTSC1nSklQTzlwU09ZWkJsdDM0T3BxZGdNNVpfaFhpMlc3VFpSYjdFNWZDakNVZw?oc=5) — **서울Pn** · 12-18 09:00
 
 ### 해외 · 11건
 
@@ -208,12 +210,13 @@ modified: 2026-12-19T08:45+09:00
 - [SK하이닉스, 기획예산처와 '기후테크' 기업 키운다…초기 시장 확보 지...](https://www.it-b.co.kr/news/articleView.html?idxno=91197) — **아이티비즈** · 12-18 14:20
   - 양측은 유망 기후테크 기업의 혁신기술 발굴·성장 지원, EPC 등 미래 감축성과 기반 선구매 모델 확산, 탄소크레딧의 신뢰성 확보를 위한 검증 체계 활용, AI를 활용한 탄소감축·제거 기술 개발·확…
 
-### 해외 · 10건
+### 해외 · 11건
 
+- [Connected vehicle data could turn fleet emissions reductions into carbon credits](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTRPclBpa0JWeExBRlp5TlRaTTJhS0libXp5T1BBZEJ5ZzZtYl9wTjZzRVVFSTdBclBHVURwUGdvZ2dwT0pmVDN0YTZLRWNIcjFEUjI0Nk5oRmlqRWFHMWpCUlZLd3pqQUx5b0M4bV9NTEpKVVQzTUVMeDYtQ09zajZCWHc5TFVCR1lJRDZZbGJVcldscmhpMXpiWUMxOEhVN19Jd3FsQ3Z6YkJNZmk0VUlGWnYzQjBFeFo1bU8wbFF6RmN4R1A1MnIteGZiSUVFS2xPMGxRUzNvLVVpYW9iZUZlRDJEc1FDcFdv0gHwAUFVX3lxTE5FNUhJallCNU1wYnY3amRGZFJMY1pMejRtTFhpNTZqaW03aDdhZVVTUF8yaWVpNjhOVTMtbWRJaHM3WXpiWVVuVFBndVFxdFVfV2oyVnExLTVRdFktOGJTd2Z5Z3ZBOHQ1VjBIeGV5YVpoQ0dCN2NpZEczUUVZUFdOWTYtQjZHanF3NHlzUXoya0VyYkppQ3E2QlBQZTZwRzZmUXBGMlRDeUtTMmNvRDJEenYtLUJDVkE4OWczN1NSVlFpQ2lvUGhlYkI0ejlmVVdOSGpzNjFLQWc2bVpqekNzYzhpVzNIMHhVcEswTEdjMQ?oc=5) — **The Manila Times** · 12-19 01:56
+  - 관련 보도 1건: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSzVIZ2U2bUJLVE5NYUYyNGRwYUpyWWlSVUExSFF6N2RnQVNTTDRnLS1FY3NQWXR3VW52VTNDN2p0QzY3cC1hZF9QbGtBeDUyTGV1LXZrZ256TGlvaUFsTGpHZ1BrZHV5dm1nb1lxeFpocUtWeTVCR1g0V2dfQ3dUclc4MDFxbTdFVVMxakl5eU1RVkxVMHlmM1g2bkpvNnI0em1qZVVacmdoSTVpZXFBb2xIRWxyczQ?oc=5)
 - [SK hynix, Ministry of Planning and Budget Sign MOU to Foster Carbon Removal Industry](https://news.google.com/rss/articles/CBMieEFVX3lxTE1uaDJnZU43UlpPWndLMkxLQ3gxbUx6WFhkUzVVdzEwZ054bnJJRzhBVG9pTnNrWEEyNGszRmpJZm9sbS1YLXc4VWp3aG1TN0FndzF3QS0xU2hIaTAzZWgySlZQNHJma3puOTdDRERqTV9QWG4zZTBNTw?oc=5) — **아시아경제** · 12-18 12:00
   - 관련 보도 1건: [뉴스웍스](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkQW5CR1MwbWM4Yl9NdnZlOUY0cHZrNnN3YWJRZjVMVEYwVUJPSTdrUWtJUDN4bUZVSmRYa3EwbFlld1p1TWY5VzhHUFZnWENzSTNNUnhNTlVINU1tVzRrSTZOWE44RXFYOEw4OA?oc=5)
 - [Carbon credits could help pay for wildfire prevention, study suggests](https://news.google.com/rss/articles/CBMingFBVV95cUxQMGowem9iaFc3M0RqM1VqRDNGdDZYSE83Qk0tTU5WT09iSHRsLUZYN2Z0eGdELVloQVpfMm5kbGNBNGtrbk5OZEdJbEZ6MDYyYlJxR0c2dzh5dHhNa3BUTkl6N0tfTV9jVFE1STVMX0sycnJhTWx6OHNkenYzbkllQkdZZVEwQzVuY3hxS1JYMTlCMUZPd05YUEpqejZ3QQ?oc=5) — **UBC News** · 12-19 03:21
-- [Connected vehicle data could turn fleet emissions reductions into carbon credits](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTRPclBpa0JWeExBRlp5TlRaTTJhS0libXp5T1BBZEJ5ZzZtYl9wTjZzRVVFSTdBclBHVURwUGdvZ2dwT0pmVDN0YTZLRWNIcjFEUjI0Nk5oRmlqRWFHMWpCUlZLd3pqQUx5b0M4bV9NTEpKVVQzTUVMeDYtQ09zajZCWHc5TFVCR1lJRDZZbGJVcldscmhpMXpiWUMxOEhVN19Jd3FsQ3Z6YkJNZmk0VUlGWnYzQjBFeFo1bU8wbFF6RmN4R1A1MnIteGZiSUVFS2xPMGxRUzNvLVVpYW9iZUZlRDJEc1FDcFdv0gHwAUFVX3lxTE5FNUhJallCNU1wYnY3amRGZFJMY1pMejRtTFhpNTZqaW03aDdhZVVTUF8yaWVpNjhOVTMtbWRJaHM3WXpiWVVuVFBndVFxdFVfV2oyVnExLTVRdFktOGJTd2Z5Z3ZBOHQ1VjBIeGV5YVpoQ0dCN2NpZEczUUVZUFdOWTYtQjZHanF3NHlzUXoya0VyYkppQ3E2QlBQZTZwRzZmUXBGMlRDeUtTMmNvRDJEenYtLUJDVkE4OWczN1NSVlFpQ2lvUGhlYkI0ejlmVVdOSGpzNjFLQWc2bVpqekNzYzhpVzNIMHhVcEswTEdjMQ?oc=5) — **The Manila Times** · 12-19 01:56
 - [SK hynix, Budget Ministry Back Carbon Removal Industry, Expand Environmental Performance Credits](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aUmJHUUdJLWxoekxTaE1VYWlzTy12emtEcDNDVUpiUG5sSUx1bjRadkF1bURTcEl3TFRYaHA5aVdwTUxzVXY3aVd5aG9JNkUwekI2YWhXLS0?oc=5) — **파이낸셜뉴스** · 12-18 14:14
 - [Investing in forests without betting on carbon](https://news.google.com/rss/articles/CBMifEFVX3lxTE5XcTZsZ0JGZmlib1U3ZHJCTXZXZ3pVYWEyVmRkVGxvOEJfTS1nVUdqeHAxVU5Yc1Z0NzdvSHlPWTlNaGwtc0dWTElYa0d5NFY2eUVUaVRzbFVMZ3dBQXE0SFptSXJoR2J5aGozQWxadXBHd2NSWm1Ka2w4ZWY?oc=5) — **Paperjam.lu** · 12-18 14:05
 - [Carbon Economy and the Future of Indian Business](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYXkxeVhyQTBqNExWWFBJbmxnSVRqNUN3X05HdlZfQ25UcmpTUk9kV1FLcm9QUzFGOUJqQ0Y4cUd3YjhlU0EwSnFEb2I0X1JTUi1Za1IzcTA0eGpQOFlUdGUtTklnaEt3Tl94N3JxUmN0Um15LUFxX2NidXFvV3U1dWlndnZsc1NwZ3FlRUk0UjhuSV9YREtZSTlZckF6MUEyMkpZYXFDWFhDZFJEYzJxV1F5akNXS3FYMERCekNjQmx0eGR3NUd1Q0Q0dk5PWldWVGhINA?oc=5) — **Business News This Week** · 12-18 14:01
@@ -300,6 +303,8 @@ modified: 2026-12-19T08:45+09:00
 
 ### 국내 · 12건
 
+- [‘RE100 도시’ 꿈꾸는 부산…발전소보다 전력망 확충이 먼저\[부산톡톡...](https://www.sedaily.com/article/20128458?ref=naver) — **서울경제** · 12-19 09:01
+  - 나를 전력망(계통)부터 뚫어야 한다는 진단이 나왔다. 역내 발전만으로는 산업 수요를 감당하기 어려운... 분산형 전력망, 산업단지, 주거지를 묶어 ‘지산지소(지역 생산·지역 소비)’를 구현하는 모델…
 - [텍사스, 비트코인(BTC) 채굴·AI 데이터센터에 월별 전력망 요금…15년 최소납부 도입](https://www.jemin.com/news/articleView.html?idxno=853108) — **제민일보** · 12-19 07:20
   - 채굴업체들이 전력망이 붐빌 때 가동을 멈춰 아끼던 비용 여지가 줄어들 전망이다. 19일(한국시간)... 위원회는 전력을 잠시 줄일 수 있는 기업도 전력망 확충 비용을 나눠 부담해야 한다고 설명했다.…
 - [\[단독\] LS전선 7000억 美 뉴욕 전력망 사업, 수질 인증 재획득… 착공 탄력](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQ05YQmduVE1YLVNFMjRqY1Y0bnpxRGtkSE9aU1hqWjVKS01KbFlzam1mSThEZmFSY0xHdnVITVQ0RkQzdXdPeDM2Q0diUm5KN0tSZ28wVVZfUHVEUHJ5ajVOdFVkMDJP0gFsQVVfeXFMUHBRLXpidGFOdF9RaGpfQU5LLTVCTGVITFFSWnhQNnlfelhCMlNNbG56dEZwODh2SlMzVmNtY0RtU0VTNjRwSmd3MUh6QnRVenpPRVpKVGExdm9TN1VwQ24xeFhfeGkyc3RYbU1T?oc=5) — **뉴스W** · 12-19 00:19
@@ -315,7 +320,6 @@ modified: 2026-12-19T08:45+09:00
 - [현대차그룹, 새만금 AI 밸리 전력망 구축에 3442억 투자](https://news.google.com/rss/articles/CBMicEFVX3lxTFBneEQ2S3IxLWFHV2h6RlFteWxRQ3BQeHBDbDMwZF9Cc2pKSGljMkRVbFA5RXUySTZMUE9yLVhpVUdhOU9HZkVsRDQwa0VCMUFTcTFSSjB4VHphb0JlQzU2NF9sWUlRVE5FVHl5MnRZXzY?oc=5) — **팩트인뉴스** · 12-18 15:54
 - ["지역 관통 송전선로 반대"…청주 옥산면 주민들 뭉쳤다](https://www.newsis.com/view/NISX20261218_0003915321) — **뉴시스** · 12-18 15:46
   - 충북 청주시 흥덕구 옥산면이 국가기간전력망 송전선로 3개 노선의 통과 후보지에 포함되자 주민들이 공동 대응에 나섰다. 옥산면 15개 마을 주민들은 18일 옥산면 행정복지센터에서 '송전선로·전력사업…
-- [조호르 데이터센터 급증, 전력망 용량에 부담 가중](https://news.google.com/rss/articles/CBMizwJBVV95cUxPYm1wNFBWYVVNc19BcEFUVzR5Ulp2TGxWMGN4bnVaaXNkM1EwTXdKWWRGclZvUFNLNUNxcnRvallBVEtXVlJFS2Z0TjQ2Yml3XzVNWExTMzl6UTFyN2pOUVkxekFjRU1CdzdSbFVOU1k3em9CN3Rsc0xDTlQtN2JlVGlmTlNlckd3UUYzRWs5UnVtV0ZQTmNfN2d3TWpJNVRLbEkweUxUNmNNajhrdmNXNGREc0xOZ3Uxbmc4YTFFVWw0SlV1b20xQWRwV0xCUkF0cDIyS3ZQbHRXLUdGM1J3d09odzJWSkJzQlBYdzVONFJyd0tSSTRMbXRvVm5iT1l0Y01MTnl0a3ZsNmQzcXRkYUJ0YWFsSzdyV25kcFc1djU5bjVLWU55S3NxM1g1eExmRzRrSkJWaDJqWmprck9tY1RzUW10ZUhzTXQwNFp1RQ?oc=5) — **IDNFinancials** · 12-18 15:20
 
 ---
 
@@ -332,6 +336,8 @@ modified: 2026-12-19T08:45+09:00
 
 ### 국내 · 12건
 
+- [한국 석탄 수입 확대 '세계 1위'...소비 증가율은 인도보다 높아](https://www.newspenguin.com/news/articleView.html?idxno=22604) — **뉴스펭귄** · 12-19 09:00
+  - 플랜1.5는 16일 2040년 탈석탄은 2035 국가온실가스감축목표(NDC) 범위(53\~61%) 가운데 하한인 53% 감축만을 전제로 세운 계획이라며, 61%를 달성하려면 탈석탄 시점을 2035년으…
 - [中 태양광 수입 사상 최대 전망… 탈석탄 과실 독식하나](https://www.chosun.com/economy/industry-company/2026/12/19/AGRRDVCYKNFQNGWZ6SR4CPDLSE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news) — **조선일보** · 12-19 07:54
   - 정부는 2040년 석탄발전 종료를 선언하는 등 탈석탄과 재생에너지 확대를 내걸고, 내년부터 대대적인 태양광 보급 확대에 나설 계획이다. 다만 저가 중국산으로 국내 태양광 생산 기반이 무너진 상태라,…
 - ['탈석탄' 가속 vs AI·반도체 전력 폭증…한국의 딜레마](https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSjRNalFuUWVLMll1NWNLYzBXSmo1Nk5VTm1JWkFpSVJYZ0syZXQ3eE5DQ0phcUVuQ0FxVks1TkgwMlJnZWhZWmJrYUd2Tll0eklVRjREZ3B5ZUZFWXFudVVtM3R4MFhiS2c?oc=5) — **www.cn-insight.kr** · 12-19 05:37
@@ -348,7 +354,6 @@ modified: 2026-12-19T08:45+09:00
 - [탈석탄의 신뢰는 대체전원과 전환비용의 공개에 달렸다](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKcXJaMjl2emVzUzFTZ0gwMVlSQ2Q1Z0p1YkpSMjdFRGpXbW4wSWVhSzJmMmpEaHhVS0l3LVlUVE01c0l6MzFzRUZXdWY3cmhkRmdyWF9SWUkyTHJydERJN25lS0o5dG5f?oc=5) — **창업일보** · 12-18 09:03
 - [내년 석탄발전 7기 문 닫는다…‘정의로운전환 특구’ 첫 신청](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrT0Z5aWF2ZmVtV0xUTVBSNEFpaWFaY09FQUE3Tm91V3VHWHhhbjhRb2hGTFZyZ3k4MUZ1bHZYXzlBOU9XOXdHWlJvM2Q1LVF6MUpZbThRXzNiY19SaWJJOF8xZzg0NEXSAWdBVV95cUxQa09GeWlhdmZlbVdMVE1QUjRBaWlhWmNPRUFBN05vdVd1R1h4YW44UW9oRkxWcmd5ODFGdWx2WF85QTlPVzl3R1pSbzNkNS1RejFKWW04UV8zYmNfUmliSThfMWc4NDRF?oc=5) — **국민기자뉴스** · 12-18 04:12
 - [\[사설\]석탄발전 폐지 시한 못 박기 전에 대체전원·재원 대책부터 내놔야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBQV0NvVzFIb2w0OWk1MkdDeXJPeEw4UTVraS1kQjczbVJKaDdJRHZzUkRuMXpyeUVTbzUwZ2Y1dzVWdTdzSmdCYzMxcnd6TTZBZi1mMnMyYXBaTTJyM0FkVzJTanlfVzdkeDFr?oc=5) — **뉴스피릿** · 12-17 17:01
-- [김성환 기후부 장관, 석탄발전 60기 2040년 폐지](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LNmcxYXNBelo1RHBJQU56dkpjRExKMG82VU5IazJ1WHB5NTRySFI5Mi0zTmJzczlIM1hVQ1dkVngtOEdUcnVqZzllYXZFVzhrU0VsYkY1Ynp1c0hDX0ItOVVxVVh3RUHSAWtBVV95cUxPaldUM2duVl9YU1BBbzRjWXVhTXpqdnRQeGl6UHVKX2pfMm5ENXk2d05zX2g0M04yZmVlZmdFcGdlUThMWmF4RWpiSTFPUW5JcGtLUEdjdS10WjRSeEEzNnJBUnhPWGo3SG9CZw?oc=5) — **CEO저널** · 12-17 16:30
 
 ---
 
@@ -382,7 +387,9 @@ modified: 2026-12-19T08:45+09:00
 ### 해외 · 12건
 
 - [COP31 leaves the world asking: Who will finance the energy transition?](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNEdJOENZemhWdVFoaEgxRTYya1lHSXpjUklQQzdOZWV3SlVhSXEyMmp6TkRHRHg2VDI3Z3Z1YXo3dUdUUEtxTjY2T0NON0loT0FGdVlJcW8yejJkaXllNjB4aExpZHJxME9sbjFQa0FTYURoQ09neUlEN2lmV2ozZFl4bFJZUUZoY2Q2VGlsUEFzLTBZeDNfcTRySE1tNk52YXV3QTdB?oc=5) — **The Business Times** · 12-19 08:00
+- [Energy Transition Minerals stock advances Penouta restart study](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3NObS11b2dYa0FvRG84UHBqQUd5NXZGX0dqVHBJdzZRdF81bnZCU2d1akUtRGN0eS1GUGROS0d2aHhET3dXdzRZa3FBRlJLYzFpaEVsMGZXcS1zYUxILXk5WXc2NHhIS1JXcUJreUhVNVZSTUxPS2Z2SDM4UHF6SE95OS1BMGsxUkJQbE41TlM5LXFMRDZxbzMyRzB3OFZPTjZBUnF3aG51Mm1PMHdpZEt3c0lUbWszTEZzWE5WV0hTb2o3?oc=5) — **AD HOC NEWS** · 12-19 04:25
 - [Powering India’s energy transition: Balancing reliability, affordability and sustainability](https://news.google.com/rss/articles/CBMi6AFBVV95cUxONnl2RGNPeGNkb1QwalNpRjlTbW02VEY5c2ZCS1IxdWJ2UkdqSGZmSHR5RDNFOFA3M2ZhUkpOUWNvc2VWbWc4N3M5azJackRFbC1LMVJRUld6bm1oTHgzNHJSOG1admQwY3l5Q1Y5UHAtQW1fOVViazRsS25Vc1JnWkt0VzNaTGNUNUFBbFUzR2JOWUxuZWwwQ2hsQlBTTXYwdnp6a3JEcm1iWW9La2lQYXhKMi0weXFhS1FjSUVRb3VJZG11VmlJV2JMTnRUeDlPOE5NWkVybUN2UHpDXy1QNWJ2UG1QVGdz0gHuAUFVX3lxTE9NcHdPM1l5UlN0ZUowMERRaWxBNXMwOUk4elM3Q095Qm8tMHFqYWp5NE9JbHAyVEJDUHE3MG54X2lSbWpRdVA4elRFYXRleVVnSExFV2ZoNkQwRlJ0ZExpMjc3YVNTcG55WEdXYlFydW93N1BSdWd4a2tpMi1qU0E3WVRWT0RBVWJtb1hUQUNZSlFhREhTZnVsVkRwNWhCRDdqeV9tSmZNS2hNQnc1Ymlxc3I3TkVBX3hISFl6ZjVfU1VVdm5ndUxDekdpVDllcEV6U3RPTjRJdl9VMHlSSlFWY2pqaDVLWFZtZXpyUVE?oc=5) — **ET EnergyWorld** · 12-19 03:09
+- [Lagalla: "Private investments fundamental for energy transition"](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUlBOGpEZW00TGJlM1hqbGRjZGwySVZyV1dJb28xR2NJWTE5cXBMY1FSZVRqT1l6aXloVWJpZ2dWMlVWLXotZUREWlBSNGFvUlJwUnZmVFhrTWxFYndDdXpVdkRPMGlJNHlvX1hFNlpjdmlyTC0zSkZSRGd5Z0E4bnd5UHAtR0xQUmRz?oc=5) — **jiji press** · 12-19 02:55
 - [Businesses learn about renewable energy. New tools for the transition](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSm91b1E4enRlSkRncmRFZFBwTDdrZW56VXNZN19CdWlUQWNwdkpVeU9mN1FzYl9zUnNsQUcxY1g4Z0w3aTN6T09pQUdiN0pxcEQ3ZWhOTFJSZEtqclI3VTRfTS0xOEhiU2s4eTItNU5DNUwzWGZrU09JWHpqcGhYeDZMOFNUMGtmVjltSnpLNHhuajVfOVFWbTVfajZBaXR0M2c?oc=5) — **Il Sole 24 ORE** · 12-19 01:25
 - [World Bank, U.S. DFC to back just transition, energy investments in Montenegro](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ283UkV4dVhONExNWE1YNFhZam02UXl6OHgtclJMRzNLRTVWYlpEcE8xMGlwR05TbW5odEVPb0x4S1ppTXQxcTlGQndpa3dpWlBEcUM1LUVoV3Z2a1lydWJFY0xBczM1Q2VSc1B3a21xM1UzM1pCWDQ0RkhHWFVRMlcxa3pFRW4zWDlhMEFRVHhRaEpQaXdvczRyZ2tvdGtfNTdXUklneDJCWm1wbVpR?oc=5) — **Balkan Green Energy News** · 12-19 01:02
 - [100% Clean Renewable Energy Transition Can Prevent Climate Change and Create Jobs](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb2s1ejhDZ09hZnhtUU5WZC1HY25WMHhuckJvOC1WbEpPZUpvTm5DNkFkaUZMNzhWY0hHNjF4bms3YXRqWWd4Y1oyWFdDRlZGQ3llMDNBTjR4Rm95Y3Z5TUx2UnNqSDlzcUVGM0I5cEpJX1daa3VRREI1S1lTYUJvVWJfdU5aU3JoVVJaVw?oc=5) — **조선일보** · 12-19 00:51
@@ -391,8 +398,6 @@ modified: 2026-12-19T08:45+09:00
 - [What Does the November 2026 ASX Data Show About Betashares Energy Transition Metals ETF (ASX:XMET)?](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY3lYMW94UjVXSFRuWkQtWXl0QTZucHpSNHBpVmVKSDhUZHdSWHMxcU9jNWxzay15MXZWNHNjQ3hHZXo4dmUzblk1b3NaczNUNVFSNlhlOW40SUZSUURPUXVGVlRaMlpFWVFFVzg4b0EwdlowQVZKQldqNUcwN2RsTWtCMUlldlJsYnRvdVM5T19kZFotTWxJUFBYQWNxUUo1eXpWeU9QN2pwa2wwYzhvQm1VSHZMZWM2R0k5OE0ybmRqXzh6OElvNkxjenVuaDZ0THVSYlRnQ2U?oc=5) — **Kalkine** · 12-18 21:59
 - [Artificial intelligence scaling competes with the clean energy transition for critical minerals](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5) — **Nature** · 12-18 21:41
 - [Pljevlja expects a World Bank grant for a just energy transition, an investment phase worth around 50 million](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTnhCY2NkM21WWUdZZTM4eVpJcU9iWnBVcGhmVlpWak04RV9WSHpIdWJpTlFoTEU2UHVMcmlxYVljV0k3Q0liVm5STWllQ1VUVnpXcWtSRnQwRW5zNDRBWHpOZXY2SFlEbnRibWhMVWhLZzRNbGFialZ1U0d0SFBXeV9VYUdBRXV4LS1UcXcyb24xdkdLQzI1dUVHR2ptVm12eG1WSENPekdXV19NdEtQUTZqV2R6WWZrVm8xYmFpRGRjTE9HMDRrVU5yZXNNNE9MVFR0SjRaVWFKZUJicG1PN0dTVVRRd2tUWDdRR1lVbGU4V1nSAeIBQVVfeXFMUG5hNlJ1X2FyY3QxUk5qT1lmZ2xtVmdGRjM0MkF3MDctVVBWb0JmVjBidjBkNm1xWWVKVk5yU05mQkp3RGhhNEJMX0c1OHlWeWdTUzd1U3FpSzJsN01pWXBZd0NYNTVlM2cxTTRHSDVxNW1kMV8tTUtQWFRXOXhKc1huZ182TkctQWNwd0FXYkJ6MkJXUS1RLVl3Y2hCa2tQazBDMldhbDIwbWFkei1OWjJEM0dNMkZtUjhPZjlqaTI0QU9nV1cxQlpCRVR6WkZRd0syNjlRYnNTVGFRN3AteWJiUQ?oc=5) — **vijesti.me** · 12-18 21:29
-- [Luceco’s Energy Transition Bet — Can EV Charging Unlock Its Next Growth Phase?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1VVckFabHZISml3RTAyRGhUUndKYWhzSUV3RlhkM1J2NDZZel85MW9YREM4TVRJbFh5akh3MnpsVml1TW5VSTZSdGotOFc2aGVqdEN4dTJPQmNGZ0ZOOVNRbjdZVlNlT19jWnE4dFY1akVMUUtJdjZFLXFOQWQyQUoyb0VCd25IU0IyNXMzR2RyVWNPaDR4cXhkWUJCWGJNNzBXQ19jYw?oc=5) — **kalkine.co.uk** · 12-18 20:43
-- [Just energy transition in RMG sector demanded](https://news.google.com/rss/articles/CBMidEFVX3lxTE5FQkw3UWVUbWRXYXBlVG5UZDl2QzBBcV9VTmVpdkNpOG5YT1p2VVNWNWlfSWN4RG5iSFQ2a004SmtXUWZqOVJ4d19waUpQV09RZ0dsenJpMi1ZeEF4NHY0SjhCRnJrakpNeU5pX3VybUcxbXVE?oc=5) — **New Age BD** · 12-18 20:41
 
 ---
 
@@ -402,10 +407,11 @@ modified: 2026-12-19T08:45+09:00
 
 - [지구온난화 물질(HFC) 규제 시행](https://news.google.com/rss/articles/CBMie0FVX3lxTE1zSklGWVZNY0M5TEhrRS12N2lnZzEwWU1oeXBIY213aGRLOXB0OVdoRDBycjIwTllUdnJrcHRnai1yV3hnY0RpVVI2TXZfZWh5UllWQlU2YVpEbVFqaklUb3F0aXFoU29LR3NmdGR5Y2NUMjQtUHFZQjhpUQ?oc=5) — **서울Pn** · 12-18 08:54
 
-### 해외 · 2건
+### 해외 · 3건
 
 - [UNEP OzonAction tackles illegal refrigerant trade at meeting in Türkiye](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXFYeE5aOHpreHgzeENsVndoYW11VG1SOUFfbV9sM3EycEt4N3RKRU9Cb2luNDF1MnhCRlZkM0wxRTMwN1R0enNwWmk1eU1XWnlMdzJIMkpaWUxnbldYR180VGpnV2NwUF9wbUZCa0FOUmQ5QUFwem1BN1FTYlZ6WDBMTDlPT3lfc0xhN21ZYng2aUliLUlaYWdWQ3VpSW1UTmo4?oc=5) — **Refindustry** · 12-19 07:32
 - [New York court upholds HFC phasedown regulations for HVACR equipment](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQWRyQW5waml4Tl8yenB2dTRlamRmZXBQMmdhX3ZvSEFWNzczcUR5UHE2Z0xmaGZCN0NLMVdaR0YtdUhsUkdVNXljLWtnaVRFcl9YcnE3LXFTZzBjT0dYejVISHpJOHNISzBLYlBhcERodVdnbDF3ZGlkVnhkSGVJTThPdGwyZERfOXBCbnZzUXRVOXUtWVNxYkRTX1pnN0E?oc=5) — **Refindustry** · 12-19 03:54
+- [Bangladesh targets 85 per cent HFC cut by 2045](https://news.google.com/rss/articles/CBMihgFBVV95cUxONmxESHdrRWVmWl9FM0JuVlRLVUJ3N3Y2OThRaVVkeUNVU2QxOXE4S3R1UmYxNHAtSk44QVRQYUp2YU1aTXg1SmFORi1ILUxsREdLeFBHdXVVdVBxQk1JYUw0UVV1U3haLXU5MXhUYzJoMmJJbmkydXpYNmd5enhsazFNUXk1QQ?oc=5) — **New Age BD** · 12-18 15:44
 
 ## 지난 클리핑
 
