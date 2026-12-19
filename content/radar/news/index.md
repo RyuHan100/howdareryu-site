@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-20
-modified: 2026-12-20T08:11+09:00
+modified: 2026-12-20T08:48+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-20 08:11 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-20 08:48 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-20|12-20 클리핑]] — 기사 **67건** (국내 33 · 해외 34)
+> [!example] [[radar/news/2026/12-20|12-20 클리핑]] — 기사 **70건** (국내 33 · 해외 37)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
@@ -175,8 +175,9 @@ modified: 2026-12-20T08:11+09:00
 - [전남광주통합특별시교육청, 기후·에너지 연계 생태전환교육 강화](https://www.joongangenews.com/news/articleView.html?idxno=572306) — **중앙이코노미뉴스** · 12-19 12:50
   - 학교와 지역사회를 중심으로 진행해 온 환경 탐구와 토론 활동을 전문기관의 체험교육과 연계해 학생들의 기후변화 및 에너지 전환에 대한 이해를 높이는 데 목적을 뒀다. 학생들은 첫날 전북 부안...
 
-### 해외 · 9건
+### 해외 · 12건
 
+- [«In Spain and Portugal, the energy transition is a clear catalyst for reindustrialization»](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWdjZBanEwb1BodEpvQXJmNWstek8yYkdZWUx1ajBQSjFvTWstcTBqQ2hfSW9iR3FlZjBHQkx6WFU5TTNmd1JZTHd1NFpac2Nqejk1M2pYbFk5eDhzRHc?oc=5) — **Ethic** · 12-20 08:23
 - [New Mexico is tapping into the clean energy beneath our feet. I joined XGS Energy in Socorro County, where drilling is underway to explore the potential for a 150-megawatt geothermal power plant that could create 3,000 construction jobs and up to 100 permanent jobs. Since I signed the Energy Transition Act in 2019, renewable energy has grown to account for more than half of New Mexico’s electricity generation. Geothermal represents another opportunity to diversify our energy portfolio while providing reliable, carbon-free power around the clock. With our abundant natural resources and skilled oil and gas workforce, New Mexico is uniquely positioned to help lead the next generation of American energy development.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcmRFQU9KMFUxZTFjRXhZbFJPZENWNFhlY3RQRXBVTUtycWV0OFk0dFVNOHk0bHpJTHJGMjVpU0kybTFqMmpBSm91TkJ6dnMxa0E4YnNnVjVGVkJDNE9lY1F4dTVCdzFJbTRBcGdfYnJxcmNJSzRVbS1ITVNzck5GdzBobndERjlFYzZ2NEcwVHl1eHM2ZHB0ZkhSenpzM0hWTmpMQnFRTDFTNGlCX0JKZUhyMV9XUXYz?oc=5) — **Facebook** · 12-20 07:02
 - [PLN seeks US\$188 billion to accelerate energy transition](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNnNfcy1mc2ltRGZOd2REWkZxQWNaZnRpU0VmZE41LTZuekxmMWF5cWRjM0pIakZMb0xQTHlHYUxwQWZ5aGEzNmVPYTViZjN3cS1MVHhmVDJNZ2l2YW9UaUppMG8tLUIyVW5pdU10bEJpMkdzNlNzUktlV1dpX1pmcUJ2SjItZzdFQlJCTlViX3dKejl6M3ItcNIBngFBVV95cUxQc3pqOUdhelZIWXhqTmFmZHpBM0UyV3dnUmVtUmhhaUg0dEE2T1FfLVAwVVduTVVzN1pNeTlHdW11ZFROcXkxeDZNV2w1QXFXYmk4NG1IdzBRclkyUmhLa2l4b3VwUWZyVzl3U0lfUlpsUlFadnhROEhaMFUwTXRhS2FyWGtyVzdEU0QzSHpnWFBka2lkYko2Vm5jRTNCUQ?oc=5) — **ANTARA News** · 12-20 01:41
 - [Energy transition puts climate cart before the economic horse](https://news.google.com/rss/articles/CBMikgFBVV95cUxPc2gzOTA5cjJlaVIxWTRlQnNyRnB3eTROUjVVZkNWZl9pOFh4OEpod1RBbXlkTFZaVmFRdnlzU243LVN5X01IcE5GM3pBb0ZpUHJSZmwtM0hZTHNaOUR1NmlaMk4xRUtfd3AyMFlrWG9xaktpTG1JSG1ITWdrSU9hUDREMWJYNkFsSlBTMEE2WF9vdw?oc=5) — **The Times** · 12-20 01:25
@@ -184,8 +185,10 @@ modified: 2026-12-20T08:11+09:00
 - [India’s Energy Transition Requires Stronger Thermal Flexibility And Domestic Manufacturing](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFViOUdpQklvakxaa0F1Z3plWkkxSl9taEhXc2dHWG5TLWNVQ1gwcEFzSkpMZEUtT1Z0cndSSE00NmpELW1meVBtVGs2V25zZkxpNUxmSUZyODF2X1dVWkl5MlpNV1JZdG91MC14Zm5Wb1lhX21IU1NnVEFhNXhxZmt5ak1xZGJncEwtRVFRX1gyZ0FDUU4yRDd6TjIyNDQ5aUp2ZnZJV1c4ZkN3a0pGSHV1ZWZ3Q0FENjZ0Y29fbEhJVTRYQ3FMVFlZT1ZsUjJHTUVz?oc=5) — **KNN India** · 12-19 19:05
 - [M11 Energy Transition Expands Biodiesel Production, Plans 100,000-Tonne SAF Plant by 2030](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMzJxV2Q5WFBxXzlsZzlrZko5VTYtbXpaV2EtSTAwOEo4T1J0bTJpRmNibFRQLUM2cWdUOWduUnhLMlFUU0VBb1RXakVqYVg5MEszeno5YzhOb0NtTGZXaUM3aDVJTnhSU3ktWUt0aWxnenFOSUhHVmZyVjJ0MmlNdG5iUVdGQzkxTkxwWmZZYm1sMER0YXZaZTN2LUVmcHBBRW5Rcm9OSUpKUTR2NkhyTjY0Zw?oc=5) — **Chemical Industry Digest** · 12-19 15:30
 - [The Long Shadow of Hormuz: Repricing the Energy Transition](https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEJEMXUyWjZORUJCUVladDQza1ZwaDhzaF8wU21hbVJIVnlObXlxODBqR01aYjRJYV9wTXNYc2pfU1N3R1FwMDFDZWZhdXN1b1ZRMjdCVGRHd2hRaU5JZHRWSjhzdFQ1WkZwZUdqMEFnbUg4SmV0cWJqcDZtM3lLdThrZnlJdXpvWGdaMkpWVnNkM0VvUGJr?oc=5) — **orfonline.org** · 12-19 15:14
+- [More Women, Skilled Workers Needed for Southeast Asia’s Energy Transition](https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2lEMEhUWkFHQXZlR3dKbmxocVNwaUd4YldQSUNKQWo0N1RwXzhmUTV2TV9fWXBKVFp5RjFNbFh3UUd0dFBHX05UQUdCbDZwY09IRVRHTVZoLTExbkdmeXhhaVdRUVBUVVlyUFVMR1pTRWJ6bE9EUVJoeGFGOUxhbkJqWUJubDZra08wMkUxbEE2WG0tRGxZaTlKc2d0dE1CbERDS2RhbXZQYXRvWGpzNVJKdEc?oc=5) — **Cambodianess** · 12-19 14:55
 - [Household energy use and costs in residential energy transition shaped by climate and electricity rates](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mZTkyMGw0YXBRRlAwZXBLZDZIcUZQM3JBYTMxOVNtdU9TQUdPU3N4YmlCY3plSzVLYXltTjhDTVlWMWJrZ1Joa0dvbFVmZEFVTzdHeDlIVVh1Q3FEdnNJ?oc=5) — **Nature** · 12-19 12:09
 - [Fiscal discrimination barrier to green energy transition: CPD](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYUFtTVM5TjFXY1FqNTI3Z3F3WUx5QlQxZzZtMjUyRW1XdjlfOFpLajl1cUsxZEZLQ3hMQzQyZmJMdzgzZDI0WkduLWVqY250Ui03LWQxamRPOWJfdVN3blRITXN2ejhPTFY5WEVQcjJNU0NXRURGYm1hczZ4eDRoTw?oc=5) — **New Age BD** · 12-19 03:00
+- [Energy crisis, green transition ignored](https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUjh4Q2YxMU1OQnlTbVl3a05VRXdZSXhYQXRfUTRuNmx1eGRLNndSaExfTExsbW1OcE9GNHZkd1FvTkdlQnlGT0VvSXA3eFVPOU1lX18zNXpmSnFqYTRUNU5pQ0NKZnhwU3JvVGdEaw?oc=5) — **New Age BD** · 12-19 03:00
 
 ---
 
