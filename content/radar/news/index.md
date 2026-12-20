@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-20
-modified: 2026-12-20T08:48+09:00
+modified: 2026-12-20T08:58+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-20 08:48 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-20 08:58 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-20|12-20 클리핑]] — 기사 **70건** (국내 33 · 해외 37)
+> [!example] [[radar/news/2026/12-20|12-20 클리핑]] — 기사 **72건** (국내 33 · 해외 39)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
@@ -52,9 +52,10 @@ modified: 2026-12-20T08:48+09:00
   - 포항시가 도심 녹지공간을 활용해 전국 지방자치단체 가운데 가장 많은 도시숲 분야 온실가스 배출권거래제 외부사업 승인을 확보했다. 기후에너지환경부 배출량 인증위원회 심의를 거친 이번 승인으로...
 - [(설명) 배출권거래제 4기 유상할당 비율은 결정된 바 없으며, 추후 공개 예정](https://news.google.com/rss/articles/CBMie0FVX3lxTE9rZkNXZGdRRjF0Z1R2emFvenV4bDcyMktqMURaN2F2SHFyRzBhdEFvQy1QbkRFYnhpZUlYaERPb3BOdzkxT3dzM1NyRXNILVhWbnctTWdsTHdYZ0U0dXdvcjBHSnlqbzY4NE5JQjB0aTVoaGMxeTJfc1lFVQ?oc=5) — **서울Pn** · 12-18 21:04
 
-### 해외 · 3건
+### 해외 · 4건
 
 - [European carbon prices stand at €84–85/t in mid-December](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHlCTnFJajNBaTZBZDhXc0pxbFR1YnYwYmJ1dWVoSDFNT2tsVnZheVNBZzlEYXRjNTVVcWNwcWRlaUkzZTlRLVM4YXNwN09OOVJuaE1HODg3RWN0RjZSLUFHZ3ZxUVZnUXJWV3RUZks2dC0zSU1ULUdhX1AyQmtMb202WjBXblN0M3pydm93?oc=5) — **Новини аграрного бізнесу** · 12-20 04:05
+- [Carbon Rule Risk: The Hidden Threat to Data Center Return Models](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmtNcjNkeHAxVGEzUzBvX2F6aExuWjZ2Tk1yZmo1S3NDV181TFhyNVRSay10Uk8wZThnZWdra25BN1pUN0tLOVRJN2c4b0RYT01ZRUZJYjZhekRtQk1XSXhXeVRFOXE4Y3Q3LW5fdTl1V3RXdlV2ejl2ZGQ1SWdIbEFGV1hxUQ?oc=5) — **Global Data Center Hub** · 12-19 22:26
 - [EU Emissions Trading System must not undermine competitiveness, Fearne says](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOemNJSnNXdlp3ZEFJZWNNa19zUEdDMU9zZ25VdTVtQUtNajNPaEdVX2N1U0ZOMVA0OWFOSFdLUmFuRXJkYUFRLTh5QmhERUtodVJ2VWNVLWZ5ZWZnN1hPWXJnUDVQcHpOYkV5Zk43eHJCci1YWlhWZEFvSTE0N05tVFRTVFNZRkpPcEhCaHliOWoyZUluSTFMSUpWVUdsVkx2cUFzX3A3TEQ5WGdNajA0MVg0VUg0akhVRmZ5TVNudFZYSEltdVNKUU5XM2lBYVItUjVUYzBqTnE2dw?oc=5) — **The Malta Independent Online** · 12-19 14:57
 - [EU ETS heads offshore](https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnQ0SjNrWTJRVWpmOTRWdjVPUkVuTmxabkg2Zml5bmdDRlNYaFd6cTlwc2lTcGhZM0d2czFjdHoxWk11QUFlTEFSZ1BVUHhuUnpjMXFHTG0wbWt1dTdpVlA0aWJydTZacm44WVZ0N2EwWmlNTmRTZTJveVJ3ZEFmT2hfNTBiZVBVS2lJeXZ5WV9xRTRu?oc=5) — **NorthStandard** · 12-19 13:05
 
@@ -127,7 +128,7 @@ modified: 2026-12-20T08:48+09:00
 - [삼성SDI, ESS 성장 따른 3분기 호실적 전망에 강세](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FY0lsVFlnSjZSRzBHUmlTUnZnZGZ4Q294ckZUZnhIaVNTbVpGdmRBY1ZaY2NyRTl5TzV6RDRSLWVkS2hSODFTdW8wWU1JUXRORHlLWDZ5THdzdmtzRXZvdkJJR0FKckN0?oc=5) — **TradingView** · 12-19 00:20
 - [AI가 배전망 접속대기 푼다…한전KDN, 정부 ‘AI 활용 ESS 구축’ 2차 사업자 선정](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qd2txd0hXWXJ5WVVFMDdCZnF4bE5vSDNqVDU3TFVfZGZMNDR0QUVreVpXNmUtLXdsSkMxWWNnWmYyOEdWTHdjcnlIbVRCRXFxZXFpUkhVTl9vODRsZzlpNHdDM0lOTlFP?oc=5) — **https://www.2news.co.kr/** · 12-18 10:19
 
-### 해외 · 9건
+### 해외 · 10건
 
 - [Kenna Bess Bollinger - Bruce Trojans Softball (Bruce, MS)](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSWlkUU51UmJtUVJ5M2lIaTJJYlhGa2dEcTBzQ2x2eXpNcXhMM0MxR0t3WVVIR1lkMTVHTk5lTXFRbGs1emlnanc0NFNoN0Faakx6V1F6R3EzcVZfeGtqcUp4YV92U25obkhwNS1uS0pBWjd2UWdCRFVWVFl3cldWanVRejVmMkNiTk5lQnVHV3AxNmZsNGhiMmRZMFN5SU03UkplY2VfVzV6aWRfcHBsc3FYMm56UmUtMUF5d2J3?oc=5) — **Sports Illustrated** · 12-20 06:29
 - [Is This A Red Flag Or Not? Bess Financing And Guarantees](https://news.google.com/rss/articles/CBMivgFBVV95cUxPelBrQmRMN3pCRndEeXg0SjFsOEhYc05lQnZsMkpWWGJ3V2FEU21zc1luUDZ5Xzd6d2k4bGVUMloxSHRLQXMtSjB2VElodVZtbE0xM0VRU3I5QmJDd1F3NVpBWmMtc254dnhDQmdsU2ZId0NzN0xNSjlreVBlQ3NzNG5qNjRwX0haMjZJNnZINFR5ZmxmZk5nUk1CdURMOHQxYWNQamZtcDdNVGg2REM0TFpkUGZKaU9kWnFiemhB?oc=5) — **Legal 500** · 12-20 05:06
@@ -136,6 +137,7 @@ modified: 2026-12-20T08:48+09:00
 - [Uniper secures 96 MW of Flower BESS flexibility for seven years](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZGNpbHE4ZW00cFZjR0VRNEZEcWJBeEdUYmlISl82Z25kbE5DVGo5Z05CRGFUN00wUjhkWnV6TGVmdzNwZ016cFFVS1FLeE04aENjQkJpaUszckRXQUw4eTZ5N0pZNnNhZGVaTjBmbXlrNjNJVEw5Y2s0T0ZLbWdOcVdUWlhxajVsbWI2RlpTUHg1dGhhYmVETTZpOGdYRUhVTTdXNS04MmlTdkFRQ2I3Y3NvRW1GbS15a014N0N3cE9fRU5lUFlOZ3dXS21qWUZI?oc=5) — **Solarbytes** · 12-19 17:22
 - [Pace Digitek Secures ₹260 Crore BESS Supply Order from U-Solar](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFdiZjVOQzdWVmJNVnFZQlpGQjlIczFJcG9pcFRiMWhjb3ZPd0xNNWxQLW1KWHBKQXdKeUhGX2c3Uko2OUl1amV2bmxsT2JxU3RJVENYZ2pBN1NpNFROTEtOWEVXZEpYU3pXc0d6Sm9Dek9xc0tRVGVTRk5pcXpPbTZfbVczWGxHM1V5ZWx3ZzhKQ2dnbUZyR1QtUFY1eU1IVzRXN1FSWQ?oc=5) — **Machine Maker** · 12-19 15:32
 - [Salinas Solar BESS Completes Puerto Rico Grid Interconnection](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNzZyV3liOTljVGFndmxwUmFhNzlUa2RJdFVEMWtBb2lPV01ZVVlqcTExLXhTVjF3UE9PWmVjSjRhRERXOVNXejY3Q2JzRUl5bXU4M0kzaHdlUFE2b2xsVU1IeW5EYUZZdTdqWlhIUFRTQjFFeVRYVUduWW5iNVl4djFfSkRyZw?oc=5) — **Microgrid Media** · 12-19 12:08
+- [Solarworld FY26 net profit rises 56%, targets BESS growth](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzFpbWNvcWtmUUtGRWh0TnRMT2hmRHdUVlZBQnF3YTZJUzFYS2tZOUNVdzhHcDRNZTdVQkRwSmZjS1lTTUg3d0c0QWxlXzJpejB6SXBvSE9rUzY5MUpHenhwZVp4VGJkRF9ENWV4UzhLOFcxZklrelMtQXhyd3dZbkp3NFhIUk5kWnlMWWNnZ0xwcHRoNG91TF9leHQ2aVp2LV9iVWEzZ0JPdVZX?oc=5) — **scanx.trade** · 12-19 10:48
 - [DERs explained: microgrids, BESS, and energy optimization \| Eaton PSEC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDJnOHlwX0E3TTFnQXMyT19lSTIzaW1zQ3RNNWxqNDAtSFFtM3BfRURHOUpYRjV3NER3S3dMNVc3YW1ScFpGYjZTSjRhSURuMlhCUnk3Q2w1cDMtLTJtejlBX2k5eEdUUU5NSGFab01XbEUzbkZTb0haNHhtLTlvT2NuMmRGM0ZfekFWUGhKV00xeE4xZEtuSnc1NVRGaGhmTzdoNjRQUGxaQ1k?oc=5) — **Aerocontact.com** · 12-19 09:44
 - [EnBW approves 535 MW BESS at German nuclear site](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EcDdCTW1YM1lBb1Q1QjYtMjlYTG1CNU96NGZqYlpGVlpSbU8xbUxWOXBzVTJES1RYZU1OV2FZSmlhSDdVU0dyTVVlcUdtbEhBd3BPRUgwYWpYdkFQVVRqdVpVWHFiQ2IwVUFxNy04eUhoblV3LWw2M0h3?oc=5) — **Urban Acres** · 12-18 17:52
 
