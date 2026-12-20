@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-20
-modified: 2026-12-20T10:04+09:00
+modified: 2026-12-20T11:24+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-20 10:04 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-20 11:24 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-20|12-20 클리핑]] — 기사 **81건** (국내 41 · 해외 40)
+> [!example] [[radar/news/2026/12-20|12-20 클리핑]] — 기사 **89건** (국내 49 · 해외 40)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -56,8 +56,12 @@ modified: 2026-12-20T10:04+09:00
 
 ## 배출권거래제 / ETS
 
-### 국내 · 3건
+### 국내 · 5건
 
+- [포항시, 도시숲 배출권거래제 외부사업 승인 전국 최다](https://www.kbsm.net/news/view.php?idx=546685) — **경북신문** · 12-20 11:16
+  - 포항시가 포항철길숲광장 조성사업 도시숲을 온실가스 배출권거래제 외부사업으로 추가 승인받으면서 전국 지방자치단체 가운데 도시숲 분야 최다 승인 실적을 확보했다.포항시는 기후에너지환경부 배출량 인증위원…
+- [포항 도시숲 7곳, 탄소배출권 외부사업 승인…연간 96t 흡수](https://www.kmib.co.kr/article/20261220500184) — **국민일보** · 12-20 10:57
+  - 경북 포항시가 도시숲 7곳을 온실가스 배출권거래제 외부사업으로 승인받아 연간 96t 규모의 탄소흡수 기반을 확보했다. 도시숲 조성이 탄소흡수원으로서 실질적인 가치를 인정받고 있다. 포항시는 포항철길…
 - [\[KHARN칸\] 배출권거래제 외부사업 활성화 설명회 성료](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rM1RuQlZsSnhEZUxta2FsdVh3SktpZGRuZlpENjRyUV9Db3lvWkpaSnJwdGNLb2xQTDlVSy1hMUtRbjBaTzFTNlpva2F6Sm9PUFlFRllZVzg5eEpnT2c?oc=5) — **냉난방공조 신재생 녹색건축 전문저널** · 12-19 18:19
 - [포항 도시숲 7곳 탄소배출권 승인…연 96t 온실가스 흡수](https://www.kbmaeil.com/article/20261219500116) — **경북매일** · 12-19 13:22
   - 포항시가 도심 녹지공간을 활용해 전국 지방자치단체 가운데 가장 많은 도시숲 분야 온실가스 배출권거래제 외부사업 승인을 확보했다. 기후에너지환경부 배출량 인증위원회 심의를 거친 이번 승인으로...
@@ -74,8 +78,12 @@ modified: 2026-12-20T10:04+09:00
 
 ## NDC
 
-### 국내 · 2건
+### 국내 · 4건
 
+- [쿠팡, 딸기 전용 트레이 도입…연간 온실가스 138t 줄인다](https://view.asiae.co.kr/article/2026122010522168677) — **아시아경제** · 12-20 10:52
+  - 일회용 완충재를 없애는 동시에 운송 효율을 높여 연간 138t 이상의 온실가스를 감축한다는 목표다. 쿠팡은 물류 집기 전문 개발사 NPC와 공동 개발한 딸기 전용 트레이를 지난 11월부터 직매입 딸…
+- [\[특별 기고\] 학교 온실가스 감축에도 골든 타임은 있다](https://www.goodmorningcc.com/news/articleView.html?idxno=458039) — **굿모닝충청** · 12-20 10:34
+  - 온실가스 감축은 더 이상 미룰 수 없는 시대적 과제다. 세계 각국이 탄소중립을 위해 막대한 예산과 노력을... 이제는 규제를 앞세우기보다 학교가 자율적으로 감축 목표를 세우고 실천할 수 있도록 제도…
 - [강남구, 17일 강남구청과 강남역에 '기후위기시계' 2대 설치](https://www.cnbizm.com/news/articleView.html?idxno=325390) — **cnbizm.com** · 12-19 13:42
   - 탄소예산은 이 목표를 지키기 위해 추가로 배출할 수 있다고 추정한 이산화탄소의 양을 뜻한다. 일정한... 줄어드는 숫자로 온실가스 감축을 서둘러야 한다는 메시지를 전달한다. 구청에서는 제1별관 옥상…
 - [강남역에 기후위기시계 등장…남은 시간 '2년 7개월'](https://www.newsis.com/view/NISX20261218_0003915469) — **뉴시스** · 12-19 13:01
@@ -125,7 +133,7 @@ modified: 2026-12-20T10:04+09:00
 
 ## ESS
 
-### 국내 · 9건
+### 국내 · 10건
 
 - [한화에너지, 이탈리아서 800MWh 규모 ESS 프로젝트 2건 매각](https://www.theguru.co.kr/news/article.html?no=111284) — **더구루** · 12-20 07:52
   - 캄파니아주 독립형 ESS 사업권 유럽 대형 발전사에 양도…착공 전 매각 지난 7월 스웨덴 OX2와 거래 이어 하반기에만 총 1.6GWh 매각 한화에너지의 이탈리아 에너지저장장치(ESS) 개발 사업이…
@@ -138,6 +146,7 @@ modified: 2026-12-20T10:04+09:00
 - [AI 활용 ESS 구축사업…한전KDN, 호남 이어 강원·영남까지 확대](https://news.google.com/rss/articles/CBMibEFVX3lxTE1hem1jVzYzU1RLWGZjM1NxVTVnb2tVMmZNNmxzS1d6cF92SVRLeUVQcVBodGF2SkxkLTBLc0thLS0wOVVHRUFYakFnc3ExMDh5UERIMVNfeTYyTmhVNlA3ZjQ0OEtEN0VfOEVUSA?oc=5) — **에너지타임즈** · 12-19 12:41
 - [삼성SDI, ESS 성장 따른 3분기 호실적 전망에 강세](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FY0lsVFlnSjZSRzBHUmlTUnZnZGZ4Q294ckZUZnhIaVNTbVpGdmRBY1ZaY2NyRTl5TzV6RDRSLWVkS2hSODFTdW8wWU1JUXRORHlLWDZ5THdzdmtzRXZvdkJJR0FKckN0?oc=5) — **TradingView** · 12-19 00:20
 - [(설명자료)정부는 ESS 산업생태계 회복을 위한 다각적 노력을 경주 중정부는 ESS 산업생태계 회복을 위한 다각적 노력을 경주 중정부는 ESS 산업생태계 회복을 위한 다각적 노력을 경주 중(12.19일자 KBS ｢탄소중립 타고 급성장하는 ESS…국내에선 왜 침체?」 보도](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUGxsZTYwMUdVY01OMldLenNlUkhvazkya184MlpWcFZZUkdfMjdFQ3ZPZ1VIWG1PTFZVdGRhQVkyWHlMWHd5UHkzWk13SDhqLW1SRUtYaExDWFBZX1BER1d5dTMtUldkN1Z1ZmhvYjM2eWFPLUp6YmE0aEloZkdrSnhMbDU?oc=5) — **서울Pn** · 12-18 22:41
+- [전기저장장치(ESS), 비상(예비)전원 활용 길 열린다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTJfOWowQTJxMFVCUTRCbXFNUEkza2dZOUZmWThzWXBHUkI4YlJ0SkpodnlxU2ZnMzNlaGhqa2xKZzlyVWI5eXUxN2xMOThNb1pkd0Q1VTlkUGZQSzE0YWFWdDFCb25NU25OdTR4QkVWY3VxcC0zbDdzdDNVS2VCQ2NvLTJWSnd6Mkhn?oc=5) — **서울Pn** · 12-18 20:34
 - [AI가 배전망 접속대기 푼다…한전KDN, 정부 ‘AI 활용 ESS 구축’ 2차 사업자 선정](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qd2txd0hXWXJ5WVVFMDdCZnF4bE5vSDNqVDU3TFVfZGZMNDR0QUVreVpXNmUtLXdsSkMxWWNnWmYyOEdWTHdjcnlIbVRCRXFxZXFpUkhVTl9vODRsZzlpNHdDM0lOTlFP?oc=5) — **https://www.2news.co.kr/** · 12-18 10:19
 
 ### 해외 · 11건
@@ -158,14 +167,16 @@ modified: 2026-12-20T10:04+09:00
 
 ## 전력망
 
-### 국내 · 6건
+### 국내 · 8건
 
+- [호주 남호주주, 풍력·태양광 비중 78% 달성…대규모 배터리로 전력망 안정화 주력..\[3\~1\]](https://news.google.com/rss/articles/CBMiakFVX3lxTE1ya0YxUHhSVkc3QjZINW1JLVdVaERXWU9GU3lCdG5lRVJYUjJYa1E3WlEyT0I1RGJKWUQxVGtRNE1ES3lDNzV0THZMWnRwUGxDN1RVTmRoaWYxanJWZnNoTExUSHE0LTNRNGc?oc=5) — **https://www.sisaworld.kr/** · 12-20 10:19
 - [동남아시아 전력망 인프라. 아시아개발은행(ADB)은 아세안 역내 전력망 연결과 관련 투자에 향후 10년간 최대 100억달러를 지원할 계획이다. 사진 출처 : ADB](https://news.google.com/rss/articles/CBMinApBVV95cUxQNEZGUHhpeHlHc3l3R3VmMkZHYTF4UmtHUC1ZdjYzS0lRWUhoX2pOQlQtZmFtZGh4SHlPYlZGeGlLbWM5cngtU251dldZVkVtNTNRdEhTWEVhd1N1NUIzdm1tNl91MWd4ejhHYTA1UVB1XzRpd1FpekxUT0w2SlhjcTdZU2NVWFlrSEFKRmNGZE5sRmRwQ2R2TWIwOWZDYVlTbWdFOUFyZnlpYjlSOXdhNDJkNDFsTmltWVM2MnFrMFQzRm9DMGF0QzdvQXVqdm91dlhsSHlqenkxNG9Cd1Vld19ocjk2Ym5mcDNkclRhc0pjZnJ2Umh4MHNTTF92UExVTklkVjBOWlg2T042OVFSUUF4MlI5S09NVEh6MF9sOG9ZbjRaYWhvb2k2SzZSM3ZOT0V6OWpjT0FBTnBnaUZXei1qRHJhWUNWa09hVTZlRjR5VjhCSldHU0QyalY2dU42ZzFzNVJWb2g2VFFQWlVtVk5fZ1lCdHhHZDFfbGl5LWlGV0daX1l3RzlYQlBWSzQzQzNGN1NvWmJQNjNtOU1HWmdIbWtJc3lScDcyVnFyaXJCdnl4TUFwMzVKQ3Y4LS1ZTzNqMnpBSDZ4N2NkQVhqZWNuRmp4MGdVajQyNU9rWThobmNjY1d3dFhvQm9reEZOX0JIcVFyaHZNWU5HNGFSVVlEc3FUaTQyVm14RldvYk5QREZfZmhybDJWNzVyQTRMSXVxX3NBV25jeUZiMWp0M1dRYXhGQmZHdFBtYzdWTkdDWmI2aFdjbkFzbTk1RTdvTTRHYVpSdk9zR1JqQXRkN0dDbHVWZlBmclFZMVVsYzdVeDJKMXRCX2pKQ3V0VVBFNy1QOWdyVm05U0pqajBOT3FKMHBYYjdWRzBvckFodlNWVXViSXFKMVpwUThFc04ya21PYmRCQUdDRUlmWUtDSEtVRng5YWFNb3JEekdMb1FWS3hwN3lfNDFuMDVHRllOVUI5M3JsY3puMW5IOHlKVVUxRHBuTW1hWXJUeFdaS05xalpubFQ1cmQ0bWF0WjA0UktoUGY3ODJFbkkyQnVIczEySjdXQUFmZUk0cHpOdW0xb1N1Rm1ueW9xVkx1LXVPN2lYQnJJQ1JWemZCMW1aOW1MM012ZTZ4ZU5yaDRWdDdLc0xadTZ5empIc3VIUXpnZlhCWTdWdklTbTZUZGt0aUhfdC1Nb1dXeWJSbUkxUEoxLVkxRTJ1S04wOXE1R3BFZmFVT2NvNU9rTTI0M1N2UVRTWHZWbnBKTTZLVmJLSV9lOC00bC1yMTVGOTM5dXVDMEQ5cXpYakUzdHN1R2JjUHFReG51WVV5Sy1BQXRYb1FGUGhRa3ZWWnVpVXJQZnZfcF96clpOVUE5ZzZVRE1Pank2VGxkNWI0S3BscV9VNW4zd1BTSXl0MjVwN2hwaVhZOXhHX2ZsdVd1SVJGUjl6SjROX3AxUWQ3ZFJuODY4MWxHSjdnR2RFdHIwTXR6ZFhBWU9IMXFUbHlRUFNvZ0gwdTlRREJCWHBfRHNlTUNvRjRIWmY4MTFhQWQ5Nk5qbWdlTkNGY3F5S08yYkV1YlhENUpZSEg3ODlXamZpS21OVEVFM21vYjZsQWUzTkhWWUlLMkFrLWxzSkZPaEg5VTNfdnFkczVsT1d4U3h0OUNRY0haX0FuRXVOTDY1d3Z6QmxBaDdxemZpUUoteXlxUUhUNWlHLVZxTVpOVzMta3ctRjRNWEhIcXBrWFFsbjc?oc=5) — **전자신문** · 12-20 01:20
 - [텍사스 데이터센터 전력망 비용, 우리 집 부담 줄어든다(음성서비스)](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZGtUdmdEbkg4eTlsNWhLZE9lb1FtaXZSMTFMUHdaanRfR2RuTnctYkdnbVFRQUVvV0Y1dzl1TDdwQTY3QlpRQnllVEN6MEUxNU5LWWcydjFmSk5lalNoeHJGejlsR1F6ZlhjWlpwRjhXSG44eDFDWGFKejllMmNzYUppR1pSN05KdkhlZjlJSGhFWDdCdWRGakxnNC15SWJYTTFKazIxdGVtM0dnLURYZTZINWVPbjFUWkZ0YnpZOVBRUmQ0UDRqaEdmYnNCd0plSXdLenJEaFRzZEltODJIRXRfVkdlUk1BRDExWDhXSVdWNzg2S01faENWOElfZzR6QW1IS00tNVpIOS1hUzlwWS1vblhGSmxneTcwN0l0VjQ3V3psMzh0WkpmTmh6b3lHNDhvTTljOUZ1UEE?oc=5) — **Korean Journal Houston** · 12-20 01:17
 - [동해안\~수도권 HVDC 사업, 마지막 관문서 '난항'](https://www.energy-news.co.kr/news/articleView.html?idxno=230774) — **에너지신문** · 12-19 21:52
   - 정부와 한전은 안정적인 전력공급과 국가 전력망 확충의 시급성을 들어 법적 절차에 따른 사업 추진 방침을... 국가기간 전력망 확충 특별법에 따른 사업 추진 의지를 밝혔다. 공식 협의체 활동은 종료됐…
 - [AI전력망 게임체인저 ‘반도체변압기’…LS일렉, 美서 기술특허 받았다](https://www.mk.co.kr/article/12238406) — **매일경제** · 12-19 17:57
   - 장비 소형화로 비용 절감 LS일렉트릭이 최근 미국 특허청(USPTO)에서 인공지능(AI) 데이터센터에 쓰이는 반도체 변압기(SST) 관련 기술 특허를 획득했다고 18일 밝혔다. 이번에 특허를 받은…
+- [석탄발전소가 850MW 슈퍼 배터리로…호주 전력망 전환 현장](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJMG5DR3lOSEltdUpOQS01VEpkQUNZYlBhdktpQXRMM2E4dzZ5cGlpd3pLSHBZNE5CTzBPWU1fQzFJb3FxOThQZnhDbElkSjBseHY0V29qS1VQSlVNd2poaERxb0dpc28x?oc=5) — **Dosya Haber** · 12-19 16:22
 - [영국, 2030년 이후 전력망 접속 대기열 재편…2단계 제안 즉시 중단 요청](https://www.jemin.com/news/articleView.html?idxno=853225) — **제민일보** · 12-19 14:00
   - 기사의 이해를 돕기 위해 ai로 제작된 이미지입니다 영국 정부가 발전소와 공장, 데이터센터가 전력망에... 약 300기가와트 이상을 정리하고도 사업이 전력망에 붙기까지 몇 년을 기다리는 경우가 있다…
 - [SP 에너지 네트웍스, 스코틀랜드 2억 파운드 규모 레드쇼 변전소 착공… 2030년 2GW 재생에너지 연계](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DZWotREloaTI1aUFId1V5bmI0ZU5yQVhTY0dEbG5ZT2pkQnhCYTZyazFwdFF1Y19jU0VLcVZaM0xORFBfNVNHWUpkOFYxdWU1T1dvTEstWFRpMnM0ZktlelBBRXEzcHJk?oc=5) — **https://www.2news.co.kr/** · 12-19 09:38
@@ -215,6 +226,10 @@ modified: 2026-12-20T10:04+09:00
 ---
 
 ## 냉매
+
+### 국내 · 1건
+
+- [미니사이즈 얼음팩 냉매 아이스팩, 1개](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1lSTdETmF5QnhsWEpzN0gyZzdKaWdpY0c5MTVGelNFMEdZaGtvSU4tcmJSVGxJTmxKcHpJcnVuR0s?oc=5) — **toss.im** · 12-20 05:20
 
 ### 해외 · 1건
 
