@@ -3,13 +3,24 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-20
-modified: 2026-12-20T08:58+09:00
+modified: 2026-12-20T10:04+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-20 08:58 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-20 10:04 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-20|12-20 클리핑]] — 기사 **72건** (국내 33 · 해외 39)
+> [!example] [[radar/news/2026/12-20|12-20 클리핑]] — 기사 **81건** (국내 41 · 해외 40)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
+
+## 📄 리포트·보고서
+
+- [\[호주 에너지 전환 리포트\]③ 이산화탄소로 리튬 뽑고 금속에 수소 저장…호주 스타트업, 韓에 러브콜](https://biz.chosun.com/policy/policy_sub/2026/12/20/6QNKS3PRZZBMNOZHT5UYJZGQ6E/?utm_source=naver&utm_medium=original&utm_campaign=biz) — **Chosunbiz** · 12-20 09:01 · 에너지 전환 / energy transition
+  - 정부가 ‘탈(脫)석탄 전환’에 속도를 내고 있다. 기후에너지환경부는 지난 5월 발표한 ‘제1차 재생에너지 기본 계획’에서 2030년까지 재생에너지 설비 용량을 지금의 2.7배인 100기가와트(GW)…
+- [\[호주 에너지 전환 리포트\]② 석탄발전 폐부지에 배터리로 ‘가상 송전망’ 세운 호주…韓도 시동](https://biz.chosun.com/policy/policy_sub/2026/12/20/3OFEAOLGMFF63MBSZJNGZCN2MI/?utm_source=naver&utm_medium=original&utm_campaign=biz) — **Chosunbiz** · 12-20 09:00 · 전력망 · 탈석탄 · 에너지 전환 / energy transition
+  - 재생에너지 발전량이 늘어나면서 BESS는 전력망 송전 용량을 넓히는 대안으로 주목받고 있다. 기후에너지환경부는 기존 송전선 활용도를 높이고, 재생에너지 계통 연계를 돕기 위해 내년 예산에 가상 송전…
+- [\[호주 에너지 전환 리포트\]① 석탄 대신 태양·바람으로 전력 75% 채운 남호주의 실험](https://biz.chosun.com/policy/policy_sub/2026/12/20/6C25YW433RAZNCUFOWCP5BTKLY/?utm_source=naver&utm_medium=original&utm_campaign=biz) — **Chosunbiz** · 12-20 09:00 · 탈석탄 · 에너지 전환 / energy transition
+  - 호주 사례를 통해 한국 탈석탄 정책이 가야 할 방향을 짚어본다. \[편집자 주\] 호주 중남부에 위치한 남호주주(州)는 2016년 마지막 석탄발전소 문을 닫으며, ‘석탄 시대’를 끝냈다. 대신 쨍쨍한…
+
+---
 
 ## 탄소시장 / carbon market
 
@@ -114,7 +125,7 @@ modified: 2026-12-20T08:58+09:00
 
 ## ESS
 
-### 국내 · 8건
+### 국내 · 9건
 
 - [한화에너지, 이탈리아서 800MWh 규모 ESS 프로젝트 2건 매각](https://www.theguru.co.kr/news/article.html?no=111284) — **더구루** · 12-20 07:52
   - 캄파니아주 독립형 ESS 사업권 유럽 대형 발전사에 양도…착공 전 매각 지난 7월 스웨덴 OX2와 거래 이어 하반기에만 총 1.6GWh 매각 한화에너지의 이탈리아 에너지저장장치(ESS) 개발 사업이…
@@ -126,10 +137,12 @@ modified: 2026-12-20T08:58+09:00
 - [\[ET특징주\]삼성SDI, 수조원대 ESS 배터리 수주에 상승세](https://news.google.com/rss/articles/CBMi5AVBVV95cUxOTS1RaktCcDI5NjNvS2N6RDQ4TUlEbXlTRVU3TlIzb2JySHlqcXVPbHZpRTJQOF96SzY3OXk3WVhaamJHYzUta2VhT21iLVp5X1RpX29RSk9IZ3g4YjhpREctTlNJbENQRm5Oa3hKdzVKNHgyM1dlcTdneUVsb25QQWVCWGlnTE1rNjNnSDBBY1ZaN1hvcjJUZXVoTFhPV1ZqZnQzOUJRaTlmWHEwd3c2ZF9SZVBraldJajhQZ1lLSXI5ajZFaE5HTFd4NVlrZ2g2WVZ5Q3pnQ2tUalVaVU10UXc3dzlPUkpReVEtUllxaDl2Q0lqaG1DZUdfM2ktVU4wbnlJVzBRcW9KWmQySHdDNW14U1ljeWZRVGlHRU9xdW5TTVpGVEZlaDZDMjY2RWZDdndPdUtjcEFscTNNVllkekxiQWsxR3piTm56eFpOaEdxa0dKNnRUYzNxdER3ZHA0YXJERU1DMTZSMk8wZWtpM1BaN2V6SEs4ZDhtRHdMY2JiWEU0NW9Yd1pRam9tUzM0cGN6cm0tVGlzNUdfcUxZTXJnVTloZGlVaUQzTzFhdTl6OHFiTy1pcjhEVU4tTTRGbmxFVlRZYkVvLV8yOUI3Ym9aNW0wOUEyQjJkelhGRzliVHV3bHc5WFdYYUpqMWZaVGZvZnZ0Y1llSUZ2ZW8wdzYtejV6UjlFOGxZUVdPa1htdndlU0c5blAxMjRVLTJyeF9nTEgtNmFpVm9FMnNTaUotcWpXaGljT1ZHZ3Z6YkNmdVBNOUpjUXBxZUF5THZzMG1NaUZHdEdiLWFKRW9jYjJydmhjR2gtMzRMNThuTWM5NEtxVnpLcDA1aGZlcFB6N19xcFA5TE1Xc2Y0V0ZMZ2dQX0hyVk1uUmlpVF9YaXdVbzdGTWhYY2t3Rm9iWWk0MmVwVEw4TFJJa3ZwdzJaNHhGcjlzWmEyQW9QVm1ETV9lVGlBUjd1T1p4ejR4QjhxMUNTbg?oc=5) — **전자신문** · 12-19 16:32
 - [AI 활용 ESS 구축사업…한전KDN, 호남 이어 강원·영남까지 확대](https://news.google.com/rss/articles/CBMibEFVX3lxTE1hem1jVzYzU1RLWGZjM1NxVTVnb2tVMmZNNmxzS1d6cF92SVRLeUVQcVBodGF2SkxkLTBLc0thLS0wOVVHRUFYakFnc3ExMDh5UERIMVNfeTYyTmhVNlA3ZjQ0OEtEN0VfOEVUSA?oc=5) — **에너지타임즈** · 12-19 12:41
 - [삼성SDI, ESS 성장 따른 3분기 호실적 전망에 강세](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FY0lsVFlnSjZSRzBHUmlTUnZnZGZ4Q294ckZUZnhIaVNTbVpGdmRBY1ZaY2NyRTl5TzV6RDRSLWVkS2hSODFTdW8wWU1JUXRORHlLWDZ5THdzdmtzRXZvdkJJR0FKckN0?oc=5) — **TradingView** · 12-19 00:20
+- [(설명자료)정부는 ESS 산업생태계 회복을 위한 다각적 노력을 경주 중정부는 ESS 산업생태계 회복을 위한 다각적 노력을 경주 중정부는 ESS 산업생태계 회복을 위한 다각적 노력을 경주 중(12.19일자 KBS ｢탄소중립 타고 급성장하는 ESS…국내에선 왜 침체?」 보도](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUGxsZTYwMUdVY01OMldLenNlUkhvazkya184MlpWcFZZUkdfMjdFQ3ZPZ1VIWG1PTFZVdGRhQVkyWHlMWHd5UHkzWk13SDhqLW1SRUtYaExDWFBZX1BER1d5dTMtUldkN1Z1ZmhvYjM2eWFPLUp6YmE0aEloZkdrSnhMbDU?oc=5) — **서울Pn** · 12-18 22:41
 - [AI가 배전망 접속대기 푼다…한전KDN, 정부 ‘AI 활용 ESS 구축’ 2차 사업자 선정](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qd2txd0hXWXJ5WVVFMDdCZnF4bE5vSDNqVDU3TFVfZGZMNDR0QUVreVpXNmUtLXdsSkMxWWNnWmYyOEdWTHdjcnlIbVRCRXFxZXFpUkhVTl9vODRsZzlpNHdDM0lOTlFP?oc=5) — **https://www.2news.co.kr/** · 12-18 10:19
 
-### 해외 · 10건
+### 해외 · 11건
 
+- [Snoqualmie Pushes for Stronger BESS Regulations as Battery Project Draws National Attention](https://news.google.com/rss/articles/CBMivgFBVV95cUxOOG9pcDk0TUczdlpPQXh2WEpoV1RENXpMVnJ1b1Q5eW92SG5rcjc2UGF1c2dzUFMzN3VvRTY2aFpib003ZVUtLUtZaVZWWk5KR05Rd2xLR0VZSEh2c0pPQVVyT3B0WmZmRks3TXkwSkhHQ3NMUk1rcU1uVDlKcWktR0dxcWFnZXk5eGx0eXpjWDBucG9mM0Fjcl9IaU40dmY0c01vNzdjeVJlbTJWTWRtSkJMcnhHR1kzREwxUmNR?oc=5) — **Living Snoqualmie** · 12-20 09:11
 - [Kenna Bess Bollinger - Bruce Trojans Softball (Bruce, MS)](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSWlkUU51UmJtUVJ5M2lIaTJJYlhGa2dEcTBzQ2x2eXpNcXhMM0MxR0t3WVVIR1lkMTVHTk5lTXFRbGs1emlnanc0NFNoN0Faakx6V1F6R3EzcVZfeGtqcUp4YV92U25obkhwNS1uS0pBWjd2UWdCRFVWVFl3cldWanVRejVmMkNiTk5lQnVHV3AxNmZsNGhiMmRZMFN5SU03UkplY2VfVzV6aWRfcHBsc3FYMm56UmUtMUF5d2J3?oc=5) — **Sports Illustrated** · 12-20 06:29
 - [Is This A Red Flag Or Not? Bess Financing And Guarantees](https://news.google.com/rss/articles/CBMivgFBVV95cUxPelBrQmRMN3pCRndEeXg0SjFsOEhYc05lQnZsMkpWWGJ3V2FEU21zc1luUDZ5Xzd6d2k4bGVUMloxSHRLQXMtSjB2VElodVZtbE0xM0VRU3I5QmJDd1F3NVpBWmMtc254dnhDQmdsU2ZId0NzN0xNSjlreVBlQ3NzNG5qNjRwX0haMjZJNnZINFR5ZmxmZk5nUk1CdURMOHQxYWNQamZtcDdNVGg2REM0TFpkUGZKaU9kWnFiemhB?oc=5) — **Legal 500** · 12-20 05:06
 - [Q&A: Orange County Hazmat chief talks about his battery energy storage system fire experience](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNak1PdG0yeVM2WjB6VDNEQmJpcVZwZXJzZ0xGZENLVUk4SFlmZFk4NG82bHRFb05VTlB6WmlhT0w3YWlWS2dGZnBNMlNvWjFWbnNMalVGMFVpb0tYZWNXWXpNaUxBNGxtYjdsSUtMWUNQSEpFNER5amhoblYtMkZRbVg5bmpCUHVMX1gzMEI0YklOSV9Rb181ZktYeTMwbkxoN2J5QjJSRjh3MTh3dXRGWWx6U1Z4c1VMUzRjcXpQUFJmVzU2VE5pX2g5R0pjT1NZckE4RGIwZzhFVi1PYklB?oc=5) — **Adirondack Explorer** · 12-19 22:04
@@ -171,8 +184,15 @@ modified: 2026-12-20T08:58+09:00
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 2건
+### 국내 · 6건
 
+- [\[호주 에너지전환\] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립...](https://www.yna.co.kr/view/AKR20261217001100002?input=1195m) — **연합뉴스** · 12-20 09:00
+  - 재생에너지 산업은 정부가 주도하는 '넷제로'(탄소중립) 정책과 민간기업의 활발한 에너지 사업이 맞물려 성장하는 구조를 갖췄다. 특히 급변하는 세계정세로 에너지 주권에 대한 위기의식이 커지면서, 호주…
+  - 관련 보도 1건: [매일경제 마켓](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQ25YcmMwa3VPOUMzbUo3ZmhQS1Y5cGM0aWE5M1pObUw2dXF1dXpqM2F2bVlrSHZDeGtxVEh1Y21xVkhYZE1HM0pOWXlZcG1ZVVE?oc=5)
+- [\[호주 에너지전환\] ① 대정전 딛고 재생에너지 100% 향하는 남호주](https://www.yna.co.kr/view/AKR20261217000500002?input=1195m) — **연합뉴스** · 12-20 09:00
+  - 하지만 남호주주는 재생에너지 전환에서 후퇴하는 대신 풍부한 자원을 무기로 초당적 지원 속에 관련 정책을 뚝심 있게 추진해왔다. 현재는 계통 안정성을 높이기 위한 복수의 프로젝트를 병행하며 '재생에너…
+- [\[호주 에너지전환\] ③ 석탄발전소가 초대형 배터리로…호주 에너지전환 현장](https://www.yna.co.kr/view/AKR20261217001400002?input=1195m) — **연합뉴스** · 12-20 09:00
+  - 축구장 약 20개 규모의 광활한 야외 부지에 가지런히 세워져 있는 수천개의 배터리에너지저장장치(BESS)... 재생에너지 핵심 기반 시설로 탈바꿈하는 데 성공했다. 지난 3일(현지시간) 방문한 워라…
 - ['나주 글로벌 에너지포럼 2026'이 '인공태양과 에너지 전환'을 주제로 성황리에 마무리됐고 노벨화학상 수상자 오마르 야기 교수가 기조강연에 나섰다.](https://news.google.com/rss/articles/CBMinApBVV95cUxPLUZmQXdodlFlYVVENW5XbUw1ZVhsenEzWkt2VVNTRjF2NVBDNnRwUVl3dFFGSlowcENuakVBQmpTeWU2YllGYjV1Nl9vNjVBR1d6MkZKaU1wZ3VDSVNpSWpZeHZwZmpZWWFHLTY4MDA5clhFRGhNMDh0ZDNtajIxRGI3SndrcmJ2ZFVzbWNOQXRMVGhSMUtEVDBKLTMtSmFCbGRJVW9DR0packUyZGJXcnBmcDQ1eXZfSFRsOHdEM2xubUg4azE5b2poc3NrSFJuaGxyOENHcUp5NWh5eUVXZ1NDQkp6TTVhNjRJLVhpQ2t0YnpqbUJSV0VzaUF3c1BLbjF0Vkp1bjd6UWVRelZDM0dycElJM3ZLUjJIWGR1bnJ0OE4wMHlEWlR4dDJ1S3hkdmN1VmpXdjdhZXFieWdvMWNLeEh2dGJrbGxCTjdMcjAxOTFIblhtSFUzdkhMWDVGVUVoNHFRRDZyWU1jMzkwMllNc0RSZ3EwRTZrM0VLeFNpb1U0ZGxWSXZSbnhfdGhmSVVXYkpkdjVVWXJQVlFjc2FZdXg0SE1CMXB2aXA3TFZjT1BMT2owLUhtRW5sUDVMM05YRnhEUGU5SWZPd0JCZDNUZV9Zb2hzTG5ySzRYdy1lMDEwaGNrRW1PR19KYUxYSEFrQlh0OHE5MFJIUVNxQzJINnRFYzNTaHBkUFhEWU56R1Y4azZMT0V2cHFxd1VpT2xIZUc3T3hGeHkyM21CX2EwYU9jdE5FZGFwNWZYR0JEcC1CZzdmODZVRzFxM2ZyampmTGF3SEcxa2FLdkRrZ2hjYWRPZUk0eG1HTUZFZ2p1T3J3a0Ewc0FYRVRrVDhvNzBldFVIQkxUakx4cUpjT2MxMzNFNTU0VnR1cml5cEVhZTVpUGdScW5MQUlHSUlzN25VV2tFZ0t0SE9DZUxCZEw0SmhrZnB3QTUwcmxudUg0MDZVa0RqOS04ekkxY2Y0M1BmSzJYVnFTWWptMEtwWWo4dGVRODhhdFpqTGVJQk4wRUJ2UnJLZENBSFoxeTE1bjFLV1NzOXQ3N1JRLUlvU0Rzc0NBb1Z3c2FhMUpGZ3A0TDN4RGZLdDZOUDdxRXYwa0p1aldxWmZiSW8yUFZST05uX194cVBUb3IyMUpIaGdIeTJObjhIUm4td0JvbU54Z0J2a3plUjZOcDd6OVFUT19pTW9lSzAzS0pHbDd0VTEwbkhVajhxSnUwb19Ta1draThvUng3ZXJPT2NMRHBGWWZ2djZYUnlNZ3hncVNSbUJ3NndIX1lRLXRwR3B2VGdQN0owZnMyVHhvWWJUYlM0cHFLZGxjZFlTdmZ3OEtfekdFWjVGTlNLbjRuVk8zZnM0UnYwcHNtTm5aUzJoVXVoLWFsdV90ejNfOXpqMHQxTkVTYWJ5cGx3TDdFMzRmemJVbnhZZF9tc1JLcFU4RnpvWlBrQ2pZS3RUZnF2VW83bXhicGhyN2JYZHpGX1BRYWJ4VnVyVkZNUVJJNmZRRFRDbGRneW5LdEpIVFJUclh0eDJQVldxOU84YktpNllrbzUweVNQU0FkQjRyWGhmRVQ2Ym83V0huYUVLek9wejdVZHQ0Q3J0dHloVmk1NnN4SzZsREUzUDBYYTktTkx6REQtTFN4RmQ1dkRDU0x2V2l1VFZueTRyWTZNRFAwRUd1Y0NTVTB4aDA1Z3NtdlJfNmwzSE5SZlkwbzhEazN4WW45VGY3aVJyVnNHbFNwRHg?oc=5) — **전자신문** · 12-19 17:57
 - [전남광주통합특별시교육청, 기후·에너지 연계 생태전환교육 강화](https://www.joongangenews.com/news/articleView.html?idxno=572306) — **중앙이코노미뉴스** · 12-19 12:50
   - 학교와 지역사회를 중심으로 진행해 온 환경 탐구와 토론 활동을 전문기관의 체험교육과 연계해 학생들의 기후변화 및 에너지 전환에 대한 이해를 높이는 데 목적을 뒀다. 학생들은 첫날 전북 부안...
