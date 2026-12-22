@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-22
-modified: 2026-12-22T12:22+09:00
+modified: 2026-12-22T13:17+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-22 12:22 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-22 13:17 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-22|12-22 클리핑]] — 기사 **245건** (국내 167 · 해외 78)
+> [!example] [[radar/news/2026/12-22|12-22 클리핑]] — 기사 **247건** (국내 169 · 해외 78)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -86,8 +86,11 @@ modified: 2026-12-22T12:22+09:00
 
 ## NDC
 
-### 국내 · 13건
+### 국내 · 14건
 
+- [녹색전환연구소 '10대 기후 전망' 발간, "한국 재생에너지 도입 속도 4배로 높여야"](https://www.businesspost.co.kr/BP?command=article_view&num=455016) — **비즈니스포스트** · 12-22 10:54 · 에너지 전환 / energy transition
+  - 현재 2030년 국가 온실가스 감축목표(NDC) 달성 여부도 불투명하다고 지적했다. 2030 NDC를 달성하려면 2018년 대비 온실가스 배출량이 40% 줄어야 하는데 지난해 한국의 온실가스 배출량…
+  - 관련 보도 1건: [비즈니스포스트](https://www.businesspost.co.kr/BP?command=article_view&num=455016)
 - [신한운용, 투자기업 탄소중립 점검…37.6% 감축 이행 지연](https://www.press9.kr/news/articleView.html?idxno=90691) — **PRESS9** · 12-22 09:30
   - 회신 기업 중 110개사(91.7%)가 온실가스 감축목표를 수립했으며 이 중 104개사는 2030년까지의 단기 감축계획도 마련했다. 다만 감축 이행 관련 문항에 응답한 109개사 중 41개사(37.…
   - 관련 보도 1건: [매일일보](https://www.m-i.kr/news/articleView.html?idxno=2033894)
@@ -95,8 +98,6 @@ modified: 2026-12-22T12:22+09:00
   - 관악구는 지난해 수립한 '제1차 탄소중립·녹색성장 기본계획(2025\~2034년)'을 토대로 2030년까지 온실가스 배출량 40% 감축을 목표로 설정하고 56개 세부사업을 추진하고 있다. 올해는 총…
 - ["시민이 제안한 기후정책 70건, 정부 외면 막을 장치 없어"](https://www.newspenguin.com/news/articleView.html?idxno=22618) — **뉴스펭귄** · 12-22 11:42
   - 권고안은 기업 온실가스 감축 촉진 19건, 일회용품 줄이기 등 자원순환 강화 28건, 기후교육·시민참여 활성화... 시민대표단의 77.9%가 '초기에 더 많이 감축하는 방식'을 택했지만, 지난 8월…
-- [녹색전환연구소 '10대 기후 전망' 발간, "한국 재생에너지 도입 속도 4배로 높여야"](https://www.businesspost.co.kr/BP?command=article_view&num=455016) — **비즈니스포스트** · 12-22 10:54 · 에너지 전환 / energy transition
-  - 현재 2030년 국가 온실가스 감축목표(NDC) 달성 여부도 불투명하다고 지적했다. 2030 NDC를 달성하려면 2018년 대비 온실가스 배출량이 40% 줄어야 하는데 지난해 한국의 온실가스 배출량…
 - [기업 92% 온실가스 감축목표 수립···비용 부담에 실행 지연](https://www.thereport.co.kr/news/articleView.html?idxno=94587) — **더리포트** · 12-22 10:26
   - 기업들의 온실가스 감축목표 수립은 확산했지만, 이를 실제 사업계획과 투자 결정에 반영하는 수준은 상대적으로 낮은 것으로 나타났다. 감축목표와 경영 현장의 실행 사이에 차이가 있다는 분석이다....
 - [신한자산운용 "기업 37.6%, 온실가스 감축 계획보다 더뎌"](https://www.joongangenews.com/news/articleView.html?idxno=572769) — **중앙이코노미뉴스** · 12-22 09:54
@@ -167,6 +168,8 @@ modified: 2026-12-22T12:22+09:00
 - [전 세계 식물 탄소흡수량 시간 단위 추정한다…UNIST AI 개발](https://www.newsis.com/view/NISX20261222_0003918641) — **뉴시스** · 12-22 08:59
   - 전 세계 식물이 광합성을 통해 흡수하는 탄소량을 1시간 단위로 추정할 수 있는 인공지능(AI) 기술이... 것"이라며 "온실가스 공간정보 구축과 탄소중립 정책 수립에도 활용할 수 있을 것으로 기대한…
   - 관련 보도 2건: [아시아경제](https://view.asiae.co.kr/article/2026122209031550906), [서울경제](https://www.sedaily.com/article/20129550?ref=naver)
+- [전 세계 식물 탄소 흡수량 1시간 단위로 추정… AI로 오차 최대 32% 줄여](https://biz.chosun.com/science-chosun/science/2026/12/22/ALBE5NYL3FAEDFYRMTGWOXPVFA/?utm_source=naver&utm_medium=original&utm_campaign=biz) — **Chosunbiz** · 12-22 13:17
+  - 인공지능(AI) 모델을 개발했다. 식물이 기후 변화에 적응하는 과정과 폭염에 따른 광합성량 감소 등을... 기준자료로, 온실가스 공간정보 구축과 탄소 중립 정책 수립에도 활용될 수 있을 것”이라고…
 - ["AI로 전 세계 식물 탄소 흡수량 1시간마다 추정한다"](https://www.yna.co.kr/view/AKR20261222087600057?input=1195m) — **연합뉴스** · 12-22 11:38
   - UNIST, AI 모델 '어댑트' 개발…24년 치 추정 자료도 구축 식물이 광합성으로 흡수하는 탄소량을 보다... 자료"라며 "온실가스 공간정보 구축과 탄소중립 정책 수립에도 활용할 수 있을 것"이…
 - [‘식물 탄소흡수량’ 1시간마다 측정하는 AI기술 개발](https://www.newstree.kr/article/view/ntr202612220005) — **뉴스;트리** · 12-22 11:34
@@ -186,19 +189,20 @@ modified: 2026-12-22T12:22+09:00
 - [실패까지 배운 AI…복잡한 에너지 공정 최적화 ‘믿고 쓴다’](https://news.google.com/rss/articles/CBMic0FVX3lxTE1lOGJHd29kblBoSV9IVzVRWnlMU2ZTZTl5MllJQzY3eG5oU1hRR3lFMi1sT2NsRUdjZlFVZ1NhOFpFSW0xYllLekxnV2tIY2l2bnZmbnB2WkdZdnBlNTQyMVFKUFpvMmttZXVrX1ZyeHVtR03SAXZBVV95cUxOVDE5c0FzWTlGRjQ5RjdzYnQ2eGtKbGx5OWh1Vl9HZDRjdDBuOWRrNlU2QVRpSi1DaFppUjFDTVRCQ0VyVU9zeVM3N0I3NjFGV0N3VTRyNkZnWWlsUE41OWw5ZmJKRTcwU3l4R296RHFqcUJkcjN3?oc=5) — **에너지타임뉴스** · 12-22 09:43
 - ["AI, 전 세계 식물의 탄소 흡수량 1시간 단위로 추적"…UNIST, 광합성 추...](https://www.aitimes.kr/news/articleView.html?idxno=43349) — **인공지능신문** · 12-22 08:34
   - 기준자료로, 온실가스 공간정보 구축과 탄소 중립 정책 수립에도 활용될 수 있을 것"이라고 밝혔다. 이번 연구는 물리 법칙과 데이터 기반 AI를 결합해 자연현상의 복잡한 변화를 정량적으로 분석하는 과…
-- [AI 데이터센터 전력 수요 급증…美 온실가스 감축 2035년까지 정체 전망｜Global Money Club](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1odHAxYzdyZFVRSmpQaVVqV0duZHUydF85MV9IMTJkUUpRNWxaWnBOTy1laVVmWmpUUGtfdlp4eVhRQWluWXZLRWlYMDNVa3RHRE96MDQ0TXE4eHc?oc=5) — **중앙일보** · 12-21 23:11
 
 ---
 
 ## ESS
 
-### 국내 · 70건
+### 국내 · 71건
 
 - [SK온, 현대글로비스와 손잡고 북미 ESS 물류 경쟁력 강화](https://news.google.com/rss/articles/CBMibEFVX3lxTFBNSm4xX25paERLWXg4QTJKa2RuSXdtbGZaQUFhZ0txWkY0c2lFMkNRaGJSNVFQSDliUnc4UVQxXzNReDExSEd6a25BcVJGN1ZJRlpqb1ZkUExaaXpjU0VoeUdkTDdYWlBvR3hmXw?oc=5) — **중도일보** · 12-22 08:07
-  - 관련 보도 57건: [한스경제](http://www.hansbiz.co.kr/news/articleView.html?idxno=896960), [파이낸스스코프](https://news.google.com/rss/articles/CBMiakFVX3lxTE51TDgzdHNxV1VLc2s1RlRPWTh6ejlJOXhueHZObXU1cGJNWV9QZHcwb3VDYmM0Um53RlliUHgySmU5UEZjMmZkLWJiSU1sMHIyVV9tVnRVN0Y3cEx1X3JzUWdFdDUyd2hPX3c?oc=5), [에너지플랫폼뉴스](http://www.e-platform.net/news/articleView.html?idxno=108120), [파이낸셜뉴스](https://www.fnnews.com/news/202612220811510078), [글로벌이코노믹](https://www.g-enews.com/view.php?ud=2026122208110387139bf6e4b2_1), [인사이트코리아](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hQnl0clNVNnY2UFdaSWR3V01COHlPSEU1eWZINWFHbWQ5cjlsRXNTeGNYUjVLUDVJRzdBa1M0TURmMkFjWURyd2JLYXQtUnBfazktc21IWjU0UnFKc3UyUmNqQzRVNmo1Ny01cVY2RmFCU0E?oc=5), [뉴시스](https://www.newsis.com/view/NISX20261222_0003918519), [이코노뉴스](http://www.econonews.co.kr/news/articleView.html?idxno=449009), [엠투데이](https://www.autodaily.co.kr/news/articleView.html?idxno=603179), [이데일리](https://www.edaily.co.kr/News/Read?newsId=02709286645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article), [이투데이](https://www.etoday.co.kr/news/view/2663744), [머니투데이](https://www.mt.co.kr/industry/2026/12/22/2026122208030513511), [직썰](https://www.ziksir.com/news/articleView.html?idxno=157910), [뉴스드림](http://www.newsdream.kr/news/articleView.html?idxno=124920), [신아일보](https://www.shinailbo.co.kr/news/articleView.html?idxno=5097869), [더팩트](https://news.tf.co.kr/read/economy/2404005.htm), [서울타임즈뉴스](https://www.seoultimes.news/news/article.html?no=2000103834), [이로운넷](https://www.eroun.net/news/articleView.html?idxno=99927), [마이데일리](https://www.mydaily.co.kr/page/view/2026122208520682850), [연합뉴스](https://www.yna.co.kr/view/AKR20261222034800003?input=1195m), [파이낸셜포스트](https://www.financialpost.co.kr/news/articleView.html?idxno=308069), [Businesskorea](https://www.businesskorea.co.kr/news/articleView.html?idxno=284333), [뉴스케이프](http://www.newscape.co.kr/news/articleView.html?idxno=126696), [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9USnpwei01aGtWWU9JUWRBVU9rMGM5ME1aNFhNQUpmRjluWG14S2JJZ1pGeGNEWGR5V3c3S3VkSWduNEY4QWo2MURVTk95ZEpZWTZWTThaNWlBb2xW?oc=5), [ASK Inno](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuS05yVzd1MFJSMXJFVDNjYU81UGVRQTZ2b1FIaXdrVXp1X0l2NG1VaFNaQWpNc0tsYkoycExpbkFDUTdENWw1VVVUNA?oc=5), [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=516584), [데이터뉴스](http://www.datanews.co.kr/news/article.html?no=148297), [디일렉](https://www.thelec.kr/news/articleView.html?idxno=67192), [뉴스투데이](https://www.news2day.co.kr/article/20261222500053), [브릿지경제](https://www.viva100.com/article/20261222500205), [서울경제TV](https://www.sentv.co.kr/article/view/sentv202612220037), [에너지신문](https://www.energy-news.co.kr/news/articleView.html?idxno=230810), [디지털데일리](https://www.ddaily.co.kr/page/view/2026122209204268499), [뉴스락](http://www.newslock.co.kr/news/articleView.html?idxno=143127), [뉴스퀘스트](https://www.newsquest.co.kr/news/articleView.html?idxno=307565), [SBS Biz](https://biz.sbs.co.kr/article_hub/20000354272?division=NAVER), [CEO스코어데일리](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GYlNoaGxpb2xMWTZVTWd6X29hOF95ZjRlY01obU1TVGJGMXZwU3ZRNUhpNlF1YlZxaExueXdFbVBQSEFYb0tFeElPZldPVW5lWHpZR213VWdVMmN1bnl0bWV5RXZJWEVh?oc=5), [쿠키뉴스](https://www.kukinews.com/article/view/kuk202612220028?mtm_campaign=naver), [IT비즈뉴스](https://www.itbiznews.com/news/articleView.html?idxno=235509), [FETV](https://www.fetv.co.kr/news/articleView.html?idxno=315784), [위키리크스한국](https://news.google.com/rss/articles/CBMicEFVX3lxTE5OMHBIOFY3SW5WZG5qbVVnVjlMSS1DZEV1cHRZOVRyT3R6aXhIdGFPblZSU3ZEMm1rZjFKUGZSZU5qVlVRb0dOeXU1UURiY1BObHJHZXFEZTcxNGRUTE5rZWFaTzFqU0xZT0ZXc0RQSmI?oc=5), [노컷뉴스](https://www.nocutnews.co.kr/news/6625348?utm_source=naver&utm_medium=article&utm_campaign=20261222101048), [라이센스뉴스](https://www.lcnews.co.kr/news/articleView.html?idxno=213474), [IT조선](https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU3JSenhVWVBhN09URGRKdFV4SWxZMjlIWEJDVXBqNkpnUDB6dlAwZXg5YnZMYzMwS05tZldOWXhfMmVDZ2dCWGtXMXVoS21HMllEQ3dwZV9rR3lSOEtMZk1FbHdYSm1WUEpHZ3NXZm3SAXRBVV95cUxNNmJQZm5aS2VyczlZV25zZnlDY3dNUmhlTjVOU0hBYXU0bXVVRTNhVUJGY2NpX2FFWGJYcVZRLUZmWnRMd1g1eWtwWlVlemF4SmN1MGZIaS1jeUpaQW13c0VkVnZfd3JGdlVRNjljaldTRnkzMg?oc=5), [딜라이트닷넷](https://www.delighti.co.kr/news/articleView.html?idxno=127188), [워크투데이](http://www.worktoday.co.kr/news/articleView.html?idxno=94246), [뉴스저널리즘](https://news.google.com/rss/articles/CBMia0FVX3lxTFBJbF9LOFJvbmxlX0V4Ylo1Z3U0ME4xSXZ4TDBGQ3c0Q3g5bFUtbFJIZnV4OTE5NWI1cTVmTXFJTmZCNTN5dFU5aVZYeGUtbW1rRkJ0eXhPRzAzS3Q1M25xNy1lV1QzaW40dTMw?oc=5), [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16ay1MVVdJdUxjYWVfSFlBZ2lxU3hiWFVSQWpndXNiMUtDaUJRRkxtRFQwdHhDR19BMzVQWDZidnM1QTh0ZFh0NjJHSVJ2Zw?oc=5), [메가경제](https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577015838290), [비즈니스포스트](https://www.businesspost.co.kr/BP?command=article_view&num=455011), [SR타임스](http://www.srtimes.kr/news/articleView.html?idxno=221042), [디지털포스트](https://news.google.com/rss/articles/CBMia0FVX3lxTFAyQWhHVUphMVptWlFsdXktYXhGNzdPOE9HVjZqTi1uNk1jUE1ERmR0bHFzb3ZoQWhNdmNPa1BjdTB1Q01MaFdJTnZPQmlBM2ctcXRRYkVQclM2SE1kd2VBMHNuY2ZpRUFqd2s0?oc=5), [메트로신문](https://www.metroseoul.co.kr/article/20261222500156), [대한경제](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221036447090359), [기계신문](https://www.mtnews.net/news/articleView.html?idxno=26903), [Korea IT Times](https://www.koreaittimes.com/news/articleView.html?idxno=160411), [투데이에너지](https://www.todayenergy.kr/news/articleView.html?idxno=307363)
+  - 관련 보도 58건: [한스경제](http://www.hansbiz.co.kr/news/articleView.html?idxno=896960), [파이낸스스코프](https://news.google.com/rss/articles/CBMiakFVX3lxTE51TDgzdHNxV1VLc2s1RlRPWTh6ejlJOXhueHZObXU1cGJNWV9QZHcwb3VDYmM0Um53RlliUHgySmU5UEZjMmZkLWJiSU1sMHIyVV9tVnRVN0Y3cEx1X3JzUWdFdDUyd2hPX3c?oc=5), [에너지플랫폼뉴스](http://www.e-platform.net/news/articleView.html?idxno=108120), [파이낸셜뉴스](https://www.fnnews.com/news/202612220811510078), [글로벌이코노믹](https://www.g-enews.com/view.php?ud=2026122208110387139bf6e4b2_1), [인사이트코리아](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hQnl0clNVNnY2UFdaSWR3V01COHlPSEU1eWZINWFHbWQ5cjlsRXNTeGNYUjVLUDVJRzdBa1M0TURmMkFjWURyd2JLYXQtUnBfazktc21IWjU0UnFKc3UyUmNqQzRVNmo1Ny01cVY2RmFCU0E?oc=5), [뉴시스](https://www.newsis.com/view/NISX20261222_0003918519), [이코노뉴스](http://www.econonews.co.kr/news/articleView.html?idxno=449009), [엠투데이](https://www.autodaily.co.kr/news/articleView.html?idxno=603179), [이데일리](https://www.edaily.co.kr/News/Read?newsId=02709286645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article), [이투데이](https://www.etoday.co.kr/news/view/2663744), [머니투데이](https://www.mt.co.kr/industry/2026/12/22/2026122208030513511), [직썰](https://www.ziksir.com/news/articleView.html?idxno=157910), [뉴스드림](http://www.newsdream.kr/news/articleView.html?idxno=124920), [신아일보](https://www.shinailbo.co.kr/news/articleView.html?idxno=5097869), [더팩트](https://news.tf.co.kr/read/economy/2404005.htm), [서울타임즈뉴스](https://www.seoultimes.news/news/article.html?no=2000103834), [이로운넷](https://www.eroun.net/news/articleView.html?idxno=99927), [마이데일리](https://www.mydaily.co.kr/page/view/2026122208520682850), [연합뉴스](https://www.yna.co.kr/view/AKR20261222034800003?input=1195m), [파이낸셜포스트](https://www.financialpost.co.kr/news/articleView.html?idxno=308069), [Businesskorea](https://www.businesskorea.co.kr/news/articleView.html?idxno=284333), [뉴스케이프](http://www.newscape.co.kr/news/articleView.html?idxno=126696), [뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9USnpwei01aGtWWU9JUWRBVU9rMGM5ME1aNFhNQUpmRjluWG14S2JJZ1pGeGNEWGR5V3c3S3VkSWduNEY4QWo2MURVTk95ZEpZWTZWTThaNWlBb2xW?oc=5), [ASK Inno](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuS05yVzd1MFJSMXJFVDNjYU81UGVRQTZ2b1FIaXdrVXp1X0l2NG1VaFNaQWpNc0tsYkoycExpbkFDUTdENWw1VVVUNA?oc=5), [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=516584), [데이터뉴스](http://www.datanews.co.kr/news/article.html?no=148297), [디일렉](https://www.thelec.kr/news/articleView.html?idxno=67192), [뉴스투데이](https://www.news2day.co.kr/article/20261222500053), [브릿지경제](https://www.viva100.com/article/20261222500205), [서울경제TV](https://www.sentv.co.kr/article/view/sentv202612220037), [에너지신문](https://www.energy-news.co.kr/news/articleView.html?idxno=230810), [디지털데일리](https://www.ddaily.co.kr/page/view/2026122209204268499), [뉴스락](http://www.newslock.co.kr/news/articleView.html?idxno=143127), [뉴스퀘스트](https://www.newsquest.co.kr/news/articleView.html?idxno=307565), [SBS Biz](https://biz.sbs.co.kr/article_hub/20000354272?division=NAVER), [CEO스코어데일리](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GYlNoaGxpb2xMWTZVTWd6X29hOF95ZjRlY01obU1TVGJGMXZwU3ZRNUhpNlF1YlZxaExueXdFbVBQSEFYb0tFeElPZldPVW5lWHpZR213VWdVMmN1bnl0bWV5RXZJWEVh?oc=5), [쿠키뉴스](https://www.kukinews.com/article/view/kuk202612220028?mtm_campaign=naver), [IT비즈뉴스](https://www.itbiznews.com/news/articleView.html?idxno=235509), [FETV](https://www.fetv.co.kr/news/articleView.html?idxno=315784), [위키리크스한국](https://news.google.com/rss/articles/CBMicEFVX3lxTE5OMHBIOFY3SW5WZG5qbVVnVjlMSS1DZEV1cHRZOVRyT3R6aXhIdGFPblZSU3ZEMm1rZjFKUGZSZU5qVlVRb0dOeXU1UURiY1BObHJHZXFEZTcxNGRUTE5rZWFaTzFqU0xZT0ZXc0RQSmI?oc=5), [노컷뉴스](https://www.nocutnews.co.kr/news/6625348?utm_source=naver&utm_medium=article&utm_campaign=20261222101048), [라이센스뉴스](https://www.lcnews.co.kr/news/articleView.html?idxno=213474), [IT조선](https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU3JSenhVWVBhN09URGRKdFV4SWxZMjlIWEJDVXBqNkpnUDB6dlAwZXg5YnZMYzMwS05tZldOWXhfMmVDZ2dCWGtXMXVoS21HMllEQ3dwZV9rR3lSOEtMZk1FbHdYSm1WUEpHZ3NXZm3SAXRBVV95cUxNNmJQZm5aS2VyczlZV25zZnlDY3dNUmhlTjVOU0hBYXU0bXVVRTNhVUJGY2NpX2FFWGJYcVZRLUZmWnRMd1g1eWtwWlVlemF4SmN1MGZIaS1jeUpaQW13c0VkVnZfd3JGdlVRNjljaldTRnkzMg?oc=5), [딜라이트닷넷](https://www.delighti.co.kr/news/articleView.html?idxno=127188), [워크투데이](http://www.worktoday.co.kr/news/articleView.html?idxno=94246), [뉴스저널리즘](https://news.google.com/rss/articles/CBMia0FVX3lxTFBJbF9LOFJvbmxlX0V4Ylo1Z3U0ME4xSXZ4TDBGQ3c0Q3g5bFUtbFJIZnV4OTE5NWI1cTVmTXFJTmZCNTN5dFU5aVZYeGUtbW1rRkJ0eXhPRzAzS3Q1M25xNy1lV1QzaW40dTMw?oc=5), [www.dt.co.kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16ay1MVVdJdUxjYWVfSFlBZ2lxU3hiWFVSQWpndXNiMUtDaUJRRkxtRFQwdHhDR19BMzVQWDZidnM1QTh0ZFh0NjJHSVJ2Zw?oc=5), [메가경제](https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577015838290), [비즈니스포스트](https://www.businesspost.co.kr/BP?command=article_view&num=455011), [SR타임스](http://www.srtimes.kr/news/articleView.html?idxno=221042), [디지털포스트](https://news.google.com/rss/articles/CBMia0FVX3lxTFAyQWhHVUphMVptWlFsdXktYXhGNzdPOE9HVjZqTi1uNk1jUE1ERmR0bHFzb3ZoQWhNdmNPa1BjdTB1Q01MaFdJTnZPQmlBM2ctcXRRYkVQclM2SE1kd2VBMHNuY2ZpRUFqd2s0?oc=5), [메트로신문](https://www.metroseoul.co.kr/article/20261222500156), [대한경제](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221036447090359), [기계신문](https://www.mtnews.net/news/articleView.html?idxno=26903), [Korea IT Times](https://www.koreaittimes.com/news/articleView.html?idxno=160411), [투데이에너지](https://www.todayenergy.kr/news/articleView.html?idxno=307363), [코리아리포트](https://www.koreareport.co.kr/news/articleView.html?idxno=56294)
 - [SK온, 현대글로비스와 美 ESS 배터리 물류 손잡는다](https://view.asiae.co.kr/article/2026122208114583300) — **아시아경제** · 12-22 08:11
   - SK온은 미국 조지아 공장 일부 라인을 ESS용 LFP 배터리 라인으로 바꿀 계획이다. 지난 10월에는 북미 ESS 화재 안전성 시험 표준인 UL 9540A 평가 항목을 충족해, 인접 컨테이너로 불…
   - 관련 보도 1건: [아주경제](https://www.ajunews.com/view/20261222080714700)
+- [ESS 해킹 땐 전력망 흔들린다…기후부, 배터리 3사·VPP 기업과 보안 점...](https://www.fnnews.com/news/202612221258413350) — **파이낸셜뉴스** · 12-22 13:13 · 전력망
+  - 재생에너지 확대로 에너지저장장치(ESS)가 전력망 운영의 핵심 설비로 떠오르면서, 정부가 업계와 함께 ESS 사이버 보안 체계 점검에 나선다. 기후에너지환경부는 23일 서울 영등포구 한국전력 전력기…
 - [“ESS 보안, 전력망 안전과 직결”…AI 사이버공격 대응 점검](https://www.segye.com/newsView/20261222503199?OutUrl=naver) — **세계일보** · 12-22 12:03 · 전력망
   - 기후부, 23일 ESS 보안 점검회의 한전·전력거래소·배터리 3사 참석 원격 접속·제어·통신 보안 기준 발굴 통합발전소, 12개 보안 항목 관리 예정 비상시 민관 협력 절차도 점검 정부가 에너지저장…
 - [ESS 생산부터 전력망 운영까지…사이버 위협 대응체계 점검](https://www.mediapen.com/news/view/1146443) — **미디어펜** · 12-22 12:02 · 전력망
@@ -217,8 +221,6 @@ modified: 2026-12-22T12:22+09:00
   - SK온이 현대글로비스의 물류망을 탑재하고 미국 에너지저장장치(ESS) 사업의 경쟁력을 강화한다. 22일 SK온에 따르면 전날 현대글로비스와 '북미 ESS 및 전기차 배터리 공급망 경쟁력 강화를 위한…
 - [SK온, 현대글로비스와 배터리 물류 동맹···美 ESS 시장 공략 가속](http://www.enewstoday.co.kr/news/articleView.html?idxno=2507106) — **이뉴스투데이** · 12-22 09:48
   - SK온이 현대글로비스와 배터리 제조 및 글로벌 물류 역량을 결합해 북미 에너지저장장치(ESS) 시장 공략에 속도를 낸다. SK온은 21일 서울 종로구 SK온 관훈캠퍼스에서 현대글로비스와 '북미 ES…
-- [韓·美이어 폴란드에서도 '46시리즈' 양산…LG엔솔 "ESS 통합 생산체계로 유럽 공략 박차"](https://www.theguru.co.kr/news/article.html?no=111337) — **더구루** · 12-22 09:42
-  - LG에너지솔루션은 파우치형 배터리 중심이던 생산 품목을 에너지저장장치(ESS) 배터리에 이어 차세대 원통형 배터리까지 확대하며 유럽 시장 대응력을 높인다는 방침이다. 22일 LG에너지솔루션 폴란드…
 
 ### 해외 · 23건
 
@@ -362,6 +364,30 @@ modified: 2026-12-22T12:22+09:00
 - [냉장 설비 친환경 냉매로 바꾸면 설치비 최대 70% 지원](https://news.google.com/rss/articles/CBMib0FVX3lxTFBhWFRobks5aVZxejd0c1Vjd2JnOG9COHQ2NXBpeG1OMFMwb2ZsY1gwQXlCaVFFYl9vTFl1RTF6ZG02WVVOcHhmOUdNQTdiSGtvbk8yUmJ2TjVGbUMtRTA1a093R0M0WF9KQWV6ZGdCMA?oc=5) — **피플투데이** · 12-21 16:50
 - [내년 냉매 규제 본격화··· 삼성·LG·현대차 '친환경 전환' 속도전](https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308422) — **그린포스트코리아** · 12-21 16:36
   - 냉장고와 에어컨 냉매가 지구 온난화 요인의 하나로 지목되고 있다. 오존층 보호를 위해 프레온가스의... 내년 가정용 냉장고와 자동차 에어컨 등을 시작으로 2032년까지 온실효과가 큰 냉매의 사용이…
+
+> [!warning]- 수집 실패 22건
+> - 탄소시장 / carbon market(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 탄소시장 / carbon market(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 국제감축 / Article 6(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 국제감축 / Article 6(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 배출권거래제 / ETS(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 배출권거래제 / ETS(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - NDC(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - NDC(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - CBAM(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - CBAM(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 자발적 탄소시장 / VCM(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 자발적 탄소시장 / VCM(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - AI 온실가스(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - ESS(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - ESS(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 전력망(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 메가특구특별법(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 탈석탄(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 에너지 전환 / energy transition(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 에너지 전환 / energy transition(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 냉매(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 냉매(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
 
 ## 지난 클리핑
 
