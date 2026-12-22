@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-22
-modified: 2026-12-22T11:37+09:00
+modified: 2026-12-22T11:50+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-22 11:37 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-22 11:50 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-22|12-22 클리핑]] — 기사 **239건** (국내 161 · 해외 78)
+> [!example] [[radar/news/2026/12-22|12-22 클리핑]] — 기사 **241건** (국내 163 · 해외 78)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -91,6 +91,8 @@ modified: 2026-12-22T11:37+09:00
 - [신한운용, 투자기업 탄소중립 점검…37.6% 감축 이행 지연](https://www.press9.kr/news/articleView.html?idxno=90691) — **PRESS9** · 12-22 09:30
   - 회신 기업 중 110개사(91.7%)가 온실가스 감축목표를 수립했으며 이 중 104개사는 2030년까지의 단기 감축계획도 마련했다. 다만 감축 이행 관련 문항에 응답한 109개사 중 41개사(37.…
   - 관련 보도 1건: [매일일보](https://www.m-i.kr/news/articleView.html?idxno=2033894)
+- ["시민이 제안한 기후정책 70건, 정부 외면 막을 장치 없어"](https://www.newspenguin.com/news/articleView.html?idxno=22618) — **뉴스펭귄** · 12-22 11:42
+  - 권고안은 기업 온실가스 감축 촉진 19건, 일회용품 줄이기 등 자원순환 강화 28건, 기후교육·시민참여 활성화... 시민대표단의 77.9%가 '초기에 더 많이 감축하는 방식'을 택했지만, 지난 8월…
 - [녹색전환연구소 '10대 기후 전망' 발간, "한국 재생에너지 도입 속도 4배로 높여야"](https://www.businesspost.co.kr/BP?command=article_view&num=455016) — **비즈니스포스트** · 12-22 10:54 · 에너지 전환 / energy transition
   - 현재 2030년 국가 온실가스 감축목표(NDC) 달성 여부도 불투명하다고 지적했다. 2030 NDC를 달성하려면 2018년 대비 온실가스 배출량이 40% 줄어야 하는데 지난해 한국의 온실가스 배출량…
 - [기업 92% 온실가스 감축목표 수립···비용 부담에 실행 지연](https://www.thereport.co.kr/news/articleView.html?idxno=94587) — **더리포트** · 12-22 10:26
@@ -110,8 +112,6 @@ modified: 2026-12-22T11:37+09:00
   - 한국 정부는 지난해 11월 2035년 온실가스 배출량을 2018년 순배출량보다 53\~61% 줄이겠다는 목표를 확정했다. 재생에너지 보급과 산업용 연료·원료의 저탄소 전환이 주요 감축 수단이다. 제조…
 - [기후위기가 금융 손실로…"은행·보험사 기후위험 정량화 확대"](https://www.esgeconomy.com/news/articleView.html?idxno=17857) — **ESG경제** · 12-21 14:36
   - 정부가 제시한 2035년 건물 부문 온실가스 감축 목표는 2018년 대비 53.6\~56.2%다. 감축 목표를 달성하기 위한 에너지 효율 개선 정책과 탄소배출 관련 규제가 강화되면 노후 오피스와 상업…
-- [\[ESG 랭크\] 도시·개발공사 탄소감축 성적표...당진 1위·과천 꼴찌](http://www.hansbiz.co.kr/news/articleView.html?idxno=896699) — **한스경제** · 12-21 13:38
-  - 공사는 2023년 온실가스 감축 이행실적 보고서에서 시민 이용시설의 운영 여건 등을 배출목표 미달 사유로 제시한 바 있다. 과천도시공사도 온실가스 감축을 위한 시설 개선에 착수했다. 지난해 5월..…
 
 ### 해외 · 9건
 
@@ -166,6 +166,8 @@ modified: 2026-12-22T11:37+09:00
 - [전 세계 식물 탄소흡수량 시간 단위 추정한다…UNIST AI 개발](https://www.newsis.com/view/NISX20261222_0003918641) — **뉴시스** · 12-22 08:59
   - 전 세계 식물이 광합성을 통해 흡수하는 탄소량을 1시간 단위로 추정할 수 있는 인공지능(AI) 기술이... 것"이라며 "온실가스 공간정보 구축과 탄소중립 정책 수립에도 활용할 수 있을 것으로 기대한…
   - 관련 보도 2건: [아시아경제](https://view.asiae.co.kr/article/2026122209031550906), [서울경제](https://www.sedaily.com/article/20129550?ref=naver)
+- ["AI로 전 세계 식물 탄소 흡수량 1시간마다 추정한다"](https://www.yna.co.kr/view/AKR20261222087600057?input=1195m) — **연합뉴스** · 12-22 11:38
+  - UNIST, AI 모델 '어댑트' 개발…24년 치 추정 자료도 구축 식물이 광합성으로 흡수하는 탄소량을 보다... 자료"라며 "온실가스 공간정보 구축과 탄소중립 정책 수립에도 활용할 수 있을 것"이…
 - [‘식물 탄소흡수량’ 1시간마다 측정하는 AI기술 개발](https://www.newstree.kr/article/view/ntr202612220005) — **뉴스;트리** · 12-22 11:34
   - 국내 연구진이 식물의 탄소흡수량을 1시간 단위로 측정할 수 있는 인공지능(AI) 기술을 개발했다. 폭염과... 기준자료”라며 “온실가스 공간정보 구축과 탄소 중립 정책 수립에도 활용될 수 있을 것”…
 - [AI 데이터센터부터 재생에너지까지… 에너지 인프라 투자 속도](https://www.pressman.kr/news/articleView.html?idxno=105082) — **프레스맨** · 12-22 11:08
@@ -184,8 +186,6 @@ modified: 2026-12-22T11:37+09:00
 - ["AI, 전 세계 식물의 탄소 흡수량 1시간 단위로 추적"…UNIST, 광합성 추...](https://www.aitimes.kr/news/articleView.html?idxno=43349) — **인공지능신문** · 12-22 08:34
   - 기준자료로, 온실가스 공간정보 구축과 탄소 중립 정책 수립에도 활용될 수 있을 것"이라고 밝혔다. 이번 연구는 물리 법칙과 데이터 기반 AI를 결합해 자연현상의 복잡한 변화를 정량적으로 분석하는 과…
 - [AI 데이터센터 전력 수요 급증…美 온실가스 감축 2035년까지 정체 전망｜Global Money Club](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1odHAxYzdyZFVRSmpQaVVqV0duZHUydF85MV9IMTJkUUpRNWxaWnBOTy1laVVmWmpUUGtfdlp4eVhRQWluWXZLRWlYMDNVa3RHRE96MDQ0TXE4eHc?oc=5) — **중앙일보** · 12-21 23:11
-- [데이터센터 때문에 리투아니아 결제망 멈췄던 날](https://www.newspenguin.com/news/articleView.html?idxno=22611) — **뉴스펭귄** · 12-21 18:06
-  - 한국에서는 지난달 수능에서 AI 스마트안경을 이용한 부정행위가 사회 문제로 떠오른 한편, 정부가 주도하는... 우리가 뿜어낸 온실가스가 지구를 데우고, 그렇게 심해진 더위가 데이터센터를 쓰러뜨리고,…
 
 ---
 
@@ -255,20 +255,19 @@ modified: 2026-12-22T11:37+09:00
   - 관련 보도 3건: [신아일보](https://news.google.com/rss/articles/CBMicEFVX3lxTE5NTV9HNUc0UWZWNDJBWWw5RkZsYTN1QXkwN2p2U0RJdmZXNlRNT29qNEU4dk1jdGlpd05JN2w5YXlzN184Q0dLeE02MUEzTEZscG43OUdoMjVub0VZRUR3dFlXYWN0V3ZzZFVtSmZlZFg?oc=5), [더팩트](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvLXlybEhoWFBKSkxtSldSX1AxVDBqOGs4TGQ2U3AxM3NodWJrMGFsTXEzdjF5VWhJcnV3UzMwQ0c4ZXFnLUdKQ3VqbjVETkI0X1VMT21ZcVN6aHlwOUxzc1JVSmlhVFQ5dGJmbUVFWdIBbkFVX3lxTE5IT0xuQ2tVUlpvZE9GaWt0UE42RDhuZlh2RldaRm9mRFp1ZDIwNGdZdjlKM0NhVURRUDl2YjBOdEJNMnh0eWFxdERHU0NuYnhBYmxfYUdPbWl4YlE0WVloMEo5NnVTZmtMUXQyY2dn?oc=5), [더팩트](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VDVUQjd4WEI2WlVNNXJIaDI5a1lrdHlOTm5iY0x0T3A0ZVNqYTdUVHFaTmpSMTRpMWl6c3dab0tFaVQ4STgtZjlTQWJyX0VMQXQwXzBfMkh4cXZyRUZz?oc=5)
 - [“서버부터 전력망까지”…AI 데이터센터가 삼키는 구리-증권플러스](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpVWZic1BNMG9hbHQ5aUNNZGR6d21oczZlamhoclBBbjRnUGw3ak9HbHJOaVhXSVpTaGRtelhaZmYwOFByb3JvX081RUFFSTM5R3BOcFQzRQ?oc=5) — **증권플러스** · 12-21 00:55
   - 관련 보도 1건: [이데일리](https://www.edaily.co.kr/News/Read?newsId=03532566645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article)
+- [해상풍력 25GW 시대 연다…민관, 공급망·전력망 혁신 주문](https://news.google.com/rss/articles/CBMibEFVX3lxTFAzbVh1b2k4RklrNi1rYWpTZ0ExTGp4UE9QVHhMR3BLbldHOENLUjFTUXlhVVV5M3Z3LURjeW1POUg1M2ktZ1ZfenFjX2hGUFFyMFpGT1NpZUdmX0tFTWRaQV9pcldBUXRRZnVEatIBcEFVX3lxTFBBY0NTdERqQmdCUEd3S2lwVGtVWFhmZ3lQTzZ2cEhFMldFSlBfd3dIMzhudldyd2dhOWVFbWQ5Qnc2eGZVMm15SGtBR3ZXb2d4QkdNamhWUW8tREVTdTJyRU9HblJjZE9aODQ1TS1RUzY?oc=5) — **전기신문** · 12-22 10:00
 - [지구 종말 대비하나...샘 올트먼, 전력망·방공호 갖춘 '요새형' 별장 건설](https://www.ytn.co.kr/_ln/0104_202612220958487281) — **YTN** · 12-22 09:58
   - 인공지능 발전으로 인한 인류 멸망 경고와 사회적 반감이 커지는 가운데, 오픈AI의 샘 올트먼 최고경영자가 방공호까지 갖춘 요새형 별장을 짓고 있는 것으로 알려졌습니다. 현지시간 21일 뉴욕포스트에…
 - [데이터센터 철회 작년의 2배, 전력망 한계 드러나](https://news.google.com/rss/articles/CBMia0FVX3lxTE1oeFZ1NkVzMmdUWVFORmFwN0tuTE1GMWkwUm42Vkcxd2Y0NDlIYVpyUFdlSHEyU2VoUXhEempWQmthVDE2UDhfbFZ4Q2xYWHc4UWVrZURqRU52anh5VmV0aHp0Mk5pWTFLR1Aw?oc=5) — **kmjournal** · 12-22 09:57
 - [전력망 현대화·재생에너지 연계로 변압기 라디에이터 시장 2035년까지 성장](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRm1laE9vSi1ickFORkpndzdDSmVFbGdDWlRuc0o1ME5ETE1LM1cwdWFCWlB2SVo3U0dCZnFRTVhnOWtFYUpXRkFvcUtPOWVFbGZFZkFYSWJ3YWpwUjkyOER5b19iUW1LSURwX2daejlUTVVzMjZkbkpOeFgwQ3RYeEo2YmxvN2EzaWxqSnpOeERwb0hZcTNsOC04aUtOd3RNenFzanFyN2J0Yk81UG1abEJ4YmNzVG4ycGo0TUJRMU9HSjlVdzF6NTRzbDJndjFER3BvZjktc1k?oc=5) — **IndexBox** · 12-22 08:11
 - [김정현 남원시의원, 햇빛소득마을 전력망 확충 촉구](https://www.newscj.com/news/articleView.html?idxno=3459384) — **천지일보** · 12-21 21:24
   - 전북지역의 전력망 포화와 신규 변전소 건설 지연이 사업 확대의 걸림돌로 지목되고 있다. 발전시설을 설치할 부지와 사업에 참여할 주민이 확보되더라도 생산된 전력을 수용할 전력망이 부족하면 발전사업을…
+- [CenterPoint, 휴스턴 전력망 성장으로 고객 비용 50억 달러 절감 가능성 제시](https://news.google.com/rss/articles/CBMingFBVV95cUxOaHlTSEUwZW9teTEza3pHZ3ZGUFpYSlREeVNNeHJRTlgydXk5a1ZaQ0xRWVBONHZ4cXNUUUxzazBIbXBObTdOQzViRVc1Si1HYmdOdGtRQ1E3UTBBbk9UTmQ3LWFYYTJjeGpaVDBUc0NpVC1zZ1ZUZ0tBc2tkRlJacEtXcXFNcWtGcEJ3ZUhBVGxEQXl1VTRNQ05VUDZKUQ?oc=5) — **Securities.io** · 12-21 21:22
 - [에너지 공기업, 전력망·기술·안전 기반 확충…지역사회 상생도 과제](https://weekly.hankooki.com/news/articleView.html?idxno=7199961) — **주간한국** · 12-21 20:42
   - ◇ 이번 주 전력수급 안정 전망…수도권 전력망 확충 추진 전력거래소는 21일부터 오는 24일까지 전력수요가... 한국전력공사(이하 한전)는 이날 '국가기간 전력망 확충 특별법'에 따른 동서울변환소…
 - [송전선 한계 앞에서 발전소·소비지 배터리가 하는 일](https://www.vegannews.co.kr/news/article.html?no=427238) — **비건뉴스** · 12-21 20:10
   - 한국전력은 신남원변전소 ESS 자료에서 에너지저장장치가 송전망을 직접 대체하는 설비는 아니며, 전력망의 한계를 보완하는 수단이라고 밝혔다. 발전지 배터리는 선로로 나가는 전력을 시간대별로 조절하고,…
 - [\[2026송년특집\] 산경e뉴스 선정 10대 뉴스, 1위 ‘발전 5사 재통합’...전력망 병목·기후부 첫 국감 등 격동의 한 해](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aUkRzR3A5RFptYTIwdlVudHRnUDFDVmhJa05wcE1Eakh4am5JMWRsZGZDNEhqYVVEeGhBX0VwOEFzMFJiNWd6LTdteEJ0WDJWQWFnN0hXRFV3Z2lwbkdlSWtmQXdobjA?oc=5) — **산경e뉴스** · 12-21 19:47
-- [고속도로 공간 활용 ‘전력망 구축’ 도전… 기술 융합으로 엔지니어링...](https://www.kyeongin.com/article/1777265) — **경인일보** · 12-21 19:20
-  - ‘고속도로·전력망 공동건설’이라는 새로운 역사에 도전장을 냈다. 서현은 한국도로공사 최근 도로교통연구원의 ‘고속도로 기반 전력망 공동건설 정책·기술 적용성 및 사업화 추진방안 연구’를 국토연구원 주…
-- [(주)서현, 고속도로·전력망 도전… 기술 융합으로 여는 엔지니어링의 새 지평](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CYlNhZ1ZBRFg3UEpmYnFWVWJfZHZoOEdWX0N1YUlZN1pGdDNrcE5JQ1V6dGFra1FsbklpXzZfRFR2WjdLdmNaMmhKekVuM0ZPZmc?oc=5) — **경인일보** · 12-21 19:19
 
 ---
 
@@ -299,13 +298,13 @@ modified: 2026-12-22T11:37+09:00
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 14건
+### 국내 · 16건
 
-- [성복임 경기도의원, ‘경기도 31개 시·군 재생에너지 전환 실행방안’ 연구 마무리](https://news.google.com/rss/articles/CBMibkFVX3lxTE5jQXUzeFQ0LWlfMFM3TElqWm5jcFRMVTJqR3A0ckVWeEFnNG9oWDFIbVBWY3NnTzAxWWxfak1QMXhlT2lUXy1PVC1kdGxZekpvZWZTa1VpbEVETEd4el9haUdDbjRVX0N4R3oyV2xR?oc=5) — **서프라이즈뉴스** · 12-22 10:29
-  - 관련 보도 1건: [화성저널](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKdkxteEw4M1BqbzRVcG95azhBN0tVZmw2QUdPZy13QUZvLTMxRnNuS2wtdlhGV3lwNEFFZzh3VnV2bGpWREMtWFZkMUFmVHpYcmVHcDV3ZmRPMTRGNzFuMk9sRDlVQQ?oc=5)
 - [충북도, '탈탄소·에너지 대전환' 2040 환경정책 청사진 마련](https://www.daejonilbo.com/news/articleView.html?idxno=2322284) — **대전일보** · 12-21 17:46
   - 충북도가 2040년까지 18조7200억원을 투입해 탄소중립과 에너지 전환, 녹색산업 육성 등을 추진하는 중장기 환경정책 청사진을 마련했다. 도는 21일 도청 여는마당에서 환경계획 수립협의회와 환경정…
-  - 관련 보도 1건: [동양일보](https://www.dynews.co.kr/news/articleView.html?idxno=879512)
+  - 관련 보도 2건: [동양일보](https://www.dynews.co.kr/news/articleView.html?idxno=879512), [금강일보](https://www.ggilbo.com/news/articleView.html?idxno=1201087)
+- [성복임 경기도의원, ‘경기도 31개 시·군 재생에너지 전환 실행방안’ 연구 마무리](https://news.google.com/rss/articles/CBMibkFVX3lxTE5jQXUzeFQ0LWlfMFM3TElqWm5jcFRMVTJqR3A0ckVWeEFnNG9oWDFIbVBWY3NnTzAxWWxfak1QMXhlT2lUXy1PVC1kdGxZekpvZWZTa1VpbEVETEd4el9haUdDbjRVX0N4R3oyV2xR?oc=5) — **서프라이즈뉴스** · 12-22 10:29
+  - 관련 보도 2건: [화성저널](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKdkxteEw4M1BqbzRVcG95azhBN0tVZmw2QUdPZy13QUZvLTMxRnNuS2wtdlhGV3lwNEFFZzh3VnV2bGpWREMtWFZkMUFmVHpYcmVHcDV3ZmRPMTRGNzFuMk9sRDlVQQ?oc=5), [일간경기](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MbVJadXpUeDZjUlRzNE5oQmJ0LVBVamdUYl9zTzVQVFdjM1BBWV9RVDVfTjctazJMWXU5b3FsMVVWODV4T3EyaUZWOVdqQU5HeWRSVml6TlVIMXJ3R19kenlDQ2NlQi01?oc=5)
 - [민주당 기후행동의원모임 ‘비상’, 에너지 전환 현장 점검](https://www.naeil.com/news/read/613314?ref=naver) — **naeil.com** · 12-22 11:00
   - 대응을 위한 실질적인 입법·정책과제를 발굴해 나가겠다”고 말했다. ‘비상’은 앞으로도 에너지 전환과 산업·지역의 변화 과정에서 발생하는 현장의 과제를 지속적으로 살피고 국회 차원의 해법을 모색할 계…
 - [염태영·박지혜 의원, 기후·에너지 전환 현장 점검](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yOUNUUU1LOFViWHktMTFCa1hHcmhrWmJ0WlM5enBoSEVOdDNIQjZTOHNGUXFzUGItdEpIY2Q2R25GNWp6YkR1TUdoS3RZVGRkc2VvSG5XdVZ3dEZWWUpMUE0tMGpqUTVpUUVR?oc=5) — **일간투데이** · 12-22 09:16
