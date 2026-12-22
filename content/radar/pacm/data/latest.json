@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-22T09:25+09:00",
+  "fetched_at": "2026-12-23T07:57+09:00",
   "source": "https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html",
-  "count": 45,
+  "count": 46,
   "records": [
     {
       "type": "PoA",
@@ -587,6 +587,21 @@
         "ACM0002 ver. 12"
       ],
       "reductions": 269278
+    },
+    {
+      "type": "PA",
+      "ref": "8474",
+      "registered": "2012-12-07",
+      "title": "Maracanã Small Hydropower Project",
+      "url": "https://cdm.unfccc.int/Projects/gotoProj?id=DNV-CUK1354249083.31",
+      "host_parties": [
+        "Brazil"
+      ],
+      "other_parties": [],
+      "methodologies": [
+        "AMS-I.D. ver. 17"
+      ],
+      "reductions": 17183
     },
     {
       "type": "PA",

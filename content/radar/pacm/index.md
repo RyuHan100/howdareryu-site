@@ -2,14 +2,15 @@
 title: PACM
 description: UNFCCC CDM → Article 6.4 (PACM) 전환·등록 승인 활동 목록. 매일 자동 갱신, 최근 30일 변경 하이라이트.
 tags: [PACM, Article6.4, CDM, 탄소시장, 모니터링]
-date: 2026-12-22
-modified: 2026-12-22T09:25+09:00
+date: 2026-12-23
+modified: 2026-12-23T07:57+09:00
 ---
 
 > 출처: [UNFCCC CDM — Activities transitioned to A6.4](https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html) · [UNFCCC 전환 안내](https://unfccc.int/process-and-meetings/the-paris-agreement/paris-agreement-crediting-mechanism/CDM_transition)  
-> 마지막 확인: **2026-12-22 09:25 KST** · 마지막 변경: **2026-12-12** · 총 **45건** (PoA 16 · PA 29) · 연간 추정 감축량 합계 **15,516,516 tCO₂e**
+> 마지막 확인: **2026-12-23 07:57 KST** · 마지막 변경: **2026-12-23** · 총 **46건** (PoA 16 · PA 30) · 연간 추정 감축량 합계 **15,533,699 tCO₂e**
 
-> [!success]+ 최근 30일 내 변경 5건 (신규 5 · 삭제 0 · 수정 0)
+> [!success]+ 최근 30일 내 변경 6건 (신규 6 · 삭제 0 · 수정 0)
+> - **2026-12-23** 🆕 신규 전환 승인 — [PA 8474] [Maracanã Small Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=DNV-CUK1354249083.31) (Brazil)
 > - **2026-12-12** 🆕 신규 전환 승인 — [PA 9372] [Power Generation through Wind Energy at Gul Ahmed Wind Power Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2) (Pakistan)
 > - **2026-12-12** 🆕 신규 전환 승인 — [PA 9370] [Power Generation through Wind Energy at Metro Power Company Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05) (Pakistan)
 > - **2026-12-05** 🆕 신규 전환 승인 — [PoA 9626] [DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX) (Rwanda)
@@ -60,6 +61,7 @@ modified: 2026-12-22T09:25+09:00
 | 🆕 ==9372== | 2012-12-31 | ==[Power Generation through Wind Energy at Gul Ahmed Wind Power Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2)== | Pakistan | United Kingdom of Great Britain and Northern Ireland | ACM0002 ver. 13 | 93,783 | 2026-12-12 |
 | 🆕 ==9370== | 2012-12-31 | ==[Power Generation through Wind Energy at Metro Power Company Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05)== | Pakistan | United Kingdom of Great Britain and Northern Ireland | ACM0002 ver. 13 | 96,005 | 2026-12-12 |
 | 6560 | 2012-12-24 | [Patrind Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=KEMCO1340946734.9) | Pakistan | - | ACM0002 ver. 12 | 269,278 | 2026-09-22 |
+| 🆕 ==8474== | 2012-12-07 | ==[Maracanã Small Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=DNV-CUK1354249083.31)== | Brazil | - | AMS-I.D. ver. 17 | 17,183 | 2026-12-23 |
 | 7093 | 2012-08-27 | [Los Cocos Wind Farm Project](https://cdm.unfccc.int/Projects/gotoProj?id=RWTUV1346059974.32) | Dominican Republic | - | ACM0002 ver. 12 | 54,183 | 기준선 |
 | 3370 | 2012-05-11 | [Amman Ghabawi Landfill Gas to Energy Project](https://cdm.unfccc.int/Projects/gotoProj?id=TUEV-SUED1265645036.88) | Jordan | Portugal | ACM0001 ver. 11 | 212,064 | 기준선 |
 | 5416 | 2011-12-13 | [Biogas Support Program - Nepal Activity-4](https://cdm.unfccc.int/Projects/gotoProj?id=RWTUV1321020993.82) | Nepal | Netherlands, Italy, Denmark, Finland, Sweden, Luxembourg, Switzerland, Austria, Germany, Belgium, Japan, Norway, Spain | AMS-I.E. ver. 4 | 56,487 | 기준선 |
@@ -75,6 +77,7 @@ modified: 2026-12-22T09:25+09:00
 
 | 일자 | 구분 | 유형 | Ref | 사업명 | 상세 |
 |---|---|---|---|---|---|
+| 2026-12-23 | 신규 | PA | 8474 | [Maracanã Small Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=DNV-CUK1354249083.31) |  |
 | 2026-12-12 | 신규 | PA | 9372 | [Power Generation through Wind Energy at Gul Ahmed Wind Power Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2) |  |
 | 2026-12-12 | 신규 | PA | 9370 | [Power Generation through Wind Energy at Metro Power Company Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05) |  |
 | 2026-12-05 | 신규 | PoA | 9626 | [DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX) |  |
