@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-24
-modified: 2026-12-24T10:45+09:00
+modified: 2026-12-24T11:43+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-24 10:45 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-24 11:43 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-24|12-24 클리핑]] — 기사 **174건** (국내 92 · 해외 82)
+> [!example] [[radar/news/2026/12-24|12-24 클리핑]] — 기사 **181건** (국내 99 · 해외 82)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -36,6 +36,7 @@ modified: 2026-12-24T10:45+09:00
 
 ### 해외 · 12건
 
+- [Da Nang's forest carbon stocks exceed 35 million tonnes](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzg2M1N1bktoTll0dkhfUklXTmhVVkk3elN1eVFyQnVQeDVtR1BjY193WHFJcmNGX3RQVXBqSjE2MnFzMjctX3hvc3dpY3ljWU9wRzN2RDlTRnVjSlk4dU4xcTByX0tvTmZSUVgxeXBYWU5pMklwSS14Szc4NXYtdE9DWWpNYWd1VGc?oc=5) — **Vietnam Economic Times** · 12-24 09:00
 - [Carbon Desk Daily: WCI Cuts Auction Supply 14%, RWE Sued Again](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tUENPX19VUGVENWNUV1BpT0tLVUhDRE5ZNTY1NkREYjRJdWJRdVpxVDBjaHlSSWR1bEVlOVd1bEhCcjJDMzZKWm9iOU1sNFFFRl9CZ0RCSHdLUmZyVG00eVZkMkJYdw?oc=5) — **ESG News** · 12-24 06:51
 - [FG Reaffirms Commitment To Strengthening Carbon Market](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WNHozNk5RREt5UXdjLTlGdnNpZ3N5cGF3NmIydXlqcVEwQV9oc1NTNXR6SHAwaFhRcTJRRnhNZXltT3VReVVVZzZhNFJXRmRFYjNHYzdJUFBFYWZTcHNNQVAyTlB3Rzl1ZEh6eWZpNno2NVJseXpiWUJHTXRudW8?oc=5) — **https://thefact.ng/** · 12-24 06:39
 - [FG Strengthens Carbon Market, Targets Greater Value from Critical Minerals](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUQ2bmNzc0F0VzVSbWtwT2tvQ0l1Vm1tbnFRT2k5M19nUTVkOVJPakFtQ2Q3U3l3Tkl3NjRFR2w0dkgzVkpfV2pqRXV1SHpKY2JTeWhMSGxDMFI1M0c4M2JwUEY4aXR5enBIM0ZKYnpBd3ZoOUR1ejdqVnczRVk1N2gyZlhMZW5udWtWQkVpNlVfZXVlUlJsam12bDJWekVXVU12X3ExaFdneXh3?oc=5) — **Energy Focus Report** · 12-24 05:22
@@ -47,17 +48,18 @@ modified: 2026-12-24T10:45+09:00
 - [Carbon market deadlock put green investments in limbo, think tank warns](https://news.google.com/rss/articles/CBMidkFVX3lxTE9jOVloRE42QmJLN0VJQktBXy1hb3J5dUxmUUxBM1g1UzZOTTNPNFNrQzFCUGVub3lnR254Y2Q5VXpuYkhzY1pMZlIyZ0NWSjZRdUJUQm1nNEZJMl9FTUNobjhtYkNwTGRxMEk0Q0QyRW53UE1yMmc?oc=5) — **EU Perspectives** · 12-23 22:24
 - [India can't afford to have doubts raised about its carbon credits](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUFpibWxYQ283bGNGdkloazhqaVl3WklxRmRkWWlQMFptWWptaVBGc01VLXBmbW5mTUFSenRldFNDdnhVNjQ3QTJfdDhINVRlYTJhNDBsYk1wYk9LRzRISHkxZE9SNTZaZkJaMDE5SVVyYy15NmdZcHZIMjU4OGtmWWRYSk9KcnF1cDNYWFV3R21mRWZxS0dpTDlLVU92NlVpMnVKUExUd3ZrQUFqRkgtd2RwMEp1cTNwejZwX1Y5cERyMUFPU0xjeVNB0gHPAUFVX3lxTE9yeVlobWt4ZzNuN3M4V1lVb2JDVGltc3VEZ2ZaSXBpckd5TFd1VkdMc1JDelFSN2hqR0c4THMxd3N1cDhqaThuajBqWkFJRnV1anZpQzFIWFJQRWcxSFdLbGlLVWNLeUlNSGF2dm5NWEY5dW4tZnVHQ2ZLSDdGYmM3QWhqYTJZR3NBZVdWSzZWRzNQUDFJMTZXT2NYZlA1QzAybTQ3UVIyVlFBeFlIcjRQNlZ6NEpqSlF1SGpENGNjd1pvT1RUeEpRa1g4UGhsQQ?oc=5) — **Livemint** · 12-23 19:30 · 자발적 탄소시장 / VCM
 - [Canada Opens Carbon Capture Credit to Ontario](https://news.google.com/rss/articles/CBMicEFVX3lxTE80Qk15LUFORDItb05ScW1rT3ZCSWM2Vm9rcnpoTG5uM3BISlA0LTZRYkM1b1dOaXVwOXp1ZU55UURPeGNMZndONnZraU1PX0VId1JNbWVLMEJyMXAtMEZKcDM3bVNITDl6M0ZVOEJwbW0?oc=5) — **ESG News** · 12-23 18:59
-- [Bangladesh’s Carbon Market Diplomacy: A New Climate Finance Opportunity or a Test of Sovereignty?](https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzN2ZHJxRGttaWZzNGE0d3ZSejkzdWZZOExSeEVIVmVJZTYzcnlhSW1sSU82VlhZbHBhanRwcUZZV0JaUjdnTXpzLW5HSkRNdTZ6elZsQnBvVTBURVRUVGJJbjhzWTctY2lnN2JzUTI0TTdrcFg1YmNiQWJ1MEIxVU1jdm1YS0l3ZUdzdXJ6b21keWJQZWZTUUoxRkF2Z3AxckZ6TW9YREY4eVZ1Tkh1YQ?oc=5) — **The Diplomatic Insight** · 12-23 18:57 · 국제감축 / Article 6
 
 ---
 
 ## 국제감축 / Article 6
 
-### 국내 · 5건
+### 국내 · 6건
 
 - [수도권매립지관리공사, 카자흐스탄 매립가스 발전사업 본격 추진](https://www.kmaeil.com/news/articleView.html?idxno=663209) — **경인매일** · 12-23 12:46
   - 카라사이 매립가스 발전사업은 알마티주 카라사이구에 위치한 아이테이 생활폐기물 매립장에서 발생하는 매립가스를 포집해 전력을 생산하는 온실가스 국제감축사업이다. 해당 매립장은 약 203㏊ 규모로 하루…
   - 관련 보도 2건: [브레이크뉴스](http://www.breaknews.com/1263199), [기호일보](https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045034)
+- [수도권매립지공사, 카자흐 알마티 주정부와 '매립가스 발전사업' 협약](https://weekly.hankooki.com/news/articleView.html?idxno=7200504) — **주간한국** · 12-24 11:10
+  - 카라사이 매립가스 발전사업은 카자흐스탄 알마티주 카라사이구에 위치한 아이테이 생활폐기물 매립장에서 발생하는 매립가스를 포집해 전력을 생산하는 온실가스 국제감축사업이다. 해당 매립장은 약 203ha(…
 - [해외 산림 감축실적 이중계산 막는다…국제감축사업 운영표준안 의결](https://www.youngnong.co.kr/news/articleView.html?idxno=73057) — **한국영농신문** · 12-23 22:00 · NDC
   - 산림청은 정부대전청사에서 '제42차 탄소흡수원증진위원회'를 열고 '산림분야 국제감축사업 운영표준안'을 심의·의결했다고 지난 16일 밝혔다. 산림분야 국제감축사업은 개발도상국에서 산림이 다른 용도로…
 - [흔들리는 2030 기후목표…싱가포르 배출 정점 7년 지연, 영국 청정전력 95% 목표 후퇴](https://www.impacton.net/news/articleView.html?idxno=31251) — **임팩트온** · 12-23 16:20 · NDC · 자발적 탄소시장 / VCM
@@ -87,8 +89,10 @@ modified: 2026-12-24T10:45+09:00
 
 ## NDC
 
-### 국내 · 8건
+### 국내 · 9건
 
+- [\[온실가스 100만톤클럽 시즌4\] AI 반도체 탄소배출에 극빈층 수만명 증가...](https://www.newspenguin.com/news/articleView.html?idxno=22625) — **뉴스펭귄** · 12-24 11:14 · AI 온실가스
+  - 생산시설 확대 등을 고려해 중장기 온실가스 감축 목표의 방향도 검토하고 있다. 이러한 감축 노력에도 두 기업의 국내 온실가스 배출량은 최근 3년간 매년 증가했다. 앞으로 반도체 생산시설이 더 확대되…
 - [\[해외브리핑\] 호주, 2030·2035년 온실가스 감축목표 달성 어려울 전망](https://www.esgeconomy.com/news/articleView.html?idxno=17899) — **ESG경제** · 12-24 09:14
   - 인도 재무부는 국가 온실가스 감축목표(NDC)를 달성하는 데 2조5000억 달러(약 3347조 원)의 투자가 필요하며, 탄소중립 실현을 위해서는 22조 달러(약 2경 9460조 원) 이상의 투자가…
 - [동서발전, 울산 공영주차장 태양광으로 연간 1650t 온실가스 감축 추진](https://www.m-i.kr/news/articleView.html?idxno=2034905) — **매일일보** · 12-23 22:44
@@ -144,8 +148,10 @@ modified: 2026-12-24T10:45+09:00
 
 ## 자발적 탄소시장 / VCM
 
-### 국내 · 3건
+### 국내 · 4건
 
+- [\[ESGX 이슈 5\] 한국 기업지배구조 평가 세 계단 상승…공동 5위](https://www.etoday.co.kr/news/view/2665022) — **이투데이** · 12-24 11:00
+  - 올해 온실가스 t당 45싱가포르달러로 인상한 탄소세를 2030년까지 50\~80싱가포르달러 수준으로 높이고 국제 탄소크레딧 활용 등을 통해 감축목표 달성을 추진할 방침이다. 일본, 재활용 산업 금융지…
 - [한화 건설부문, 친환경 공사장 서울시장 표창..다른 건설사는?](http://www.choicenews.co.kr/news/articleView.html?idxno=174310) — **초이스경제** · 12-24 09:54
   - 대우건설은 탄소감축인증 절차까지 진행하면서 기술의 환경적 효과를 입증하는 기반을 한층 강화했으며, 향후 탄소크레딧을 확보해 해외 사업장의 온실가스 배출량 상쇄 등에 활용하는 방안도 추진할 계획이다.…
 - [“글로벌 스마트도시 표준, 안산에서 완성”…시 승격 40년의 대전환](https://www.hani.co.kr/arti/area/area_general/1293339.html) — **한겨레** · 12-23 14:50
@@ -162,11 +168,13 @@ modified: 2026-12-24T10:45+09:00
 
 ## AI 온실가스
 
-### 국내 · 12건
+### 국내 · 13건
 
 - [정부, 2035년 물류 AI 활용률 70%로…물류경쟁력 세계 10위권 목표](https://sports.hankooki.com/news/articleView.html?idxno=6945794) — **스포츠한국** · 12-23 16:12
   - 정부가 물류산업의 인공지능(AI) 전환과 글로벌 공급망 위기 대응을 골자로 한 중장기 물류정책 청사진을... 친환경 물류 전환을 위해서는 중장기 온실가스 감축 방향을 마련하고 육상·해상·항공 분야의…
   - 관련 보도 1건: [뉴데일리 경제](https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350248.html)
+- [전력 인프라엔 '뭉칫돈', 탄소제거는 위축…AI가 가른 2026 기후테크 명...](https://www.esgeconomy.com/news/articleView.html?idxno=17903) — **ESG경제** · 12-24 11:34
+  - 2026년 기후테크 산업의 핵심 화두는 인공지능(AI) 데이터센터 확산에 따른 전력 수요 급증과 이에 대응할... 온실가스 감축을 넘어 기후변화의 영향을 예측하고 피해에 대응하는 기후 적응 기술도…
 - [「듄」 작가가 실리콘밸리 AI 제왕들을 봤다면…](https://www.fortunekorea.co.kr/news/articleView.html?idxno=55234) — **포춘코리아** · 12-24 08:40
   - 현재 데이터센터 전력의 약 60%는 석탄과 천연가스 발전에서 나온다. 관련 탄소 배출량은 2030년까지 70% 늘어날 전망이다. 지난 8월 기준 미국에서 데이터센터에 전력을 공급하기 위해 계획 중인…
 - [데이터센터가 바꾼 발전시장…민자 발전주에 돈 몰렸다](https://www.pinpointnews.co.kr/news/articleView.html?idxno=517527) — **핀포인트뉴스** · 12-24 08:18
@@ -241,33 +249,35 @@ modified: 2026-12-24T10:45+09:00
 
 ## 전력망
 
-### 국내 · 18건
+### 국내 · 21건
 
 - [한전, 전력망·AI 혁신 성과로 산업부 장관표창](https://www.pinpointnews.co.kr/news/articleView.html?idxno=517519) — **핀포인트뉴스** · 12-24 08:12
   - 한국전력공사(한전)이 국가기간 전력망 확충과 전력산업의 인공지능(AI) 전환, 해외 청정에너지 시장 개척... 한전은 국가기간 전력망 확충 특별법 제정을 뒷받침해 기존 13년이 소요되던 전력망 건설…
-  - 관련 보도 2건: [워크투데이](http://www.worktoday.co.kr/news/articleView.html?idxno=94376), [뉴스락](http://www.newslock.co.kr/news/articleView.html?idxno=143376)
+  - 관련 보도 3건: [워크투데이](http://www.worktoday.co.kr/news/articleView.html?idxno=94376), [뉴스락](http://www.newslock.co.kr/news/articleView.html?idxno=143376), [미디어펜](https://www.mediapen.com/news/view/1146964)
 - [한전, K-혁신성장 유공 산업부 장관표창… 전력망·AI·해외수주 인정](https://news.google.com/rss/articles/CBMicEFVX3lxTFBjVDdxQldUNWo4MTVqTzZjMllRX2N2UEltUzJLSzE0Q3lNb2gyMUlEZXNRQldKNGUyV3JLSzZlS1hIMnNLbnlWMXJkLTRZRGh1UWRzZ0dzUVlLekt2WmdURVl3UTg1M0F2bHZwclNxR1Y?oc=5) — **에너지코리아뉴스** · 12-24 09:02
   - 관련 보도 2건: [팝콘뉴스](http://www.popcornnews.net/news/articleView.html?idxno=145403), [뉴시스](https://www.newsis.com/view/NISX20261224_0003922479)
+- [美, 중국산 변압기·전력망 핵심장비 수입규제 가속](https://www.yna.co.kr/view/AKR20261224073700009?input=1195m) — **연합뉴스** · 12-24 11:28
+  - 변압기와 전력망 핵심 장비의 수입을 제한하는 방안을 추진한다. 24일(현지시간) 블룸버그 통신에 따르면 미 에너지부는 도널드 트럼프 대통령의 행정명령을 이행하기 위해 외국산 변압기와 전력망 핵심 부…
+  - 관련 보도 1건: [KBS 뉴스](https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747432&ref=A)
+- [美 최대 전력망 감시기구, 데이터센터 신규 전력망 연결 중단 촉구](https://www.theguru.co.kr/news/article.html?no=111476) — **더구루** · 12-24 10:40
+  - PJM 용량 경매 미달되며 전력 수급 불균형 우려 커져 2029년 공급 목표보다 16.3GW 부족…대형 원전 16기 수준 미국 최대 전력망 운영사 PJM인터커넥션의 독립 감사기구가 "데이터센터 전력…
+  - 관련 보도 1건: [Investing.com 한국어](https://news.google.com/rss/articles/CBMicEFVX3lxTE5uN2F5eVRkbGFkYUtiZ0VwOGpPVGF1R1FCM2NpbmRwQ2F3Mzl2dXNSVmY5N3lkendBaGFyeldMaWlTM1JUaXNodXd4RVk3MXhFcUNHazZsUC1HOWx5azFSN1V0XzZNQktjdVlNT0NMZUE?oc=5)
 - [\[초점\] 美 전력망 안보 심사 강화…韓 전력기기 3사에 새 변수](https://news.google.com/rss/articles/CBMiggFBVV95cUxPblg2dXhMXzhabHh6Uk4wUlliUUJpdzl2Y1htb19rWF9DaUJtX2I3U0pzeGxSNnhVd01yYldNbmo2NWZVRllxOHI3OG5JOHhDUk9ENHpwNHRXYzg2YzBDZmgtYlRkS2xNaV83M1lPMkw3RVdlaTN1MU1rakpNUWZNY1ZR?oc=5) — **글로벌이코노믹** · 12-24 09:08
   - 관련 보도 1건: [글로벌이코노믹](https://www.g-enews.com/view.php?ud=2026122408535710249a1f309431_1)
 - [이세돌 "사이버공격, 먼나라 일 아냐…금융 넘어 전력망도 위협"](https://www.yna.co.kr/view/AKR20261223134100017?input=1195m) — **연합뉴스** · 12-23 15:51
   - 'AI 안전 공감 토크콘서트'서 언급…"발생 확률 낮아도 대비해야" 이세돌 울산과학기술원(UNIST) 특임교수는 인공지능(AI) 주권 확보의 시급성을 강조하며 국가 기반시설을 위협하는 사이버 공격에…
   - 관련 보도 1건: [매일경제 마켓](https://news.google.com/rss/articles/CBMiUkFVX3lxTE16NlpkaDV4VkxQbmp3bW9KNG81UWpGU2dzbEJNWXZDakVnRWpRZEZjbHZGQVN2Sld4bS1GdFNnSWhvZUM4UEY3VEFJU01MRU5wZEE?oc=5)
+- [전력망 확충부터 AI·해외사업까지···한전, 혁신성장 공로 인정](https://www.newsway.co.kr/news/view?ud=2026122411371094159) — **뉴스웨이** · 12-24 11:38
+  - 한국전력이 전력망 확충과 인공지능(AI) 기반 전력산업 혁신, 해외 청정에너지 사업 확대 등의 성과를... 한전은 국가기간 전력망 확충 특별법 제정을 지원해 기존 13년이 걸리던 국가기간 전력망 건…
+- [송전망 지연에 조기폐지까지...동해안 석탄발전, 합리적인 보상방안 절실](https://www.ajunews.com/view/20261224112019838) — **아주경제** · 12-24 11:24 · 탈석탄
+  - \[사진\=이동원 기자\] 동해안 전력망 구축 지연이 해를 넘겨 장기화하는 가운데 정부가 ‘2040년 석탄발전 폐지’ 로드맵을 발표하면서, 강원 동해안 민간 석탄화력발전소들의 경영 부담이 가중되고 있다.…
+- [美, 中·러 겨냥 전력망 장비 수입규제 추진…韓 변압기 업계 수혜 기대](https://www.ajunews.com/view/20261224101900696) — **아주경제** · 12-24 10:46
+  - 외국산 전력망 장비의 도입을 제한하는 방안을 추진한다. 인공지능(AI) 데이터센터 증설 등으로 미국의... 23일(현지시간) 인베스팅닷컴에 따르면 미 에너지부는 이날 외국산 변압기와 인버터 등 기간…
 - [초고속 충전·전력 연계 기대… 그리드위즈·보성파워텍 '기지개'](https://www.pinpointnews.co.kr/news/articleView.html?idxno=517637) — **핀포인트뉴스** · 12-24 10:44
   - 완속·급속 충전 설비 보급뿐 아니라 초고속 충전과 무선충전 기술의 상용화 가능성, 전력망 연계 사업에... 충전 설비와 전력망을 연계하는 사업이 확대되면 그리드위즈와 보성파워텍 등 전력 관련 기업에…
 - ["송전 편식시대 끝" LS일렉트릭 '송·배전' 패키지로 이익개선 1위도약](https://www.catchnews.kr/news/articleView.html?idxno=132002) — **https://www.catchnews.kr/** · 12-24 10:43
   - 그동안 글로벌 전력망 슈퍼사이클의 과실은 수주 단가가 높은 초고압 변압기 중심의 송전 설비 업체가... 미국 내 데이터센터와 전력망 노후화 교체 수요가 맞물리며 배전과 송전 모두 구조적인 성장 국면…
-- [美 최대 전력망 감시기구, 데이터센터 신규 전력망 연결 중단 촉구](https://www.theguru.co.kr/news/article.html?no=111476) — **더구루** · 12-24 10:40
-  - PJM 용량 경매 미달되며 전력 수급 불균형 우려 커져 2029년 공급 목표보다 16.3GW 부족…대형 원전 16기 수준 미국 최대 전력망 운영사 PJM인터커넥션의 독립 감사기구가 "데이터센터 전력…
-- [춘천 20년 숙원 '송전탑 지중화'에 달라지는 후평·만천](http://www.newsroad.co.kr/news/articleView.html?idxno=70203) — **뉴스로드** · 12-24 10:28
-  - 강원특별자치도에 따르면 지중화 사업은 지난해 8월 착공해 2027년 6월까지 지중선로 공사와 기존 전력망 연결을 마치는 것이 목표다. 이후 임시 송전탑 철거와 시운전을 거쳐 같은 해 8월 준공을 예…
-- [AI 몰린 美 전력망 16.3GW 구멍…예비율 8%뿐](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DV1MycDQ1UzNmRzh1VHRRTVZ1dDEzSEZvbnEyZ3N1N3otT1R4dnBPTlF2Tk1TTEhLOVVzeHJhT2RPal83bUY2a3lB?oc=5) — **코인리더스** · 12-24 10:26
-- [전력거래소, 'AI 위원회' 출범…전력시장·계통 운영 지능화 속도](https://www.businesskorea.co.kr/news/articleView.html?idxno=284598) — **Businesskorea** · 12-24 10:12
-  - 한국전력거래소가 재생에너지 확대와 데이터센터 증가로 복잡해진 전력망을 효율적으로 관리하기 위해 인공지능(AI) 기술을 전면 도입한다. 기술적 완성도뿐만 아니라 윤리와 법률적 위험까지 통합 관리하는…
-- [국내 HVDC 케이블의 산실 ‘LS전선 동해사업장… 글로벌 HVDC 시장 이끈다](https://www.mk.co.kr/article/12241967) — **매일경제** · 12-24 09:49
-  - 국가 전력망인 ‘서해안 HVDC(초고압직류송전) 에너지고속도로’ 사업의 핵심 기지를 구축하고 있다.... 서해안에 깔릴 전력망의 핵심 기자재를 만드는 곳은 동해안이다. LS전선은 2009년 동해항과…
-- [\[AI 고속도로\] 美 최대 전력망 감시기관 "신규 데이터센터 연결 중단해야"](https://zdnet.co.kr/view/?no=20261224091535) — **지디넷코리아** · 12-24 09:29
-  - 미국 최대 전력망 독립 감시기관이 신규 데이터센터의 전력망 연결을 중단할 것을 요구했다. 인공지능(AI) 데이터센터 확충에 따른 전력 수요 증가 속도를 발전·송전 인프라 구축이 따라가지 못하면서 전…
+- [\[포커스\] AI로 전력망 지킨다… 전력거래소 ‘AI 위원회’ 공식 출범](https://news.google.com/rss/articles/CBMibkFVX3lxTE5leGZYb19obnZCOGJTblYyNzBKQTZBTEV4My1sdDFBLTFpaU9HUGJHWnJoSGROT3J0YVpBV2M5dFNpaV8wSU5Mb0tfN09EaE1KVzJsdXlucTg5bU81Z29PZV92Yk43QWNHdDdOX013?oc=5) — **산업인뉴스** · 12-24 10:42
 
 ---
 
@@ -307,6 +317,7 @@ modified: 2026-12-24T10:45+09:00
 - [HL만도, 中 탄소제로공장 육성 대상 선정…2030년 재생에너지 전환](https://www.moneystorm.kr/news/articleView.html?idxno=9964) — **https://www.moneystorm.kr/** · 12-23 16:23
   - HL만도는 2030년까지 중국 내 모든 생산공장에서 사용하는 전력을 재생에너지로 전환할 계획이다. 이를 통해 글로벌 완성차 업체의 공급망 환경·사회·지배구조(ESG) 요구에 대응한다는 방침이다. 국…
   - 관련 보도 1건: [더트래커](https://thetracker.co.kr/View.aspx?No=4372012)
+- [영양군, 탄소중립 및 에너지전환 전문가 초청 특강 개최](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xMlIteGRpY28xMHk5YmwyTnBqWjBUdVRGajR4alZUZk5NODhyVFdNNDFZaVA3QWZhbEh2SW9qVlY2ZkNMVGx0Rk1MeUtHY20yRE9IeHBzdlUxOGFha2g4RlBtZnRQQQ?oc=5) — **데일리대구경북뉴스** · 12-24 11:36
 - [이정복號 서부발전, 에너지전환 성과에 인재 확보까지… 혁신경영 강화](http://www.biztribune.co.kr/news/articleView.html?idxno=365041) — **비즈트리뷴** · 12-23 19:34
   - ㅣ 한국서부발전 한국서부발전이 친환경 에너지전환과 인공지능(AI) 기반 혁신에 속도를 내는 동시에 창사 이래 최대 규모 채용으로 미래 인재 확보에 나서고 있다. 이 같은 성과를 바탕으로 이정복 사장…
 - [진해신항∙에너지 전환으로 여는 창원 고용지도...미래 일자리 해법 모색](https://www.newsfreezone.co.kr/news/articleView.html?idxno=725831) — **뉴스프리존** · 12-23 17:52
@@ -322,8 +333,6 @@ modified: 2026-12-24T10:45+09:00
   - 한편 한난은 열에너지 혁신과 탄소중립을 위해 녹색에너지 전환(GX)과 인공지능 전환(AX)으로 미래 성장동력을 확보키로 했다. 한난은 급변하는 에너지 환경에 대응하고 지속 가능한 성장 기반을 마련하…
 - [\[기후위기 기획4\] 에너지 전환, 취약계층에 높은 설치비 문턱](http://news.lghellovision.net/news/articleView.html?idxno=567196) — **LG헬로비전** · 12-23 15:44
   - 앞서 기후위기 기획보도를 통해 연탄과 등유에 의존하는 취약계층의 에너지 전환이 시급하다고 전해드렸습니다. 정부가 태양광을 달고 난방설비를 바꾸는 비용을 지원하고 있지만, 당장 올겨울 연탄값이 걱정인…
-- [ESG금융 2254조원 시대…산업·에너지 전환 자금은 부족](http://www.hansbiz.co.kr/news/articleView.html?idxno=897769) — **한스경제** · 12-23 15:44
-  - 한국사회책임투자포럼 제공 \| 서울\=한스경제 김혜지 기자 \| 국내 ESG(환경·사회·지배구조)금융 시장이 2254조원 규모로 성장했지만 자금 공급이 사회(S) 영역에 편중되면서 산업·에너지 전환을 뒷…
 
 ### 해외 · 16건
 
