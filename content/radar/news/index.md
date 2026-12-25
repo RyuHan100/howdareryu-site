@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-25
-modified: 2026-12-25T10:13+09:00
+modified: 2026-12-25T10:40+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-25 10:13 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-25 10:40 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-25|12-25 클리핑]] — 기사 **125건** (국내 63 · 해외 62)
+> [!example] [[radar/news/2026/12-25|12-25 클리핑]] — 기사 **127건** (국내 63 · 해외 64)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -82,13 +82,14 @@ modified: 2026-12-25T10:13+09:00
 - [\[해외브리핑\] 호주, 2030·2035년 온실가스 감축목표 달성 빨간불](https://www.esgeconomy.com/news/articleView.html?idxno=17899) — **ESG경제** · 12-24 09:14
   - 인도 재무부는 국가 온실가스 감축목표(NDC)를 달성하는 데 2조5000억 달러(약 3347조 원)의 투자가 필요하며, 탄소중립 실현을 위해서는 22조 달러(약 2경 9460조 원) 이상의 투자가…
 
-### 해외 · 5건
+### 해외 · 6건
 
 - [NIMCO trains 30 journalists in climate change reporting](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDVta19hVnpCMzZzZzlTVW9yWUxEbjNOWEZwRldVakY2M0o3SHpGN01ESGlUV0o5M3ktby1sQlphVjBmTWtxSldTY3JCTXNnMFNkMWlWZUs3RzRJNFRHN3dFZWh6RkZjNDU0SVhRSjFyZ3IwNzFuNURjOXVyX2FBalkyMUtrbFdkV1JUVFhHUkJYRDJrdzRF0gGcAUFVX3lxTE1INXFxQ09EMk1PazRrbGlBYzEyOWxZV243cjdjeXJJcUhOOHFBaWx3SFdaZlVnVlBUVlNmTURoLTBMa2JoNEVHYlpLYVZIOHVHVDhCMktTaHlGSFBrTDJ6Q2UtT3pQVThTZmlIcE5XSmVablcwM3JFcUdxTkVXSWd4R2JQV1BPdnNCTndPTXFLOElzWUlyUm4tUmpETQ?oc=5) — **Dhaka Tribune** · 12-25 02:43
 - [Pan African Hub for Climate Change and Disaster Management joins fight against road carnage](https://news.google.com/rss/articles/CBMinAFBVV95cUxOby1Hd2xycG54N0w2U0RXcGlUNDhHNl9qaC0tNFFvRlBOb1JqSGxaM2doVmV5T0hQZTM4dm5VX2plLVJ6Q1NzWnoyaXV2dGtFLVRQS29oOG1XZW9sYkZaT2lHYjFESm5YalA5eVR2c1FrWE9hMnNseFpkeXduVmE4SUtPdkFxelk3WE1JTEV4V0tGaExHQnpicTdvLU4?oc=5) — **MyJoyOnline** · 12-24 21:55
 - [India calls for transparent and equitable global climate stocktake at COP31, seeks accountability on finance and technology transfer](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSGxsbUNlUHFlLWNlcXluNXVXMEh4UWFtYlV0V201RC00QlBrZGhQQWtSX1A2UjVOTWtyLTRUSkgwd2FyM3BQZ0JaaDV4Y213OGl6N2pIU3J2ZEdGQnczNURoRlE5WmVRamI1WXRnS0RhNmZxWGRHbWMzRUZ2emMxSW8tV3B0Tk42MzdQUkV5S2h6MlZlcEY4M3dtMEk3RU42NDk3eHpucDBzNEFodkRIS2V4ZHcyUWN3Rm54SmlQb3ZUVjVSWXhSSFQxRkhVck03eExheGV3Sk9hRUExNlZ6d2xsdDA4UzZkVkFobmdB?oc=5) — **DD News** · 12-24 19:36
 - [Mofosi calls for tighter efforts towards climate resilience](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KWm9jVjdOM0xPWW5aNW9GV0Z2T2Z6UzFST0F5NUE1TkZESG1IX2F6WnJmTHdFSHFYY1B6VWZYM1FVWFU?oc=5) — **Lesotho Times** · 12-24 15:28
 - [Singapore’s emissions peak may slip to 2035 as decarbonization slows](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNzlqc1JMN1AwcE9sZk5kbGxqYi1ic2NFUE5xQV9aVjE0ZmhVdUhTbjlHV2g3aFZ1dkU3cWQtVnhIYm83TUkyQVhSZVFueWdRX0NlQXZod1JPcVV0UkZRR2NXdDl3QWItTlUtMkIyODlaeEJ3cTh1YmVuV3Z5eS14SDlseVhFOG5qUmRoOFozMUp6Q3RU?oc=5) — **Reccessary** · 12-24 12:20
+- [Uganda accelerates locally led climate adaptation](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbnkxVnZvZWd3Z3JrYzJIRndaQ0pTTnkzcTdoT2t2VzFobmZHZy1scjgxRWlETGhLMGV4NzFIRmpWa0JJaDBvbkVHWVhSa084ZVNFSTF0RFl3Wkt2RVpPVnRoZ0h0c3kxcmZQeGRiUE4zNTNmZS04S3Zva3F0ZVFiWmxRU2ZtMVMtWjdmSlk5c0puc3JkS3AwampyQ3ZpVFF5eTJ4eGJVaw?oc=5) — **NewVision.co.ug** · 12-23 22:00
 
 ---
 
@@ -106,8 +107,9 @@ modified: 2026-12-25T10:13+09:00
 
 ## 자발적 탄소시장 / VCM
 
-### 해외 · 4건
+### 해외 · 5건
 
+- [Solowin Holdings Hits Milestone in Carbon Credit Tokenization with Alibaba’s Taobao Shangou](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2dtSzVHbGFEMllFZ0pIME1mUER3bmFEc1d3bkNaT2V3VW1aakNfX3NaaE11TVNXRkxYWXNVRUd4QzVXWEJMeGhUakk1czlsVEtybHZjZDRpaUROR18zREJKU1h4Ukc0QW9JUlRfWjgyaFpFQnY3NzByVlpvNEcyQXZpMzVVSUxVcEVyZnUtNjdLTVkzSjVqcndKMFZLSmtVZ2dEM1dLcFV1WTh3alBzbHJaTQ?oc=5) — **FF News** · 12-25 09:33
 - [Carbon Streaming Announces Executive Changes and Provides Year End Update](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV21QdFpndEpYVV96WFBxX0xGS2lRdkJrTlRTN3B1UHpXWnMzQzE5M0xfRklXWjVPQlM2N3V5c1Fic284NUFtZG1NaGU5alFQTEFZNm9yVXhscy1TajhseHVnb29QN2R4SUFjcnhyMm1XN3pyMUVEUmdFUmVtM2pCSE1ob3NsRm40cFl6RW5felFpVDY0bUJsR2tXZFA1ZVQ4c1d1MWRTMnRZMkMxek1DbFpTSmNLLUUzQ3R2SzNyZy1SQTRvM09aZl9VSl9ma09UODJTRDY0ZVV3ZEhKZnNPT9IB5gFBVV95cUxQcll0cFdyRGhkcV82bFk5UElMTW11ZWRBQzlFUjRiRmNKRXV1LVJNNWF3cjhhNG1VbEQwdFFqOVN5MVFJMEU2aW1rRUZ3TUZ3eWFiV1NCSkJQNFIyMllsWVAxR0RaS0hNWFBlcnEzcEJ1ZGdKczJkYUNHdEoxRV9WSTdJZEtLZHB1SzN5R0I0R0Z6dHAzeW9nRDZwY3J0YTNTYWFzSUlILVY2dkI1RTY5Tkg3N1QwQjdMVC1WNmVMMW1MWlo5Wl8tNVU3ZkYxTVl2RVBpY1VWOUI1cUdYOU02MlRVX3VYUQ?oc=5) — **The Manila Times** · 12-25 08:18
 - [Thailand to charge Corsia carbon tax on international flights](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2JfRnJWVzZQN3JmbkVSUFlFYWQ4Q2J1VWR4Wk9HckNPWnZRZS0wUVpyM1YxOHp4Q0pMOGpCZEdWd0tDajBmdnB5UkNrTkdEZjJRSXhjMFJnUElra25uV3dqQUloMjhvUFd3Y1VLckVhaUYydjlUMGc1M1JIZm9PWkJEc2ZsdjVNNFV1WlJaM250dDR0a3ZiMEVIa2RrVVU2TlRIYW1MQ2VGNlFGSGp4NUFhVQ?oc=5) — **Quantum Commodity Intelligence** · 12-24 21:37
 - [Ghana Becomes First African Nation to Certify 6.57 Million Forest Carbon Credits](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGo0SlZlNEtPSjRFQmVnRm0xd1J5NUZHUHpYblUxc1ViTVRPRlNFcFJVcC1yaWZHaXhzaTlzSFlxbG82RHVON1FTYkpiWFI4djRNbV92WWNxWHJNQl9wbVg2LUlRb0RjbmZKV3Nuak13T2xVMy1KMEF6cV8tUlpkLWYxbWtVSWR6b3VPaDBtTTB0LXA1UTM0TVAyaDJnWjdNb0NEcGZPQVVKeGtCNFdxcmY2enJmME5sdzdWUzhFQ2hJY0tfYTFZcmNNbHBSSmFySWc?oc=5) — **Garowe Online** · 12-24 16:43
@@ -149,11 +151,9 @@ modified: 2026-12-25T10:13+09:00
   - 이용욱 SK온 대표이사 사장(사진)이 북미 시장 내 에너지저장장치(ESS) 시장 점유율 추격에 속도를 내고 있다. \<그래픽 비즈니스포스트\> 이용욱 SK온 대표이사 사장이 배터리팩 자체 생산과 외주생…
 - [LG에너지솔루션, 북미 공장 중심 ESS 배터리 생산 체제 전환 가속](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hLXFwWTlkM1JWRWdkaXZCNmw4VWUwQ3ZVVlpJNFRueU5jTVltTTJ6eExqQzZQY3R4bHJsLUlHUzl1elJkaWhCN0RUc29aWk9CVG5fS0ZRWHNlNlNsWXc?oc=5) — **다나와 자동차** · 12-24 23:57
 - [효성중공업, 245MWh 호주 ESS 첫 출하…'中 동맹' 가동](https://news.google.com/rss/articles/CBMia0FVX3lxTE56LVVDNlBnSFNza1RyT0xHcFVmUU5UNVBEdHQ0cHhDeGdkZUVGQVBKODNtcmV2aFJGOXNGRVBONWFsNzFva3RTdjRmYWgxTFdLNEV1MlRZNlRsbzZMYmNoTzk5MXM4MWtEUWU4?oc=5) — **한국신용신문** · 12-24 18:10
+- [얼티움셀, 미국 테네시 공서 ESS용 LFP 배터리 양산 개시](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzd1RIa3hrazlUaF9LN3ozUWdDVE5taGg4QzVybE1vMERCSUd1UDJfWkdTdVkzQ005b2l4Rk5VMjc1Ymp5WURnTlIxVHY?oc=5) — **다나와 자동차** · 12-24 17:55
+- [배정효 ESS산업진흥회장 "ESS 연계 재생에너지 입찰제 시행돼야"](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WMFhqZ3VKakI5eXFqR2NDVFhpUHh4akR6UHFCZWFLWGx5bjBSVXJMbjAySzRhV2JwQ1pEc0I5RGQwcjByQWFhTWw0SlY4MGN5MXNnR2Zn?oc=5) — **지디넷코리아** · 12-24 16:57
 - [\[2027\] 이차전지, ESS 전환만으론 부족...EV 둔화·PFE 규제 이중고](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNldxRVQ4Y0pPdU1VMEVhRV9ZX0QzX1VCb2JvaVNIb2daRXVxMmN4SHZsUFRxNzRSQkdaOE9ESFByQUNKQW1ub0ZrdkI3aWFsS1Bn?oc=5) — **수도시민경제** · 12-24 16:44
-- [\[2026 배터리·에너지 10대 뉴스\] K배터리 ESS 승부수부터 석유화학 구조재편까지](https://www.news2day.co.kr/article/20261224500038) — **뉴스투데이** · 12-24 16:22
-  - 북미 완성차 업체와 합작체제를 재편하는 한편 에너지저장장치(ESS) 사업을 확대하며 새로운 성장동력 확보에 나섰다. 에너지 업계에서는 중동 전쟁과 호르무즈 해협 봉쇄로 정유·석유화학 업체들이 원료…
-- [에코프로비엠 약보합…3분기 ESS용 소재 매출 전분기보다 173% 늘어](https://www.job-post.co.kr/news/articleView.html?idxno=247786) — **잡포스트** · 12-24 14:56
-  - 에너지저장장치(ESS) 관련 매출이 전 분기보다 173% 늘었다. 회사는 AI 데이터센터 확대에 따른 전력 저장 수요가 ESS와 파워 애플리케이션 부문 매출 증가로 이어졌다고 설명했다. 회사 주력…
 
 ### 해외 · 19건
 
@@ -198,8 +198,7 @@ modified: 2026-12-25T10:13+09:00
   - 미국 정부가 중국산 변압기와 전력망 핵심 장비의 수입을 제한하는 방안을 추진한다. 한국 전력기기 업계에는 상당한 호재가 될 전망이다.인공지능(AI) 데이터센터 건설 확대와 미국의 노후 전력망 교체…
 - [동서발전, 울산 옥동변전소 권역서 분산에너지 특화사업 추진](http://www.e2news.com/news/articleView.html?idxno=337483) — **이투뉴스** · 12-24 14:16
   - 정부가 추진하는 차세대 전력망 확산 정책과도 맞닿아 있다. 동서발전과 한전KDN은 공기업 공동사업체로... AI시대 차세대전력망을 공공이 앞장서 검증하고 지역과 기업이 함께 성장하는 모델을 만들어…
-- [\[2026결산/배터리\] 북미 전기차 빈자리 절반, 전력망이 채웠다](https://www.smartbizn.com/news/articleView.html?idxno=163439) — **스마트비즈** · 12-24 13:46
-  - 공장은 전기차에서 전력망으로, 장부는 적자에서 흑자로 돌아섰다. LG에너지솔루션과 삼성SDI, SK온은 전기차용 라인을 전력망과 데이터센터 옆에 놓이는 에너지저장장치(ESS)용으로 바꿔 갔고, 북미…
+- [화웨이, 전력망 연계형 AIDC 전략 공개… 산업의 미래 제시](https://news.google.com/rss/articles/CBMibEFVX3lxTE00VnVHR3luQzl4Qkh5bVQwOXlUM24xYW5EQnJqLUdGNDR6MENXNzFTSUJIclU5ZlctYWVrUmQzV0NtZ1NlWnVEQkU0Z0RLZzZ0SjhYakdFSTRRS2FWSlJKdTRqRzV6UnZ6d3VqTA?oc=5) — **일간제주** · 12-24 13:47
 
 ---
 
