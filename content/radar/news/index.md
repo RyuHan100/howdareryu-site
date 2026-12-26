@@ -3,15 +3,22 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-26
-modified: 2026-12-26T11:23+09:00
+modified: 2026-12-26T12:24+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-26 11:23 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-26 12:24 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-26|12-26 클리핑]] — 기사 **66건** (국내 33 · 해외 33)
+> [!example] [[radar/news/2026/12-26|12-26 클리핑]] — 기사 **70건** (국내 37 · 해외 33)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
+
+### 국내 · 2건
+
+- [“이란 전쟁 없었으면 어떡할 뻔”…기후위기 대응의 역설 \[이슈+\]](https://www.ekn.kr/web/view.php?key=20261226027568266) — **에너지경제신문** · 12-26 12:06 · NDC
+  - 기후변화 적응을 위한 재원 조달 방안을 둘러싼 오랜 갈등도 해소되면서 각국이 국제 탄소시장에서 조성된 자금을 기후변화 적응 사업에 활용할 수 있게 됐다. 열대우림 보호를 위한 5억달러 규모의 자금…
+- [에너지 예산 37조 투입에도 사업화 0.3%...기후부 정책 실효성 도마](http://www.newsbrite.net/news/articleView.html?idxno=202320) — **newsbrite.net** · 12-26 11:40
+  - 정부는 대안으로 라이즈 아시아와 글로벌 고신뢰 탄소시장 등 양자 및 다자간 협력 사업 확대를 꾀하고 있다. 공공기관과 민간기업이 참여하는 에너지 팀코리아를 통해 전력 인프라와 물 사업의 해외 진출을…
 
 ### 해외 · 4건
 
@@ -96,6 +103,7 @@ modified: 2026-12-26T11:23+09:00
 
 - [Tata Power Deploys First BESS-Integrated EV Charging Station in Maharashtra](https://news.google.com/rss/articles/CBMipAFBVV95cUxOM3ZFLUxsMTl2XzRSby14ZkY0Wl8xaEFhR2FIdS1sbjhaMkpiUVVBMG1IV29UWjMyYS1MNk10OXd4d1dNUFV3UHdxS0Y2WGU0MWdwWXZpNnd4aE1lRW1HdmZ4LWV4d3Q2UVZBXzVxUU9mX0hJeEhqWEI3U19LTWttd2RicTQ2enB3WXh0RUdpQ0RRNlVfT0ZGcGw3cGkyaU9abjZQWg?oc=5) — **SMEStreet** · 12-25 17:15
   - 관련 보도 1건: [Mid-Day](https://news.google.com/rss/articles/CBMi1wFBVV95cUxObVlZSE1YVzRJVmFFUkxGUDJwVjhtajI5WkhaQ1RCYkNUdEZFUzJ3TWlCSTlCa0tKQjVWbHJGTi1JM3ZqYVhfWHRuTGt2Y09XRFlYVHlObjJVaGR5WEhYcnpQUjJFVDExeDVNeV9VNXpPOXg4VW1lUUdia3VtQ0dKLW1scXBDbTFiSmpUTHltaTJiSXNDUjcxbUtvbE5BNGRMbkJ3R1QzeXJCekhNV1VLWDREWGVrM3JyZDhFbHFINXY0NFRGSE0wdXRmTVpDclRiLUoxd05kYw?oc=5)
+- [EESL inks MoU with APEPDCL for 4 MW battery storage projects](https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2Y1ZTg5YklYNkpabnJuX0lmWnVrV2NOdlZya0NfaUtNUERQSDduOGVJM3J0WjRGM1RJMURmUnpxWU1jT2FJeEtFRXVnY0xkUV9BNDlHNlZTdXlMQW9lakpiV0N1aGppSi1VT2xUVUJBVFZycG9RZUxJQS1LSW9jY2JOVUhIampxano5WTdmalc1WDVqTFpQSDdqSW93SGJxZW94VGFtM0tuUzVfQ0RqY2otTVdCZEFNMFR0Njc4Y2ZvZW5HWVHSAdMBQVVfeXFMUEpVWVBPeFVWc2sxT3FRVFBad1duY0ZaalpPR0pVc1dmM1RvZTNoU2Z4SHVBYjZudkRPLWNzRThxdXBOVnJ6a0U0LWl1U3VJM1c3Mm9aVzNRYmIzc3d4TGhYRC1tX1JWU2R6OFZ4Q0kzMkZ2ODhHWkI4UXNhTFdiUXI4UUhsYkczZ2J6NFBZN1hHLTR2aG1OMl82WWxtNVBqcVk5emctLWhodS1ycDJYV3haRzBMU05TWTBQdWkyTndqU3FBRjVmWnFMTThoMUVidUprSQ?oc=5) — **The New Indian Express** · 12-26 11:37
 - [Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh](https://news.google.com/rss/articles/CBMiigJBVV95cUxQdFp4REIyV2ZPZks5YkVZeXcxSW13T0txbDBzdkRIWGczZ1hiV3BxNVNZb25zOWhqeFVjdHVtaF9XT2FWaE5SRWZDS2xoNWhoRDdoaDV4SWlOaXdaM3IwQVA1U1ExdWR5OEkyNjJyTlNfXzlTMFVXSDM5YVdTZTUyekhXYWlXdzh5bDRIMmp0RXBhcWl4Q0NKbDRaSTJGOUF1SXh6bEE1cXdZaEp1YldPbWtfVjdTYlYwQkMtYkMxY1dmYlM2eXdrNVR2NzVNNGVDRDdIUHBVUTZpcnR0SWtzLU9GUWNHR0E2bUs3SE5lSmtXbjdsY01mMHBUYm5WdTZZZ1gwSDRTRUJMZ9IBkAJBVV95cUxNWVBwZjZJR2paOGI3V25BQTdaUzltTFVMa0JiLUY3VnlMcjVfTjFvbWZYeE5qM2pTUVVIaks0SUNGS3Z4TTM2UXVBbzBGUFdnUl9tejIxS3pJeVdLU3hiVGJobXJjZWQtUmRwZ1VtRTlGc2hIU3J0SlJaVTROSWtieXZaeFQ1VWs4WmRXWkRzRDVMRDVPSVJCcEhoT3hEaHdUTUhraFpsX1RSeFFQOVlIVG1aR1BIZnBTTnczNUp5dENSUUxsNGVabVVkbGdOeTJQZFV3MjJFTXpMb1pjdEw0UFVpQlYwMEIwZmJvRUtNYUlDQ3BvRlMxYkRMcEJLcEQzVVh3blFTQjl3ZW12NnJLcA?oc=5) — **The Hindu** · 12-26 04:22
 - [India’s Energy Storage Tendering Reaches 197 GWh In 2026 As BESS Tariffs Stabilise Under VGF](https://news.google.com/rss/articles/CBMixwFBVV95cUxORzlHUnB1Qnd0SE1ZZzA3aEdnYUc5SHNpVE9sSFBiaFkyUlEwYkRDeENTbWg1NngwQjd5ZElWR2E2Sy04T283WC1QV0FIU0JTbm1RMlBLenRTV1F6dnllazhUajFKdlVMTzAweU1iS1AtdXhPWjZEM0pPVEhXU1RaWGNnYjRZSVhUUEowS3Jkd0JJTGlHRS1ocmd4T1dKNzdzdjA4b1laNEE2VnFwNVZVWTdxeVh0MjFWRTFWWno1TE9PNl9WUURn?oc=5) — **SolarQuarter** · 12-25 18:47
 - [Building resilience into future rail networks, battery energy storage proves its worth in London](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRkdrWGdiVGpEU2ctTk90QTczM0QwRmhfeXptazFpR0V2Nm4zWkxoLXFGSWdyb1dYT09rMm5mcEdZUFZtNTlYODFVMjJ0RkJHX2FxTTlMYklEdDI5Z3MyZ2hnSnllNVEwTFVMOHhqZXozdWxoZ3ZUQXJOMkFLcXhKTlM2dkJRWFRfWHBBZEUtbnNRRkVWVTE0ZXNlMmhPUmF6emUzczRIbjJTeWtxTjV3ZDlQUTdFQ3RuM0NsN09OVHcxMjFDVE5YWG1CY0hVQQ?oc=5) — **International Railway Journal** · 12-25 16:11
@@ -106,13 +114,12 @@ modified: 2026-12-26T11:23+09:00
 - [Pace Digitek secures INR 367 crore BESS supply order from G R Infraprojects](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWtzN1cySUYzRUYtYndSWG9ONUJNbXV4SktKNHhDMEF4OGgyMDc5SnV6bE1uaTRoVHNDclVScmRhdTRRY2pUZ2dnQS1oTVhQWGQ0bFB3T2gtNUphNGRoVzVEeVpBVFRQNnZLX0loRy0yMVBoYkpyajBBa3NGZDNVeTdYV1J6QUNOVlRXOFIyZng2Q2MzS0ZfOE5QZkRPYWpmYU1ycTM5V3I2UjFVN2twdDVwd193MEFGaTFlZTFn?oc=5) — **pv magazine India** · 12-25 01:07
 - [SECI Awards 1200 MW FDRE Capacity With 4-Hour Storage](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVUdXN1VGbW1vUGFtOW1vMkNQRGFSbE1iYXNwR2ZaWVR1TWZWOGtOR3RTTGNkUEdqZEw0WEg3a2lYY195a1g2M0lINktlR1lpUkxoR2t6aXZsOEEwV3dhcFJ4djlySVZfQU1WS2YyTklmSnlWMm0tb21uWWN1SXZmRFFNTEVJQQ?oc=5) — **https://www.mvapulse.com/** · 12-24 22:35
 - [NLC India Bids Invited for Haryana Battery Storage Project](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFoxQnlQVjh2MFlQVml4X3h3OENNSk9hWkF3MDNXR2xKMHFQdGw0SGVybktyQzhWVVZLd0tadkE4V1lWQ19KNUJtVE5pS1hUN3FqWFFCSU53QXZYd2xTaS1iM2xNbTBqUXlEMHRXVjg4Si1tM3NqcjBlcF9MLTFpcGNtcUtkcEs4X1Y1ZA?oc=5) — **https://www.mvapulse.com/** · 12-24 22:34
-- [Italy Awards 12 GW Of BESS In 2028 Capacity Market Auction](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmpkaGtMUnZiWUNOTGczdWx3WTNBeW5LS2RySm9tVnJNbGNYVWJ6d2kwMmkyVjVaQlE3Ry10TklCRk1YYnpwS211T1lTaDlPZVJNTUJicUFGTjNkUWplSVNDRWx0YVduWG5JQVJ3TXpSS1VlUUpwR0JfTnJhOU45bVJWdXpJaEVjeWNBVko0UmJsaFkzdXc?oc=5) — **TaiyangNews** · 12-24 21:31
 
 ---
 
 ## 전력망
 
-### 국내 · 9건
+### 국내 · 11건
 
 - [태양광은 2년, 변전소는 6년…대통령이 질타한 ‘더딘 보급’의 이유 \[...](https://www.segye.com/newsView/20261225504206?OutUrl=naver) — **세계일보** · 12-26 10:02
   - 변전소 용량이 부족하면 태양광 발전소를 지어도 전력망에 제때 연결하지 못한다. 김 장관은 “지난 정부... 변전소 하나가 세 정부를 거치는 사이, 전력망에 연결되지 못한 재생에너지는 3.5GW(기가…
@@ -125,9 +132,11 @@ modified: 2026-12-26T11:23+09:00
   - LS일렉트릭이 국내 전력기기 3사 중 가장 가파른 이익률 개선 속도를 기록하고 있다. 배전과 송전을 아우르는 포트폴리오를 통한 패키지 공급 역량과 현지 거점 투자가 맞물린 영향으로 분석된다. 26일…
 - [발전소는 늘어나는데 전력망이 못 따라간다…2030년 6000억 달러 쏟아진다](https://www.g-enews.com/view.php?ud=2026122515274826558c1ed9d56c_1) — **글로벌이코노믹** · 12-25 15:52
   - 전 세계 전력망 연간 투자액이 2030년까지 6000억 달러(약 800조 원) 규모로 두 배 불어날 수 있다는 전망이... 수준인 전력망 지출이 2030년 두 배 가까이 늘어날 수 있다고 내다봤다.…
+- [성탄 전야 미국 25만 가구 암흑 속으로—연휴 이동과 겹친 전력망의 한계](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SV2tvR2ZyZGpzeFRYOWw1eEJWYlZQNVAyeHl0blhCUkhtSnhXOHVxanNVZTc0cTNzU285c09QbDFrM3RCcTFvRGRBQm1HRWh0c0ln?oc=5) — **유스연합** · 12-25 07:56
 - [15억 달러 붓는 오만 AI 데이터센터…美 규제와 전력망이 변수](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ubXEyb1pqamhpUmljYUJHeFpxMkd0MERvb3dENVN5VDhobFFmV1JmZkR1OHE5Q0hPbnRodlYzSTUxcjBQS2tXZl8wRUtBRlkyTnFFN0hkeDdHYzBTcDFkTkM5aS1BRGREbEFYMw?oc=5) — **센머니** · 12-25 04:16
 - [\[기자수첩\] 373건 중 착공은 단 8건…전력망 줄 세운 AI 데이터센터의 거품](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GUF9SX0RMT0lCVkx2djdJdTNqREx5OWV2ZGI3a2IyUkxGWTduMTNYRThSN05SYV90d3J6TnRmSnQ2M2VJUnJ3azZNU25xQTZxY3c5eWhPdXVTU1JJdThta2M3MWpweEVTc2hyUQ?oc=5) — **센머니** · 12-25 03:55
 - [구축 기간 85% 단축 외친 버티브…전력망 병목 8년엔 '침묵'](https://news.google.com/rss/articles/CBMibEFVX3lxTE9idzhJMUdHQkx1SzVVMVNSQWt3dzlKSXA5S2laV1NVSTRBa2UydmNwYlRiam5JNDB6NWJ1c1JSNXFfLWNHSHJyZnh3UmZoUUV2TEtZVWh5VWdJZFpsaUpldGZRR2tpelduRng4Nw?oc=5) — **센머니** · 12-25 03:51
+- [美 전력망의 AI 데이터센터 차단 경고…294억 달러 비용 전가 도마](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlZjFTcjhwbjRpREV2RmhJMDRVaTZlLWVUQ2c1WktiemZjQ3J5TllJY0YzNk1rWE9HSm1zT2ZsUEYxcUpDQXVQRi16b1V6Zm1TU2EzN1I2MV82blh3MC05dFlZYmhQcXkwUThnNA?oc=5) — **센머니** · 12-25 03:30
 
 ---
 
