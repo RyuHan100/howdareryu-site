@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-26
-modified: 2026-12-26T10:02+09:00
+modified: 2026-12-26T10:33+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-26 10:02 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-26 10:33 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-26|12-26 클리핑]] — 기사 **64건** (국내 31 · 해외 33)
+> [!example] [[radar/news/2026/12-26|12-26 클리핑]] — 기사 **65건** (국내 32 · 해외 33)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
@@ -110,8 +110,10 @@ modified: 2026-12-26T10:02+09:00
 
 ## 전력망
 
-### 국내 · 8건
+### 국내 · 9건
 
+- [태양광은 2년, 변전소는 6년…대통령이 질타한 ‘더딘 보급’의 이유 \[...](https://www.segye.com/newsView/20261225504206?OutUrl=naver) — **세계일보** · 12-26 10:02
+  - 변전소 용량이 부족하면 태양광 발전소를 지어도 전력망에 제때 연결하지 못한다. 김 장관은 “지난 정부... 변전소 하나가 세 정부를 거치는 사이, 전력망에 연결되지 못한 재생에너지는 3.5GW(기가…
 - [정부는 '내년 착공', 공장은 '만석'⋯전력망 변압기 줄 선다](http://www.inews24.com/view/9991914) — **아이뉴스24** · 12-26 09:00
   - 정부는 반도체 산단과 인공지능(AI) 데이터센터에 전력을 공급하기 위해 내년 1분기부터 전력망 공사에 속도를 낼 계획이지만, 한전이 일괄 발주한 154㎸ 변압기 입찰은 10건 중 6건이 유찰됐다.…
 - [베트남 전력망 36개 긴급 승인…필리핀은 원전 속도](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SUjBJV0l5RVRwREQtdFAtZ1V1bDNwNHh0Rmd4TWY4bXBUSnlMRmNnMy1kejlLdHVRNXhSOUl3cVlYajZxNTJfVGZSZkZZVWQ2RFlnMmxZcTVFSmNTcWtGUVc5V3o?oc=5) — **에너지안전신문** · 12-26 08:55
