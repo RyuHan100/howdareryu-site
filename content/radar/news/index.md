@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-26
-modified: 2026-12-26T10:33+09:00
+modified: 2026-12-26T11:23+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-26 10:33 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-26 11:23 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-26|12-26 클리핑]] — 기사 **65건** (국내 32 · 해외 33)
+> [!example] [[radar/news/2026/12-26|12-26 클리핑]] — 기사 **66건** (국내 33 · 해외 33)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
@@ -24,8 +24,10 @@ modified: 2026-12-26T10:33+09:00
 
 ## NDC
 
-### 국내 · 2건
+### 국내 · 3건
 
+- [의성군, 탄소중립 실천 평가 최우수…온실가스 감축 목표 초과](https://www.news1.kr/local/daegu-gyeongbuk/6396562) — **뉴스1** · 12-26 11:00
+  - 경북은 22개 시·군을 대상으로 온실가스 감축 목표 달성률과 탄소중립포인트제 운영 등 6개 분야를 평가했다. 의성군은 공공부문과 탄소중립·녹색성장 기본계획의 연간 온실가스 감축 목표를 모두 초과 달…
 - [트럼프가 '쿡' 찔렀더니…한국, 美에너지 더 살까\[기후로운 경제생활\]](https://www.nocutnews.co.kr/news/6627311?utm_source=naver&utm_medium=article&utm_campaign=20261226050037) — **노컷뉴스** · 12-26 05:01
   - 그래서 지난 8월 국회가 2045년까지 중장기 국가 온실가스 감축목표, NDC를 법제화한 탄소중립법을 통과시켰죠. 그리고 지난달에는 이 NDC가 국무회의에서 의결됐습니다. 당장 중동산을 미국산으로…
 - [\[ESG특집\] 인도 기후금융 분류체계 확정…감축 사업에도 기후재해 대응 묻는다](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BVkdwZ0xOVTYyY3pnLWc0Rk5aOXFIWGVGNG1Tb3RGTF9RR2lDMF9Pc2JyR05pUE03UlExcGliUDM4RWF0WFREYXdyaGZYRTRRUi1QUUgtbTQ2cWM?oc=5) — **데일리연합** · 12-24 16:40
