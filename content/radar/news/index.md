@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-27
-modified: 2026-12-27T10:39+09:00
+modified: 2026-12-27T11:53+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-27 10:39 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-27 11:53 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-27|12-27 클리핑]] — 기사 **49건** (국내 16 · 해외 33)
+> [!example] [[radar/news/2026/12-27|12-27 클리핑]] — 기사 **51건** (국내 17 · 해외 34)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
@@ -50,8 +50,9 @@ modified: 2026-12-27T10:39+09:00
   - 국내 지역 온실가스 총배출량이 매년 줄어들고 있지만, 국제사회에 약속한 ‘2030 국가 온실가스 감축목표(NDC)’ 달성까지는 여전히 갈 길이 멀다는 지적이 나온다. 발전 부문 감축과 이상고온에 따…
 - [\[청년발언대\] 폭염·홍수 넘어 건강·일자리까지 흔드는 '온난화'…한국 과제는 "감축과 적응"](https://news.google.com/rss/articles/CBMiakFVX3lxTE1maXN0M2RvNl9SU29RSElOWmFyYjV4X2s0ZWJ5bndYR0dCb3IyM21Bel9NZGNTUjA4NTJqTFg1b3l2T3A5Nmd2aDZLQWFGY0tCZmpraEN6QlI3RE1sWWx3TXJaTmlJRThxbmc?oc=5) — **청년일보** · 12-26 09:00
 
-### 해외 · 4건
+### 해외 · 5건
 
+- [South Korea's greenhouse gas emissions fell, but 2030 target remains a steep climb](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YdjdPWGxNbGV2a0JxWUJwc0FTR2V5UENhUXpjZDJqQWVTTEt5TC0weUh4MW12ZU9IZ2YzT0xKTmtvVllpWEZobjZEa3VSSHBwdnZzQk9BQQ?oc=5) — **헤럴드경제** · 12-27 09:44
 - [\$565.7b needed to meet climate targets by 2035](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXU5aml2b3JreFZZamZRQnFncXZ2RTk0Rk5YTTlPMHVCWEZENFpLVnRuUFhYal9XVHVBYmFxUTNnRE0ybU5sYU45VlhlaFprRVR0dUFWRlE1SWVKWTlUdFRINDl5TzNfdE13dFd5bTNJZnRkcllmcnBxUngzcVlLeUxHekNmTmt60gGQAUFVX3lxTFB2NHdUU3VEdkNpS1pOZ2Q1d2w4YmJNZ1h2ZkVkNVZRMHlOT1dGMjE2SkxWT1lKaW44TjlqRWVIM1ZkRThnb0wtT09VeDFoYkE4RjBXZmRtVEItZFIyRmoyOVpFS3IzTUVpang1T1JJZF85R3dkYk5Sc2Q3RkdNM2xsZG8ycWY5TjVHUnFueEtQZA?oc=5) — **The Express Tribune** · 12-27 07:54
 - [Activists from Turkmenistan spoke at the COP31 climate conference](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbnNtcXgwd0w0VExaZk9RRm80ak9oZWZ5NUh6a0FodkgzVjJrclVWTktGV2VvOG1Za3g5NlN2TldtaHhnVUtXaTBjVFl4VDE5bThNamQxeFRfdWl5dm9oTDlYZDNscmhhemRGX1pwVjNkajNrdTlkMGlBM1BOVFlLc3Bta3dLSHZFS2huUlpMNFN6VHlMTlZkR3RR?oc=5) — **vestiabad.ru** · 12-26 20:58
 - [Youth Must Have Meaningful Role in Climate Decision-Making, UNEP Coordinator Says](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhVWRWdTdZbmVtSWFhR3NjUTlLWGtCSGo5cmsyQldXVjF6ODdaYzFtS05xMjJLbzFpVGh6emhBcmFpXzA5MXhEaWtZd3NfOWF1SmhB?oc=5) — **ENA English** · 12-26 18:29
@@ -94,8 +95,10 @@ modified: 2026-12-27T10:39+09:00
 
 ## ESS
 
-### 국내 · 4건
+### 국내 · 5건
 
+- [한국마사회, 안전보건 협의체 개최…서울경마공원 ESS 합동안전점검](https://news.bbsi.co.kr/news/articleView.html?idxno=4127216) — **BBS불교방송** · 12-27 11:04
+  - 한국마사회는 지난 23일 4분기 안전보건협의체와 산업안전보건위원회를 개최하고, 서울경마공원 내 에너지저장장치 설비를 대상으로 회장 주관 합동안전점검을 실시했다고 오늘 밝혔습니다. 이날...
 - [메모리에 연료전지·ESS 넣어 실증…SK하이닉스, 美 테스트베드 갖춘다...](https://www.sedaily.com/article/20130835?ref=naver) — **서울경제** · 12-27 10:01
   - 이곳에 메모리반도체와 AI 가속기를 넣은 서버를 들이는 것은 물론 연료전지와 에너지저장장치(ESS), 액체냉각 설비 등 전력·냉각 인프라를 갖춰 실제 AI 데이터센터와 유사한 환경을 구현한다. 메모…
 - [\[2026결산⑩/배터리\] 전기차 빈자리 채운 ESS…보조금 없는 수익화 과제로](https://www.digitaltoday.co.kr/news/articleView.html?idxno=723454) — **디지털투데이** · 12-27 08:30
