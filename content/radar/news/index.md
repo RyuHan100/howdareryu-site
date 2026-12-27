@@ -3,9 +3,9 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-27
-modified: 2026-12-27T08:47+09:00
+modified: 2026-12-27T09:32+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-27 08:47 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-27 09:32 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
 > [!example] [[radar/news/2026/12-27|12-27 클리핑]] — 기사 **44건** (국내 13 · 해외 31)
@@ -152,6 +152,30 @@ modified: 2026-12-27T08:47+09:00
 - [How Middle East conflict is threatening to slow clean energy transition](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa1U1M2l6U2M4TWpuZEhpZEFNOGVXLWVIYXZucE5kOVB6akw3cXVESjE0cVh2eE8zdUh4T0dEYlhIeHo2NW1sUVlwalVEVjdVbWdUajE0Sjg2MXY5TzRZdkxJUWptMGt5dHNEMm9TLWpMS05mVFVvdjRKU2dxT3N1OG83d0xxM3laUm5ka1Y0TlR0Ri1tZC0yX3dhbTZsOVhNZmNSWVRmZ2syeTJLVEw0VkluQlJhZVk?oc=5) — **The Eastleigh Voice** · 12-26 19:27
 - [Malaysia's energy transition requires investment beyond generation capacity](https://news.google.com/rss/articles/CBMinAFBVV95cUxQd1otUm9GNWt2OWNZblI3YUY5ajZBTzViaURFSFJzTEtZQ0c2emFOemVPRTFla1ItT1E4WTVVeXlHZmxaOTNrb2ZtbC1pUXh5S09zb3JCcWhnanJPQVNZcU5Pd1R5anZqbFB1al8xNVJkNERKc2JWWFJtNzNLTnBxZWE1T0ZWSWhST2tWeUZDU29nMUtyeEg5TVNleHc?oc=5) — **Traders Union** · 12-26 12:41
 - [Towards just, people-centred energy transition](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTl3TlJSTS1abUF4N0lTUEgzVkNMWlpZSDRuRWVveUpFN3FydlNvRE1zZTlXUzJKdk9FYXBMUjJJLTYxWjZzaTRvRHdHeDdhZUladk12VE5HYzRmd3dZR3A1SlA1NnNyMzhWZUJGYnlFUGJTTHJqLVYyQ0JYcEtiYnhLTXhmNzM3c3g1RjdlZw?oc=5) — **New Age BD** · 12-26 10:43
+
+> [!warning]- 수집 실패 22건
+> - 탄소시장 / carbon market(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 탄소시장 / carbon market(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 국제감축 / Article 6(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 국제감축 / Article 6(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 배출권거래제 / ETS(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 배출권거래제 / ETS(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - NDC(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - NDC(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - CBAM(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - CBAM(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 자발적 탄소시장 / VCM(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 자발적 탄소시장 / VCM(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - AI 온실가스(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - ESS(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - ESS(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 전력망(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 메가특구특별법(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 탈석탄(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 에너지 전환 / energy transition(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 에너지 전환 / energy transition(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
+> - 냉매(Google 국내): fetch 실패: HTTP Error 503: Service Unavailable
+> - 냉매(Google 해외): fetch 실패: HTTP Error 503: Service Unavailable
 
 ## 지난 클리핑
 
