@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-27
-modified: 2026-12-27T10:00+09:00
+modified: 2026-12-27T10:39+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-27 10:00 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-27 10:39 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-27|12-27 클리핑]] — 기사 **46건** (국내 14 · 해외 32)
+> [!example] [[radar/news/2026/12-27|12-27 클리핑]] — 기사 **49건** (국내 16 · 해외 33)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 탄소시장 / carbon market
@@ -84,16 +84,20 @@ modified: 2026-12-27T10:00+09:00
 
 ## AI 온실가스
 
-### 국내 · 1건
+### 국내 · 2건
 
+- [관세 50% 맞고도 북미 57%↑? 한국 철강에 AI가 뭐길래](https://www.viva100.com/article/20261227500177) — **브릿지경제** · 12-27 10:08
+  - 인공지능(AI) 데이터센터 건설 붐과 에너지·인프라 수요가 맞물린 이례적 반전이다. 초대형 서버 건물의... 중국산 저가 공세와 전기료·탄소배출권 등 생산비 부담이 겹쳐 본격적인 업황 반등은 202…
 - ["바코드 찍었더니 지구가 보인다"···AI로 여는 친환경 소비](https://news.google.com/rss/articles/CBMidEFVX3lxTE01dW4tODZnSU9tTnJBS2ZYZ0x0MG14bVQ3RlZwYU9ycEFRMVRGUDFTSllqTEg5Z1NRaWtrbVhuR08yU1ROVmEyYmlHQUpPbDNYeU8yVDFjSHFSejNER2JTakt1UVhxcFBnVG5sT3k4VFN2Q192?oc=5) — **캠페인 인사이트** · 12-27 08:00
 
 ---
 
 ## ESS
 
-### 국내 · 3건
+### 국내 · 4건
 
+- [메모리에 연료전지·ESS 넣어 실증…SK하이닉스, 美 테스트베드 갖춘다...](https://www.sedaily.com/article/20130835?ref=naver) — **서울경제** · 12-27 10:01
+  - 이곳에 메모리반도체와 AI 가속기를 넣은 서버를 들이는 것은 물론 연료전지와 에너지저장장치(ESS), 액체냉각 설비 등 전력·냉각 인프라를 갖춰 실제 AI 데이터센터와 유사한 환경을 구현한다. 메모…
 - [\[2026결산⑩/배터리\] 전기차 빈자리 채운 ESS…보조금 없는 수익화 과제로](https://www.digitaltoday.co.kr/news/articleView.html?idxno=723454) — **디지털투데이** · 12-27 08:30
   - \[사진: LG에너지솔루션\] 올해 국내 배터리 3사는 주력 사업을 전기차에서 에너지저장장치(ESS)로 옮겼다. 미국 전기차 소비는 줄고 AI 데이터센터가 쓰는 전력은 늘어남에 따라 수요가 이동했다.…
 - [\[단독\] PGE, EIB서 6억5000만즈워티…LG엔솔 시공 자르노비에츠 ESS 1020MW...](https://www.the-today.com/news/articleView.html?idxno=95768) — **https://www.the-today.com/** · 12-27 06:42
@@ -146,12 +150,13 @@ modified: 2026-12-27T10:00+09:00
 - [\[취준생을 위하여(330)\] 발전 5사 통합 앞둔 한국남동발전, 에너지 전환...](https://www.news2day.co.kr/article/20261222500375) — **뉴스투데이** · 12-26 15:02
   - 이현빈 사장의 에너지 전환·조직혁신 과제, 취준생에게 융합형 역량 요구 ‘고용절벽’ 시대의 효율적인 취업전략은 무엇일까요. 주요기업 인사담당자들은 한결같이 직무능력을 키우라고 조언합니다. 지원 기업…
 
-### 해외 · 7건
+### 해외 · 8건
 
 - [India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean Energy Transition: Year-End Review 2026 of Ministry of Petroleum and Natural Gas](https://news.google.com/rss/articles/CBMiekFVX3lxTE9SdEpIeV9pbi1tb1c1V3dnbTdyQThOZU02TFFzT0dick9CcUxaZEdnQXJ2V0RieXpkSVc5aGRrSkc1bDEzN0NrQ21UaDhoTDdHRmkwYU1ORGVTX3ZITjdDbmxqQXBWSE9sc2tkWFMwVHFqYjExSTRkbVpR?oc=5) — **Press Information Bureau** · 12-26 15:26
   - 관련 보도 1건: [Indian Masterminds](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjNJR1d3Qmx2d3lWUlZuLUgzSTNSbnhYdzhmdDA2dkJXWkVYNmtFZmRiSnNkSkxSellWWjRocnhlbDFkbzBmTVA1eFlZYXFoT2xsUWV0bnRLcVAxN0dVUDRoWmpGVmUxanhDUXpEbXB1ZEVZcEZqV2RpMHdiVElzYzhxaG4zeVRmOGZhTGxnUkpDRzFKa25TUlE3R2YxVVdEZGRZRF9sS2FJZzdWdmhyMmFKUQ?oc=5)
 - [The Energy Transition is not a shared destination: An analysis through four lenses](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeVBGOEpyZW83XzBTQnJXNGZfYXdnTnI2bXFvclhicWg3M04yUFdzTFNTelY0Z3J4QWp5UjBOV04ySkg1anl0Mm95VHlOZkwyT0NDNEx3R21JZ1dybTBXRXhHcERRUnBmXzdKMWZ4UmduZ21PWnF3RGlXOWRsRDhEMnMtM00tSmxtLUs4?oc=5) — **3News** · 12-27 05:03
 - [Obscure Critical Minerals Threaten the Clean Energy Transition](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFh6ckFwdEZVWW8zOEx4TGJQeGV1VllnQ0d3NDRsaGMwTTZ0RDhTUGM5dE96V0FoZHNJSXFLWTFlal9XMlBHbzhMcUh5eW01cU1rR1FPVDBIMkZqSHlxVkxfamZyU2wxTTk2LTdOZno5OGI5Mk95Vng5ajROZTY4cE05Q3NSemxRVVVOcFJLdFh6WnpwUmVLTXhzUEpyX1ZfYkxVYXFEMW4?oc=5) — **Dosya Haber** · 12-27 01:10
+- [Energy Transitions Part 3: We are headed Towards a Civilizational Collapse; Can we avert it?](https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEJQVGR3Yk9NR19wdjNiWFNfazg2WHZxMmFGQUtLcGN5aUd4RHJYYWk1Wno1SFhpVFpGM0hCdGVwNUFWZnFsUks0MnI5ajFaYUU1c0UwZjh3WmpvdHE1cTlRWEZyR1lSZ1VoREY5cG1aUWMxNUpHMjdfTzRTaTdVVkhFNENlenRzMVdfOERJS0xDTXhQVDZTYkliN2JnWHpWY3RFLUFidFhtUVIxVmpjT0pjSVNaeGZ5cmEtbklWOE1JR2t6?oc=5) — **Countercurrents** · 12-26 20:24
 - [How Middle East conflict is threatening to slow clean energy transition](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa1U1M2l6U2M4TWpuZEhpZEFNOGVXLWVIYXZucE5kOVB6akw3cXVESjE0cVh2eE8zdUh4T0dEYlhIeHo2NW1sUVlwalVEVjdVbWdUajE0Sjg2MXY5TzRZdkxJUWptMGt5dHNEMm9TLWpMS05mVFVvdjRKU2dxT3N1OG83d0xxM3laUm5ka1Y0TlR0Ri1tZC0yX3dhbTZsOVhNZmNSWVRmZ2syeTJLVEw0VkluQlJhZVk?oc=5) — **The Eastleigh Voice** · 12-26 19:27
 - [Malaysia's energy transition requires investment beyond generation capacity](https://news.google.com/rss/articles/CBMinAFBVV95cUxQd1otUm9GNWt2OWNZblI3YUY5ajZBTzViaURFSFJzTEtZQ0c2emFOemVPRTFla1ItT1E4WTVVeXlHZmxaOTNrb2ZtbC1pUXh5S09zb3JCcWhnanJPQVNZcU5Pd1R5anZqbFB1al8xNVJkNERKc2JWWFJtNzNLTnBxZWE1T0ZWSWhST2tWeUZDU29nMUtyeEg5TVNleHc?oc=5) — **Traders Union** · 12-26 12:41
 - [Towards just, people-centred energy transition](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTl3TlJSTS1abUF4N0lTUEgzVkNMWlpZSDRuRWVveUpFN3FydlNvRE1zZTlXUzJKdk9FYXBMUjJJLTYxWjZzaTRvRHdHeDdhZUladk12VE5HYzRmd3dZR3A1SlA1NnNyMzhWZUJGYnlFUGJTTHJqLVYyQ0JYcEtiYnhLTXhmNzM3c3g1RjdlZw?oc=5) — **New Age BD** · 12-26 10:43
