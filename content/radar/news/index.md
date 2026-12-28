@@ -3,25 +3,28 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-28
-modified: 2026-12-28T10:33+09:00
+modified: 2026-12-28T11:12+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-28 10:33 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-28 11:12 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-28|12-28 클리핑]] — 기사 **83건** (국내 52 · 해외 31)
+> [!example] [[radar/news/2026/12-28|12-28 클리핑]] — 기사 **90건** (국내 58 · 해외 32)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
 
 - [부산진해경자청, 냉매 관리·에너지 효율 최적화 통합진단보고서 발간](https://www.fnnews.com/news/202612280951256449) — **파이낸셜뉴스** · 12-28 10:12 · 냉매
   - 실시한 '냉매 관리·에너지 효율 최적화 시범 컨설팅'을 마무리하고, 기업별 맞춤형 통합진단보고서를 제작·제공한다고 28일 밝혔다. 이번 사업은 입주기업을 상대로 냉매 누설에 따른 온실가스 배출을 줄…
+  - 관련 보도 1건: [CNB뉴스](https://www.cnbnews.com/news/articleView.html?idxno=1030386)
 
 ---
 
 ## 탄소시장 / carbon market
 
-### 국내 · 2건
+### 국내 · 3건
 
+- [K-녹색기술, 해외 현지실증에 재정 지원…과제당 최대 5억원](https://www.esgeconomy.com/news/articleView.html?idxno=17915) — **ESG경제** · 12-28 10:42 · 국제감축 / Article 6
+  - 일본에서는 자스텍엠이 운송차량의 탄소배출량 측정기술을 활용한 탄소시장 진출을, 리셋컴퍼니는 폐태양광 패널 자동해체 로봇의 현지 사업화를 추진하고 있다. 아직 최종 계약이 확정된 단계는 아니지만 국내…
 - [\[2026 해외 10대 뉴스\] 호르무즈 쇼크에 '탈화석' 가속](https://www.todayenergy.kr/news/articleView.html?idxno=307535) — **투데이에너지** · 12-28 09:58
   - 탄소시장(VCM·ETS) 신뢰성 재정립 2026년 글로벌 기후·에너지 통계에서는 지난 30여 년간 이어져 온 선진국의 구조적 온실가스 감축 추세가 일시적으로 꺾이는 이례적인 현상이 포착됐다. 이상기…
 - [\[남성현의 산림르네상스(48)\] 2026년, 전환점에 선 지구의 숲과 대한민국...](https://www.lecturernews.com/news/articleView.html?idxno=215977) — **한국강사신문** · 12-27 16:50 · 국제감축 / Article 6 · 자발적 탄소시장 / VCM
@@ -61,8 +64,12 @@ modified: 2026-12-28T10:33+09:00
 
 ## NDC
 
-### 국내 · 2건
+### 국내 · 4건
 
+- [해수부, 이상기후 위기를 기회로…해양수산 새로운 성장 기회 찾는다](https://www.mt.co.kr/economy/2026/12/28/2026122810014641873) — **머니투데이** · 12-28 11:00 · 자발적 탄소시장 / VCM
+  - 특히 국가 온실가스 감축목표 달성에 기여할 수 있도록 해운·항만과 수산업의 저탄소 전환을 지속적으로 추진한다. 친환경 선박 보급을 위한 금융·재정 지원을 확대하고 항만 하역 장비의 친환경 전환과 육…
+- [고수온 피해 넘어 신산업 육성…해수부, 제5차 기후변화대응 종합계획 ...](https://www.news1.kr/economy/trend/6399978) — **뉴스1** · 12-28 11:00 · 자발적 탄소시장 / VCM
+  - 대비 온실가스 배출량 70% 저감과 블루카본 흡수량 106.6만 톤 달성 등을 목표로 5대 전략과 12대 추진 과제를... 탄소크레딧은 온실가스 감축 실적을 거래할 수 있도록 발행하는 배출권을, 총…
 - [기록적 폭염·폭우, 기후재난 다음은 '청구서'…2027년 기후대응 시험대](https://www.news1.kr/economy/env-policy/6399612) — **뉴스1** · 12-28 06:00
   - 이창훈 국가기후위기대응위원회 민간위원장은 "2030 국가온실가스감축목표(NDC) 달성을 위해 지금의 속도와 방식만으로는 충분하지 않다"는 입장이다. 이 위원장은 2030년에 가까워질수록 감축 부담이…
 - [\[기획\]기후위기가 만든 新시장…재계, 기후테크서 먹거리 찾는다](https://www.m-i.kr/news/articleView.html?idxno=2035190) — **매일일보** · 12-27 13:00
@@ -86,6 +93,13 @@ modified: 2026-12-28T10:33+09:00
 ---
 
 ## 자발적 탄소시장 / VCM
+
+### 국내 · 2건
+
+- [해수부, 2030년까지 온실가스 70% 감축…블루카본 106만6000t 확보](https://www.dailian.co.kr/news/view/1732452/?sc=Naver) — **데일리안** · 12-28 11:02
+  - 해양 탄소흡수원을 국가 온실가스 인벤토리에 반영하기 위한 기반을 마련하고 해양수산 부문 탄소크레딧 발급·거래·활용 기준도 마련할 방침이다. 연안 재해 관리는 사후 복구에서 사전 예방 중심으로 전환한…
+- [해양 탄소배출 70% 줄인다…해수부, 2030년 목표 제시](https://www.newsis.com/view/NISX20261228_0003925212) — **뉴시스** · 12-28 11:00
+  - 민간의 탄소중립 활동을 유도하기 위한 해양수산 분야 탄소크레딧 발급·거래 기준도 마련한다. 기후재해에 대한 대응은 사후 복구에서 사전 예방 중심으로 바꾼다. 항만 방재시설을 확충하고 설계기준을 개선…
 
 ### 해외 · 1건
 
@@ -209,7 +223,7 @@ modified: 2026-12-28T10:33+09:00
   - 2030년 국가 온실가스 감축목표(NDC) 달성과 나아가 2035년 감축목표 수립에 대비해 온실가스 배출 총량을 엄격히 통제하는 한편, 기존의 분산된 에너지·환경 재정 체계를 통합하여 기후위기 대응…
 - [기후총회 합의 실패에도 청정에너지 전환 가속…2026년 기후위기 대응의 긍정적 성과](https://news.google.com/rss/articles/CBMic0FVX3lxTE1LWHFkUm9vMVpRRnk3QUtKaHVLT2EtTXU3SlRXMjRuaEcxN3hMSW9DZ0VyU21NQ3JDWkZhVmdrVGt1ZHJLcmFpbjd0aEh6aFI4cjA5TUp1LU1UVmNIRFdxQ0dkSERTeGh2TjRUbGwxRFl1cmc?oc=5) — **ESG비즈니스리뷰** · 12-27 23:40
 
-### 해외 · 10건
+### 해외 · 11건
 
 - [The energy transition is also industry!](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXBjdHFQY1hZdTlUY3dsS19WWWM2T282WGNOM2JiS1pQM09ud0R0enZuenU3N3NHWEN0b3NKVFYyc0pCbHYzcWFYVl90aVlOaUJRZkhVY1p4eHhTdXhJR1hxV1VOQU5fYTd5TFRVZjFfbk1XdDRTNTdvYVI0cENYX1RWU25PSVJTN2UtSWpod1lXZW0xMTRnX25n?oc=5) — **The Portugal News** · 12-27 17:39
   - 관련 보도 1건: [The News Pakistan](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHR4TjNPeWJYcDYybmNtZlAtc0dhbEw1M1FjdXVmdGRNVDJ1OWVvcVNyNWtYa0paeE43Z25xTENqQVBnQ1kzOUtYVFAtNXh1UGlFaV9hRlhSbkkxLU5tSVlnNk9lR21RS3hzZWxnOEowRXVPMTlqS0ljbXMxQW1faVF4VVpCRklod2c?oc=5)
@@ -218,6 +232,7 @@ modified: 2026-12-28T10:33+09:00
 - [India’s clean energy transition now central to economic resilience: Pralhad Joshi](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUF6dkRtaktDTTA2MzJReHhRMHhfQ2NYV0dlVjVBR1NCdWt5aHRrYmNaOTNpTmpvcmxVb0JQcXZZZ1dyNUY1eGxVY1c0RERvRnlrNmJDVWJNV1FhU19NZF85eWtlNGw4SEhvdjNZNHdMV3d2U1ZuMnVzYnd4VjFITW9vNHRBS1FiajNjUHlELTFLS1VyaVBVNkVvZ2liZHA4X2MxbTlkYnY?oc=5) — **DD News** · 12-28 02:24
 - [Economic Watch: Chinese new energy firms accelerate Asia-Pacific footprint to power green transition](https://news.google.com/rss/articles/CBMifEFVX3lxTE9sangyS1cyb2NDQmk1SXl0Mnl0OUtpZks1R0c5NmVUWXVqaHREMGR1ekR6WW15dkNIM2hGbXhFTHJDdjVXRlhZdWtOZ1RmRDZRM294eTJXdGp0Rlo5N19hNXFhMUdHb1dDQUR1NG5UdU83blhKd3JyTlViUkc?oc=5) — **Xinhua** · 12-27 22:54
 - [Energy transition needs to protect workers—DOE](https://news.google.com/rss/articles/CBMihwFBVV95cUxQLTJfdWlNV1JSUFJ6dzVGcXo0anB3NjJUTWI4TDYta1VnMVFxUlhtOVhLcGpHT1VIWkJpcTVLdWtPaVhobmpYQWF2TVJnSy1oSlc1QkFhN1BLZGp6bmFGNGxVOHlZbXZZdnhIVVFXY1NWeFpSZ3Z2eURCdzdfV3pTT1Z1RlNwd1k?oc=5) — **Manila Standard** · 12-27 22:43
+- [Renewable energy transition inevitable; Muntinlupa water crisis is getting worse](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQTh4c1hXdG1tdW94bGZPUkZRb3VWZjFMNFhzN0QwampVMDctM2xvNGhFQjRYMk9GVGRwYm5RekdTUDk0MzR2bDJNNTFPbDRXa0F3NXV6WVM2WkdGNzhNNVJqQ1NoUGV6dEY2MTFQSzl0bEVzWDliUXRldnJQbVVQNG0ySnFyVWtzdmJoS3JKejQxU2p4eVBoeWoyeEZLbXpqSkpUZi10OGFKSE0xaG5CcUQyR3Zjdw?oc=5) — **Manila Standard** · 12-27 21:31
 - [Energy Transition Special Opportunities Market Cap – NYSE:ETSS](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mX2I0c3RDWk5BamRUTTUzc0RITHJ5VG1RYW5oYlhYNDB5ZDdEQm9xYmZLcHdHMEVHYkRydktlN0cySzBXQXpvQXJiSHcxZWFEUnY0bEZoUDhXWTZRQXdOWHphOFZwTEVtelN6d0ZXM01wZzFQbTVJ?oc=5) — **TradingView** · 12-27 20:44
 - [Roadmap toward energy transition](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNVZkVlbXpTMF9rWnhrX0hOLXY4RTd6SWpoUVFZcGs4enBPSVdDT3RDeVlHWW52RGFkQU81czl5enVhWUV5S0kxNEE4Mlp5RVNmUG8xYmJPYnlQUS1TU2xrcE1OMm8yZzhiOGRLbU9ONzJrMlBqLVFBVW50Y2stUDNpa9IBiAFBVV95cUxOa2JWeHlzenRHSXhBc2ctUkhlVDRLRkgyOHhLdUhXUTgzc1JoZkhjaDZCeEtKMk5MaWRkaXd1elJqMWtjMTdHa1Q0dk9pMkNFcjlQM0tpNmY2Q2JTbFBnNS1iV0J6U3QxX3hyZktmRUNaR25lLW5rLVVadjBPWDkzaXJQcTdhVnRG?oc=5) — **Nessma TV** · 12-27 20:18
 - [India’s Wind Energy Transition: Expanding Capacity and Strengthening Energy Security](https://news.google.com/rss/articles/CBMirAFBVV95cUxPblJOWFJYMEdUem5EVnBvb3l2WVVMc1NDRHRnVHQxNXpmbk1qTXljYzZ3bVpnZkFJMXVKb3FaTi0xOGpZRzU2RzM2TlFnUTZTVkp0TnVQck50UEFUTGhEVmhzelFReEVFVk9RSXJPQ19SbDc0MG1Xcm1LTDQtWGF6VnVkVnhHV1Q3TWE4dy14TXd0ckxmUF9ER0ZKeVVJdVpHdDV0N3g1d0c4UlZx?oc=5) — **DD News** · 12-27 04:19
