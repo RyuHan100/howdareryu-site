@@ -2,41 +2,52 @@
 title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
-date: 2026-12-28
-modified: 2026-12-28T12:21+09:00
+date: 2026-12-29
+modified: 2026-12-29T12:03+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-28 12:21 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-29 12:03 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-28|12-28 클리핑]] — 기사 **99건** (국내 66 · 해외 33)
+> [!example] [[radar/news/2026/12-29|12-29 클리핑]] — 기사 **172건** (국내 117 · 해외 55)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
 
-- [부산진해경자청, 냉매 관리·에너지 효율 최적화 통합진단보고서 발간](https://www.fnnews.com/news/202612280951256449) — **파이낸셜뉴스** · 12-28 10:12 · 냉매
-  - 실시한 '냉매 관리·에너지 효율 최적화 시범 컨설팅'을 마무리하고, 기업별 맞춤형 통합진단보고서를 제작·제공한다고 28일 밝혔다. 이번 사업은 입주기업을 상대로 냉매 누설에 따른 온실가스 배출을 줄…
-  - 관련 보도 1건: [CNB뉴스](https://www.cnbnews.com/news/articleView.html?idxno=1030386)
+- [\[모닝 리포트\] "서진시스템, 반도체·ESS 쌍끌이…목표가 7만원"](https://www.newspim.com/news/view/20261229000107) — **뉴스핌** · 12-29 09:05 · ESS
+  - 서진시스템이 반도체 장비 사업의 성장세와 에너지저장장치(ESS) 매출 회복에 힘입어 내년 영업이익이 올해의 4배를 웃돌 것이란 전망이 나왔다. 수소연료전지와 데이터센터 네트워크 장비 등 신규 사업도…
+- [부산진해경자청, 냉매 관리 통합진단보고서 발간](http://www.gndomin.com/news/articleView.html?idxno=502874) — **경남도민신문** · 12-28 18:00 · 냉매
+  - 실시한 '냉매 관리·에너지 효율 최적화 시범 컨설팅'을 마무리하고, 기업별 맞춤형 통합진단보고서를 제작·제공한다고 밝혔다. 이번 사업은 냉매 관리를 통한 온실가스 감축과 냉동·공조설비의 에너지 효율…
 
 ---
 
 ## 탄소시장 / carbon market
 
-### 국내 · 4건
+### 국내 · 6건
 
-- [최태원의 질문…한국은 지속가능한 성장의 길을 찾을 수 있을까](https://www.esgeconomy.com/news/articleView.html?idxno=17924) — **ESG경제** · 12-28 12:20
-  - 에너지 안보와 공급망 안정성을 높이는 동시에 청정기술의 공동 개발과 탄소시장 및 지속가능성 공시제도의 국제적 정합성을 확보할 수 있어서다. 다만 경제공동체는 기업 간 협력만으로 실현할 수 있는 과제…
-- [K-녹색기술, 해외 현지실증에 재정 지원…과제당 최대 5억원](https://www.esgeconomy.com/news/articleView.html?idxno=17915) — **ESG경제** · 12-28 10:42 · 국제감축 / Article 6
-  - 일본에서는 자스텍엠이 운송차량의 탄소배출량 측정기술을 활용한 탄소시장 진출을, 리셋컴퍼니는 폐태양광 패널 자동해체 로봇의 현지 사업화를 추진하고 있다. 아직 최종 계약이 확정된 단계는 아니지만 국내…
-- [\[2026 해외 10대 뉴스\] 호르무즈 쇼크에 '탈화석' 가속](https://www.todayenergy.kr/news/articleView.html?idxno=307535) — **투데이에너지** · 12-28 09:58
-  - 탄소시장(VCM·ETS) 신뢰성 재정립 2026년 글로벌 기후·에너지 통계에서는 지난 30여 년간 이어져 온 선진국의 구조적 온실가스 감축 추세가 일시적으로 꺾이는 이례적인 현상이 포착됐다. 이상기…
-- [\[남성현의 산림르네상스(48)\] 2026년, 전환점에 선 지구의 숲과 대한민국...](https://www.lecturernews.com/news/articleView.html?idxno=215977) — **한국강사신문** · 12-27 16:50 · 국제감축 / Article 6 · 자발적 탄소시장 / VCM
-  - 셋째, '고무결성(High-Integrity)' 산림 탄소 시장의 재편과 파리협정 제6조의 본격화다. 한때 과다 산정 논란으로 진통을 겪었던 자발적 탄소 시장은 올해 국제 검증 기준이 한층 엄격해지…
+- [中, 제강슬래그·폐콘크리트에 CO₂ 저장하면 탄소크레딧 발급 추진](https://www.impacton.net/news/articleView.html?idxno=31280) — **임팩트온** · 12-29 11:12 · 자발적 탄소시장 / VCM
+  - 초안이 확정되면 사업자는 중국 정부가 운영하는 자발적 탄소시장에서 사업 등록과 감축량 검증을 거쳐 국가인증 자발적 감축량(CCER)을 발급받아 판매할 수 있다. 배출권거래제(ETS) 적용 기업은 이…
+- [트럼프, 반도체 수출통제법 거부권 행사 포기…내년 1월 1일 발효](https://www.sedaily.com/article/20131962?ref=naver) — **서울경제** · 12-29 10:04
+  - 있어 정부가 예측 가능한 시장 개입 기준을 마련한 것으로 풀이된다. 글로벌 투자자들에게 한국 탄소배출권은 아직 유동성이 제한적이나 ESG 투자 관점에서 아시아 탄소시장 동향을 참고 지표로 활용할 수…
+- ['27년 한국 탄소시장 대전환...배출권 2만원 밑돌면 공급 줄인다](https://www.esgeconomy.com/news/articleView.html?idxno=17935) — **ESG경제** · 12-29 09:34 · 배출권거래제 / ETS
+  - 8,527만 톤의 시장안정화예비분…탄소시장의 완충장치 정부는 제4차 배출권거래제 계획기간인 2026\~2030년 시장안정화예비분으로 총 8527만 톤을 설정했다. 제4기 전체 배출허용총량 약 25억3…
+- [올 탄소배출권 경매 낙찰대금 6000억… 기업, 작년보다 3배 더 썼다](https://www.fnnews.com/news/202612281753217769) — **파이낸셜뉴스** · 12-28 17:54 · 배출권거래제 / ETS
+  - 28일 기후에너지환경부와 한국환경공단이 발간한 '온실가스 배출권거래제 & 탄소시장 정보지(ETS 인사이트)'의 경매 통계와 12월 경매 결과를 종합하면 올해 12차례 유상할당 경매의 낙찰대금은 약…
+- ['리월드 리더십 포럼 2026' 성숙사회 전환 위한 실천 방안 모색](https://www.joongboo.com/news/articleView.html?idxno=363746363) — **중부일보** · 12-28 17:14
+  - 3부에서는 '탄소감축 활동의 새로운 도전'을 주제로 COP31 결과와 국제탄소시장 동향, 기후시민과 탄소중립포인트제, 탄소포인트제와 MCI 연계 방안 등을 논의했다. 28일 판교스타트업캠퍼스에서 '…
+- [\[리월드 리더십 포럼 2026\] '살림도메인'으로 성숙사회 전환…탄소감축...](https://www.etnews.com/20261228000406) — **전자신문** · 12-28 16:46 · 자발적 탄소시장 / VCM
+  - 권세중 국제협력위원회 위원장(전 주트리니다드토바고 대사)은 제31차 유엔기후변화협약 당사국총회(COP31) 결과와 국제탄소시장 동향을 소개하고 한국이 신뢰받는 중개자로서 역할을 해야 한다고 강조했다…
 
-### 해외 · 3건
+### 해외 · 9건
 
-- [Spin-on Carbon Market Advances Toward 2035 as Sub-7nm Fabrication Raises Hard-Mask Demand](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGlCSVd1NE53Vk0yajJjQjhiekhEWmNtUlBQOGdpbWFUYmE5OXpaN1B6eDZRajFsZkdJaGFJZjItdTgxd1dWWmhaZVdhQ3RlbjljWXNtRGl3aDBRelBQUWE1emxSdFlBUnZvNGZ0ZElwUG1hRHh4ZzVsVDdiUjc4dkpiM1IwQlQ2UFFONjVWWldWQXFPV0RZY0JtSE1wYngyX2thUzZsTlFOaGxvMUIwMDUxZEJBOE9vaTVr?oc=5) — **IndexBox** · 12-28 06:01
-- [Saudi Arabia lists two mangrove projects across 22 sites for future carbon credits](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNll1a2U2NFpvSUZpb1FVMmZzaEhYUTkxQVAwT0NXUmN2MzBBeGlUMWlvNjY0blZmZjhIb3g1SFlGVFA1bVNlRjBMQkJrSTNSUkhQOXZEQlBvMlB5Nms5V0xFV002dzdtZXFCT3JuRnBadktsckM2Umh5Y1ltLUhYQzdiRmQ?oc=5) — **https://houseofsaud.com/** · 12-28 01:13 · 자발적 탄소시장 / VCM
-- [From Biochar Pods to Bond Markets: SwissX Carbon Union’s Blueprint for Trading Verified Restoration Outcomes](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRDJ5a2dYdU9OejgxQ0RCVG01Nkc2MGpoZW9kTEFrMTFERGEzQTdlTmJCZGUtWGxPMkFxcmRBYm03SU9jLVR3VTRBcVdOUWtGZTBQZ3g0dmNQNDA5N2RoWldBZGtJWWhvNVhlbnZSb19aSVNiRHIxUmVGVnVvN04wd1F6cW8taXhpQlp4Q3Rna0hhNE45LXJwUHRuR090Tl94bUViaDFDR194Sm1sckZUYlJhZkJkYjV5NnRIZGwyUmRPMVFmWkNLR2tPQzA5MVBWY2lnejFNTHJ1YnNGV3JBLQ?oc=5) — **Shockya** · 12-27 23:02
+- [Frontier Signs \$84M Carbon Removal Deal With Canadian Climate Tech Company Arca](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRFdTYXpuQWhTSUp1RXRZcW9HTERjaHFUazdETDFhMmRQUjU3NWZnNkNWMW9nN2F0RGg5WUdBQVlrcE4tWlh6ekZIZWtjSXo3SjFZZE5iRk9CZ1JwRjdVempyTkNNVklmQ1U1bnBfLWd5VXRSdDVETjFzcHQ2NGNNU1g0RHI5WXBnNURrZjFjMHNyRU81TlBvUGZGVVNvYlN0Q05Sd1VZRWU?oc=5) — **CarbonCredits.com** · 12-29 04:01 · 자발적 탄소시장 / VCM
+- [Saudi Arabia Lists Mangrove Projects With 3 Million Tons of Carbon Removal Potential](https://news.google.com/rss/articles/CBMie0FVX3lxTE9hRm1Fa2Z5dlI1SXNmQTU5aFZUU1pUV25HVk5HVi1PSHZDaEpnUXlKTmNKMmFDN2lCRFR5eHRCNnFxWEY4bi1YaUVnSzJxdHZSWUFNaFdPYzc4a1duVHBXeDU1T2lUNVplNWdNQl9qRVdmYy1iWmZKSi1TYw?oc=5) — **CarbonCredits.com** · 12-29 04:00 · 자발적 탄소시장 / VCM
+- [Japan Issues 2026 MOE LD-Tech List for Carbon Neutrality](https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXVKd2h3NllhWngxdzdNd3pnNG5qemZjSjBFTDJYZDNWRkJ0S2RWQmdpUm5Oa1BBX1gwUWJ1eDFodWF2d1hLal9CUDNQc2hCaGRzNzJvZERYYmwzd0VzcGpCZDk2bXVsMThmX0FVUlVNZ0ZXVlc1cjRWbnowUkROcnA4SWlPeEZ1SFplY0NvRGpKYWQ1TmtfMEFtakMxUENs?oc=5) — **ChemLinked** · 12-28 19:13
+- [Bolivia’s New Law Puts Carbon Credits on a Public Registry](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TOVJaZmpMYmNQUk5od3RJckJ2aUduUk41MUxTd1luZHFfZF9BaVphSWJEMVd2UzhpZjZGWmtOdHp4ZVBJUUdyY3pKMUZqTkUtUUZOM2xtX1czd0pNSUN5eA?oc=5) — **ESG News** · 12-28 19:10 · 자발적 탄소시장 / VCM
+- [DENR seeks public views on carbon market policy](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1NMcDVZVnFxc0Vmem1pSGZ2N1FsdTI2VXFtSnFLcFFnRFpjVGItb1lvTjZPUnRPMloycUs0M1ZKTDVpUzRabWF3S3RPUjFFbUFqY2hNY1hTdWR4bE9oT1dBQjdZT0FhVXhESHVnTlBFM2U5LXVjUWwxaGVhNjBjbTY0cTRBdw?oc=5) — **Manila Standard** · 12-28 18:33
+- [Supercapacitor Activated Carbon Market Advancement: Powering](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV0tfaDc5MWYxdEt5UTI5ckQ3TG5UR3JWUk9DWG5GQVE1S0c3VkN0YXlxc1RFRHNHWHJ3ekR5WGdlbVJ4SUNUY3QtM3dfaThQVWlkUTdkRmRIU0hUWjZRS21tRGM2Y1l4THFLWExuc05IMWY5QlU4d0FvTXFTaV9kcXdjVlhEc1BZMHd6akNtUTBxMXNZNVdNb1lSYw?oc=5) — **openPR.com** · 12-28 18:23
+- [DENR adopts plan to forest carbon market](https://news.google.com/rss/articles/CBMifEFVX3lxTE1MUEprekVrRFZ4T3BFWjBhclQ3dVJ0MVFtWjk5MDd0RjlBOGE3cmNOMzlwS2tjY3lXdU5HZWtOZi14ZVdkWGk3d2JaRGt1ZmRlLVhHS0RNR3l3eE5tRzF5SFYwNGttWHl6SnNDdmo2YWFNSjdKbEZrS1FGS0w?oc=5) — **Manila Standard** · 12-28 18:14
+- [Megawide starts Carbon Market project in Cebu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd2N0RWpOczVEM0ZPWFQ5dkVGNUZVdE1KVHNRaDVKanFSeDZVeW1rUEtpQTlfODE2LW1wVjBiZkswdVpVTzYtQmxfek5QQVFock5kc2JaamZJb1B0STExbjl4UFRTSVJ3eDdKVExtSTdqSk53ZUhLTzVjOVdoNGtfMUg4cGlzMHZ0?oc=5) — **Manila Standard** · 12-28 16:47
+- [Fiji targets first international carbon trade by 2030](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWY3S1Q0UkNCSXdJemlVaEEydGMyem9XZjR6N3JBYkdUdHNMbmQ4QlJ3Q2k1UzhPWWJ4UUNLVkhJT2stOTV4WXVhTE9RUDQwNW9qVGRzeVRvTUpVZmV3NVNyaG90dVZJUTlBaUxsNWxKc1NfMTVOUDFPV3dxU0x5RURzQzBRQU9ZN0VJLW5lVQ?oc=5) — **FBC News** · 12-28 12:44 · 국제감축 / Article 6
 
 ---
 
@@ -44,51 +55,86 @@ modified: 2026-12-28T12:21+09:00
 
 ### 국내 · 1건
 
-- [\[단독\]온실가스 단기 목표 42% 낮춘 수자원공사…일부 과제 연속 ‘우수...](https://www.segye.com/newsView/20261227508132?OutUrl=naver) — **세계일보** · 12-28 05:03 · NDC
-  - 이 목표는 공사 자체 배출량만 줄이는 것이 아니라 재생에너지 보급과 국제감축 등으로 온실가스 감축에 기여하는 양을 누적한 수치다. 2030년 목표에는 신규 국제감축사업이 반영됐다. 국제감축사업은 해…
+- [SL공사, 카자흐스탄서 매립가스 발전 추진](https://www.donga.com/news/Society/article/all/20261229/135278981/2) — **동아일보** · 12-29 04:33
+  - 총 시설 설치비 298억 원 가운데 100억 원은 기후에너지환경부의 온실가스 국제감축사업 투자 지원 대상에 선정돼 지원 받는다. 조강희 SL공사 사장은 “이번 협약은 그동안 수도권매립지에서 폐기물을…
 
-### 해외 · 2건
+### 해외 · 1건
 
-- [Mountain tunnel becomes Swiss carbon vault](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSm9rVlZPcGRtd05aYzRjSDFtNmRuSS1pSEtselFCWDI5ekYtZXoxa0hsaWZDT05BWjlrcUJNd2l2Q09PdGVNc1NvYURyZVo2UDRNMDB6NEtSLTQ?oc=5) — **Aju Press** · 12-28 07:27
-- [Gemini 4 Carbon and Neon Get Cryptanalysis Safeguards: What Changes](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHg4ZTVUV3BEZzN6bFotZkVKTklmSVRRQmJjaU1vMDd2VzIzakFxdEY0Y1hFQkFwMlZHM0MxdTZVSjY3elQycmNhbmFwLUNyQkxQQ1FUaGpmcnNDSHlLZjlyUmFIWThzd0pUZUxMbHhTUm1pZTZTdVlJWXVmWEpyZHFn?oc=5) — **OrcaRouter** · 12-28 00:55
+- [Climeworks Solutions closes record year with 40 new carbon removal portfolio partnerships](https://news.google.com/rss/articles/CBMixAFBVV95cUxONF9UMGJlSVJGWGxlWlZtMl9jWDVKdXBhdFBETlR1eTF1OEJvTUgwTkFiakVUYm5nc1ZGVG5CcVBScU1pc01sTDZPVG5DY3N1OFkyanY3aHBKLWE4U19od1hQMGpnbHpqQTJmNjhqcXBMNVA5WklDNnhjek9XWlZuN25WemRxbld6Y0NCX1Q5LWNfZjJjWDU4NXJkV1hMSHh4MGRKeVVoOXU3SXBTZy1iOWdER3JSYmpXZjZJZkh6NDR6eEVF?oc=5) — **Startupticker.ch** · 12-28 20:00
 
 ---
 
 ## 배출권거래제 / ETS
 
-### 해외 · 3건
+### 국내 · 25건
 
-- [EU Ministers Push Back Emissions Trading System Talks To 2027](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOai1iWTRwRE51REx4c093VXVpUXNaMXl1SkZwZjBjRlkyYmVmTmp4MWoyaHZLbmlCakRJMlpCTlR0QldOUUNIMDVSR3Zzb3ZMU0lhSUlnN2hOUUpNczZjdk9UMEhVcGVXWl9jdm1FaXZNOXpnQkswblA5cmJSUVJ0M0lILTdvODhadTd1RkRRWEZqeHgxVWxVVnhCdGdidHVFUTJtR2Y2eFBTcGlXa1RGT1BseDVZRWttUUhB?oc=5) — **Aviation Week** · 12-28 06:05
-- [EU Emissions Trading System Expansion to Cost Airlines EUR 2.4B Annually](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdXlCMHBYWjI4VHE3SUZNODZEaXp4OEMyVTFTcGZtRVg5SWtKWkg0V0VNN2xld0tzbHNQYWIxdm1wSW1yRVdCSVNzUEFua3pXRW9WZ3BXR2o5eWFzQmxNTTlwWDFKUlhkaUtBcEg3SnZfUFZ1YXp5Yld0MUNtVTNkYVh5cDAyNDFvVVhCZjMwVTkzUFJRMVJ5ZUh5ZFd0a0NaSFVDZHZnSUVyU24zbUx4OFI2THFkVFNHcjA2X3M5V3MwZjVjZVdsVDdUaWdqV0Q2ZUhFbEpmWmlka3NFOU0tNExLYkpuMk1mOVNtWA?oc=5) — **Supply & Demand Chain Executive** · 12-28 02:40
-- [Europe Extends Its Carbon Border Mechanism to Norway and Iceland](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ29UaGhzUWN1RElYbGNtblNabkJpeWlyM0hzQ3NRZkE2YTFSR0JXck9DS19kMUFaZDFqNGxNaDVyYW1EOTZQemcyMXBxS2NoVW45OXlyc1ExNWNjSWl4SmxoTHhyOVYyeGFWUEhpdWh5SEZ4Y3lHdGlES3ZCeDFyRg?oc=5) — **EU Today** · 12-27 16:45
+- [온실가스 배출권 가격 급등락 완화…내년부터 경매 물량 자동 조절](https://www.dailian.co.kr/news/view/1732764/?sc=Naver) — **데일리안** · 12-28 16:30
+  - 이날 위원회에서는 3기 배출권거래제 운영 결과도 공개됐다. 지난해 배출권거래제 참여기업의 온실가스 배출량은 5억3955만t으로 2015년 제도 시행 이후 가장 적었다. 경기 둔화에 따른 배출량 감소…
+  - 관련 보도 10건: [아주경제](https://www.ajunews.com/view/20261228155838437), [뉴시스](https://www.newsis.com/view/NISX20261228_0003926262), [뉴데일리 경제](https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850315.html), [메트로신문](https://www.metroseoul.co.kr/article/20261228501044), [뉴스;트리](https://www.newstree.kr/article/view/ntr202612280016), [bizwork.co.kr](https://www.bizwork.co.kr/news/articleView.html?idxno=422204), [아시아경제](https://view.asiae.co.kr/article/2026122818291968236), [ebiznews](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EUGZLRjlKbE9DeXRiWXJEM2hjQldVZ2lweGNQenA5NklSSUZlUjJyQW9laG1TYnROSDZyOXVqbG9jRUU0elptVmkzOGstdGNTWW0wNDRlZWU5Q3lyUm4zSjhmcF92MVBIbjFn?oc=5), [에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE5EdGU2UGpHXzZnNkRrN01NX3owZi10M0M2VGo0WF90ajBMZV9ZLS05UjZqMUw2YVkzNm5ha1JBWlJYVGJYRE03aGJpTjFXOXlnQkk4WjdJUHlJT0ZtY3hUaElLbmJQcUtoVGF3b2hTVWZnZw?oc=5), [이투데이](https://www.etoday.co.kr/news/view/2666283)
+- [온실가스 배출권 가격 급등락 막는다…한국형 시장안정화 제도 도입](https://www.nocutnews.co.kr/news/6628006?utm_source=naver&utm_medium=article&utm_campaign=20261228163104) — **노컷뉴스** · 12-28 16:32
+  - 한편, 위원회는 제3차 계획기간 배출권거래제 운영 결과를 보고받았다. 3기에는 참여기업의 온실가스 배출량이 감소 추세를 이어가 2025년에 제도 시행(2015년) 이후 최저치(5억 3955만 톤)를…
+  - 관련 보도 2건: [머니투데이](https://www.mt.co.kr/economy/2026/12/28/2026122815434142370), [에너지신문](https://www.energy-news.co.kr/news/articleView.html?idxno=230945)
+- [탄소배출권 가격 2만원 밑돌면 공급 줄인다… 2027년부터 자동 조절](https://www.segye.com/newsView/20261228513949?OutUrl=naver) — **세계일보** · 12-28 17:00
+  - 탄소배출권거래제는 기업들이 온실가스를 배출하고 남거나 모자란 배출권을 정부가 정한 한도 안에서 거래하도록 한 제도다. 거래량과 거래대금이 줄고 가격이 하락했다는 것은 기업들이 배출권을 굳이 사고팔.…
+  - 관련 보도 1건: [https://www.climatepol.com/](https://news.google.com/rss/articles/CBMibEFVX3lxTE1jT0tIV3RjczlQVFZFak9YUjdQYmcydnVxbzhKV095NmRxem9NNWNxNnlZNTcybXBDSmxObW5LUUVldnFxRW9iY0Q4M2pWcFRzTGpIR29Tdk5DTFdGXzFlZ195VDllY1pXRDFDOQ?oc=5)
+- [【데일리 ESG 정책 브리핑】배출권 가격안정화 제도 내년 1월 시행·지속...](https://www.impacton.net/news/articleView.html?idxno=31281) — **임팩트온** · 12-29 10:06 · 자발적 탄소시장 / VCM
+  - 제3차 계획기간 중 참여기업의 온실가스 배출량은 감소세를 이어가 지난해 5억3955만톤으로 배출권거래제 시행 이후 최저치를 기록했다. 유상할당 경매수입은 제2차 계획기간 4852억원에서 제3차 계획…
+- [내년 탄소배출권 물량 '자동 조절' 가격 급등락 막는다](https://www.safetimes.co.kr/news/articleView.html?idxno=249042) — **세이프타임즈** · 12-29 09:58
+  - 박홍근 장관은 이날 회의에서 "탄소배출권의 과도한 가격 변동은 기업 경영의 불확실성을 키울 수 있다"며 "오늘 의결된 방안은 배출권거래제가 한 단계 더 성숙하고 예측 가능한 시장으로 도약하는 중요한…
+- [배출권 경매 낙찰가, 상단 도달시 예비분 풀고 하단 미만시 수량 축소](http://www.e-platform.net/news/articleView.html?idxno=108267) — **에너지플랫폼뉴스** · 12-29 07:34
+  - 한편 위원회는 제3차 계획기간 배출권거래제 운영 결과를 보고받았는데 3기에는 참여기업의 온실가스 배출량이 감소 추세를 이어가 2025년 발생량이 5억 3955만톤으로 2015년 제도 시행 이후 최저…
+- [배출권 경매 물량, 내년부터 가격 기준 따라 조절](https://www.vegannews.co.kr/news/article.html?no=432480) — **비건뉴스** · 12-28 23:02
+  - 위원회는 제3차 계획기간의 배출권거래제 운영 결과도 점검했다. 참여기업의 지난해 온실가스 배출량은 5억3955만t으로 2015년 거래제 시행 이후 가장 낮았다. 유상할당 경매 수입은 제2차 계획기간…
+- [탄소배출권 급등하면 물량 자동으로 푼다…내년부터 시행](https://biz.sbs.co.kr/article_hub/20000355436?division=NAVER) — **SBS Biz** · 12-28 18:20
+  - 배출권거래제 참여 기업들의 지난해 온실가스 배출량은 5억3천955만t으로, 2015년 제도 시행 이후 가장 적었습니다. 박 장관은 "오늘 의결된 방안은 배출권거래제가 한 단계 더 성숙하고 예측 가능…
+- [탄소배출권 4.5만원 땐 비축분 풀고…2만원 밑돌면 공급 보류](https://www.sedaily.com/article/20131784?ref=naver) — **서울경제** · 12-28 17:55
+  - 배출권거래제는 정부가 기업별로 온실가스를 배출할 수 있는 양을 정해주고 이를 초과해 배출하는 기업은 부족한 만큼 배출권을 사도록 하는 제도다. 그동안 정부는 배출권 가격이 급등락하면 시장 상황을 살…
+- [내년 1월부터 배출권 경매 물량 자동 조절…가격 상·하단 기준 확정](https://news.google.com/rss/articles/CBMiakFVX3lxTE9sMEp4aEFrQ29NRHVLQ0xfZHZzZ2ViUDRyNEwwYXM3YUxFN3FibXZPcVVCT2p4dVFzTWtGTVJ0REZXRHNQQUw2cTljY0c2WHpkZ1FLOTBMZi1iYTFYRUViVnJfTXZ1eXQxN2c?oc=5) — **이즈보험** · 12-28 17:47
+- [온실가스 배출권 가격 오르면 예비분 추가 공급…내년 1월 시행](https://www.delighti.co.kr/news/articleView.html?idxno=127500) — **딜라이트닷넷** · 12-28 17:46
+  - 위원회는 제3차 배출권거래제 운영 결과도 보고받았다. 제3차 계획기간 참여 기업의 온실가스 배출량은 감소세를 이어가 지난해 5억3955만t으로 2015년 제도 시행 이후 최저치를 기록했다. 배출권…
+- [내년부터 탄소배출권 가격 자동조절](https://www.hankyung.com/article/2026122865201) — **한국경제** · 12-28 17:32
+  - 내년 1월 온실가스 배출권 유상할당 경매부터 기업이 사고파는 배출권 가격 급등락을 막는 자동 조절 장치가 가동된다. 정부가 미리 정한 가격선을 넘거나 밑돌면 배출권 경매 물량을 늘리거나 줄여 시세를…
+
+### 해외 · 4건
+
+- [Korea to Release Carbon Permit Reserves at 45,000 Won, Halt Supply Below 20,000](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFpRQlRYUEd6bjVmZkJqVkxCdUxja09vR01PemVVWFN3VEdxdUJfS1BFbFdZNGxhZjZNeGh3OFRwOUVYc3h1dm9FMm0wRV9EYmVqdjBEN1BjQ2U3bk9GRnBtTjZZQ2lEQ1RLNjVKUTF3WGFNN1hFa0UzLUN5LVBpR2NIeDhlQW1iMWdOeUhFSERKdzJnOFVDZ2xob1NPaU1f?oc=5) — **Seoul Economic Daily** · 12-28 17:55
+  - 관련 보도 1건: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmtpZTA2dWZGV0NCcmhCZTJ4RHdLa1RDLW9wZm45aVU4YVc0NUEyTVA3SzRfclA2aVAteXdYYUIzZVlMZV8wVGlFTjFWUEprVnBmRlFpekNvcnI5ZDQtNkpSVFkwYnpOUnBMcHYxNF9XTFE1Y1M5RHFtRHk0MXYxODRYWk1iT0d0OGRCTVl6bzZPSHZWMVVLNTZxb1pXN24wejJn?oc=5)
+- [UK Flights to the Canary Islands: Carbon Charges in 2028](https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3RBQXFFdTVEbUtlSkpDNGJGLVctVnNqU0VOejZMOWZPR1BJRXlJd3VXeEh2elVoWmVkbjhMRmlZTXJCbnpCa0tHMktjZU9FOVVwTUF6VUpKdGY1M24wZUotMDlJNzJudzZ6SUg0RlZ6Y0xndHdvQ2VzYVJ2ZGRlZHM4Z2hrVzUzWFpKeXVpYjJvOEpZQ3RnQ1ZlS2xoUVJscnF5U0xR?oc=5) — **KarloBag.eu** · 12-28 21:11
+- [EUA prices drift lower as EU ETS review in progress](https://news.google.com/rss/articles/CBMingFBVV95cUxQbUIzX3FUNjVNMEhSY3F0R2lVVkRDSVVmYW4tYmpoMFlOb2M1V0ZhZmxZUV9GRzRqSFhjLVRieE1LNzdmdWpBV2NFd3NiSTIxN2dxU3FoSDlNdG1YVnNRMS16V2lBaVUzZVpwY3ZyOElfX3BCbG55NUEtTkJyXzRpd2g2UXF1N2FKc2hvWlFRZzNLa1puR0JJSXFaYmt0QQ?oc=5) — **CemNet.com** · 12-28 15:06
 
 ---
 
 ## NDC
 
-### 국내 · 8건
+### 국내 · 10건
 
-- [칠갑농산, 스마트 생태공장 구축...연간 전력 92만kWh·온실가스 384톤 감...](https://www.thepowernews.co.kr/view.php?ud=20261228111735740037600e7ec7_7) — **m.thepowernews.co.kr** · 12-28 11:22
-  - 지난 2026년 10월 29일에는 한국환경공단의 중간점검에서 주요 설비의 구축 현황과 온실가스 감축 목표 이행 계획을 점검받았고, 이후 설비 시운전과 모니터링 시스템 연동까지 마쳤다. 회사는 이번…
-  - 관련 보도 1건: [메가경제](https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579600345485)
-- [기후위기를 성장 기회로…2030년 해양수산 온실가스 70% 감축](https://www.newspim.com/news/view/20261228000580) — **뉴스핌** · 12-28 12:19 · 자발적 탄소시장 / VCM
-  - ◆ 친환경선박 금융·재정 지원 확대 국가 온실가스 감축목표 달성에 기여할 수 있도록 해운·항만과 수산업의 저탄소 전환을 지속적으로 추진한다. 친환경선박 보급을 위한 금융·재정 지원을 확대하고, 항만…
-- [금탑산업훈장 칠갑농산, 스마트 생태공장으로 온실가스 384톤 줄인다](https://www.globalepic.co.kr/view.php?ud=20261228112330961337600e7ec7_29) — **글로벌에픽** · 12-28 11:28
-  - 지난 2026년 10월 29일에는 한국환경공단의 중간점검에서 주요 설비의 구축 현황과 온실가스 감축 목표 이행 계획을 점검받았고, 이후 설비 시운전과 모니터링 시스템 연동까지 마쳤다. 회사는 이번…
-- [해수부, 이상기후 위기를 기회로…해양수산 새로운 성장 기회 찾는다](https://www.mt.co.kr/economy/2026/12/28/2026122810014641873) — **머니투데이** · 12-28 11:00 · 자발적 탄소시장 / VCM
-  - 특히 국가 온실가스 감축목표 달성에 기여할 수 있도록 해운·항만과 수산업의 저탄소 전환을 지속적으로 추진한다. 친환경 선박 보급을 위한 금융·재정 지원을 확대하고 항만 하역 장비의 친환경 전환과 육…
-- [고수온 피해 넘어 신산업 육성…해수부, 제5차 기후변화대응 종합계획 ...](https://www.news1.kr/economy/trend/6399978) — **뉴스1** · 12-28 11:00 · 자발적 탄소시장 / VCM
-  - 대비 온실가스 배출량 70% 저감과 블루카본 흡수량 106.6만 톤 달성 등을 목표로 5대 전략과 12대 추진 과제를... 탄소크레딧은 온실가스 감축 실적을 거래할 수 있도록 발행하는 배출권을, 총…
-- [기록적 폭염·폭우, 기후재난 다음은 '청구서'…2027년 기후대응 시험대](https://www.news1.kr/economy/env-policy/6399612) — **뉴스1** · 12-28 06:00
-  - 이창훈 국가기후위기대응위원회 민간위원장은 "2030 국가온실가스감축목표(NDC) 달성을 위해 지금의 속도와 방식만으로는 충분하지 않다"는 입장이다. 이 위원장은 2030년에 가까워질수록 감축 부담이…
-- [\[기획\]기후위기가 만든 新시장…재계, 기후테크서 먹거리 찾는다](https://www.m-i.kr/news/articleView.html?idxno=2035190) — **매일일보** · 12-27 13:00
-  - 세계 각국의 탄소중립 정책에 발맞춰 온실가스 감축 기술을 사업화하는 한편 폭염과 가뭄 등 기상이변으로... 내년 2분기 가동을 목표로 설계·조달·시공(EPC)을 맡고 있으며 준공 이후 20년간 시설…
+- [탄소중립의 과학적 해법 찾는다…내년 3월 출범 ‘기후과학위원회’ 위...](https://biz.heraldcorp.com/article/10982703?ref=naver) — **헤럴드경제** · 12-29 11:09
+  - 이창훈 기후대응위 민간위원장은 “2030년 국가 온실가스 감축목표(NDC)를 달성하려면 감축 속도를 높이고 현장에서 실제로 작동하는 과학적 해법을 마련해야 한다”며 “기후과학위원회의 분석 결과가 실…
+- ["내년 기후대응 분수령…재생에너지·기후도시·녹색산업 전환 본격화해야"](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRVUl1ajR0VEFRWnBzMmdoUGk4bTVQR3FlYWtqR0x5UXhpT3gxSnliYjhVbEhOOFVpVXdjcVR3cW1vQ0NBMVFpSjE5UWU?oc=5) — **에너지프로슈머** · 12-29 07:41
+- [온실가스 감축 미루면 미래세대가 비용 치른다](https://www.sidae.com/article/2026122810422667335) — **www.sidae.com** · 12-29 04:00
+  - 헌법재판소는 2024년 8월 탄소중립기본법에 2031\~2049년 온실가스 감축 목표를 정하지 않은 것이 국민의 환경권을 침해한다며 헌법불합치 결정을 내렸다. 국회는 지난 8월 2045년까지 2018…
+- [해수부, 제5차 해양수산 부문 기후변화대응 종합계획 수립](https://www.klnews.co.kr/news/articleView.html?idxno=324303) — **물류신문** · 12-29 00:26 · 자발적 탄소시장 / VCM
+  - 온실가스 배출 감축과 흡수원 확대 통한 탄소중립 이행 국가 온실가스 감축목표 달성에 기여할 수 있도록 해운·항만과 수산업의 저탄소 전환을 지속적으로 추진한다. 친환경 선박 보급을 위한 금융·재정 지…
+- [2035 탄소감축의 승부처는 기술이다.](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqQm1vRE12X1VuX1VDTG1qNE9FV3hsdk9qby1Pb0xpTDU2ZmROc3Jvb19xVk5pSzh6azNWY1drT3BMYk1vWnpDS19OQTZpYXd0Ul84?oc=5) — **유스연합** · 12-28 17:44
+- [(2026.12.15) 2026년 제12차 온실가스 감축 분과위원회 개최 결과](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZFRpNzlWdFdxXzNSelFFa1FMTF9tSzBpQXNmV3lac2pjLTI5VEI2VzRBRnVQOHlvTE9sSTVZRDY0bVJJaUtlYjNXMW1VTW1oTXpfNjg0UlBOMFBESlRid1RPV2NhMXFrLWlmX19kT01sZU9VNDgxdFRJUktVNmMtcnV4cG54dlZvNUZXQTQyeV9heEtQUWlvZEhkOA?oc=5) — **국가기후위기대응위원회** · 12-28 15:44
+- [해수부, 해양 잠재력 기반 기후위기 대응 추진](https://www.todayenergy.kr/news/articleView.html?idxno=307581) — **투데이에너지** · 12-28 15:36 · 자발적 탄소시장 / VCM
+  - 다음으로 국가 온실가스 감축목표 달성(NDC)에 기여할 수 있도록 해운·항만과 수산업의 저탄소 전환을 지속 추진한다. 친환경 선박 보급을 위한 금융·재정 지원을 확대하고, 항만 하역 장비의 친환경…
+- [공공부문 온실가스 실적, 매년 갱신된 전력배출계수로 산정 추진](https://www.energydaily.co.kr/news/articleView.html?idxno=206570) — **에너지데일리** · 12-28 15:16
+  - 공공기관 등의 온실가스 감축 이행실적을 산정할 때 매년 갱신되는 국가 전력배출계수를 적용하는 방안이... 기후에너지환경부(장관 김성환)는 28일 '공공부문 온실가스 목표관리 운영 등에 관한 지침'…
+- [칠갑농산, 스마트 생태공장 구축… 연간 전력 92만kWh·온실가스 384톤 줄...](https://www.etnews.com/20261228000244) — **전자신문** · 12-28 13:17
+  - 지난 10월 29일에는 한국환경공단의 중간점검에서 주요 설비의 구축 현황과 온실가스 감축 목표 이행 계획을 점검받았고, 이후 설비 시운전과 모니터링 시스템 연동까지 마쳤다. 회사는 이번 사업으로 정…
+- [\[보도자료\] 기후대응위, 제3차 산업부문 저탄소 전환정책 포럼](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yNTJnWmlRdHBLS01ueGFWOThIbjhEUlZ6LUk1QkJuR1YyX2UtVmEwcTg4NmVoN0MxU2xMRmNVS0pnREFXdDZDMzh2UVJzOFc5MmtvRWdoV2lvTDc4Sm9NMXNR?oc=5) — **서울Pn** · 12-28 11:31
 
-### 해외 · 3건
+### 해외 · 8건
 
-- [Bank of China Signs Climate Finance Pact](https://news.google.com/rss/articles/CBMic0FVX3lxTE43aVZ6bEthMTA2SkNyUF9TUWhmZmo4RkctSk1tOFdOaHlya0ROUkxUcE1QcDRZVi1OVHdzR2tKRkdSNW9HMUxoZE1mYm9nSXpiUW04WW5DS0t6dnBUTDNsc25lZ0ExTFZSV3NubHRGTE5UYUk?oc=5) — **ESG News** · 12-28 04:44
-- [Pakistan Needs \$565.7 Billion to Meet Climate Targets by 2035](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZjBVaEVxUWlUTFhtVFV1MzRlVDdqMXJFa2FzZ2FMbkhIRC02bHU2Mnp3VkNmaGFNYk1CZkpleUpTNTJyQkVvSWhRVmMtQ2JmV3ZPSzViZzRkblJJRDBTd05oalppMDFXTEo1dnFvSGpmSVlyWFBXeXhwbDh1LXFNdXhBV1VCU0ZGSVQ3QVowQzh0TUp3MmdkT1BZU2bSAaIBQVVfeXFMTUlNYV8tN2FwR0xKS2dudjdHWGpzek52ME1PMGhCWk9hOFlTd3N4bkZ4bGo4d1Q5Tmc1RmU0NGJqS0I3bW1yV0pqam8yRWxyalNPeDZWVGNWUm5weldubDJBVUR1ZER1NDc1TU4zWlZIaENVT1lPVmtBTE40b2o1WjZHRGktOVMzZWJYTkwzVGtoUXQ3N2hoZWMzUERfNlRUcmpB?oc=5) — **ProPakistani** · 12-27 23:55
-- [COP31 climate funding: new doors open for Lesotho, but gaps remain](https://news.google.com/rss/articles/CBMia0FVX3lxTE1tOElKZHdvV0ViMTFXMEpmYnN5S3p4WW82dVZEdXVSdmZSeFRjakg1OG1kZVZQa0lYV2pNVG5HMnMtOVVvWW5fVno1RFlQY3BQN0syVHI1Q0VEeHFHamRaUTNlUVBiRE9nUk9j?oc=5) — **lesothotribune.co.ls** · 12-27 12:18
+- [Climate Adaptation vs. Climate Mitigation: Understanding Where the Funding Opportunities Lie](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMkQ2cWFpZGhPaTJaTHNRUlEzWFFBbW8wRXRNYkdUMTNLYllqdFpJSWszQUJnUTlWMy1uSkVqVFVjdXB1elZtOVFPdndxX0dNazJFR0VndFNvV05NVXpKMmV1SWhYblN5cHltakdmUkY2ZDRFcmo4Q2lCZm90ZUxrT0htN2Rxa1o2ajV0WXlnRnpkV0lkQ3owOC1ma2ZqRm14QkZBRDNiaGlZVi1hM21WdVNJZmtWbW85dURQVVBsR3ZEYWpxdG45aHlGN3N0QVptVzdRbGN0VzNGQmpFaGhjTzE3SmtCeUZoVFdta21CTdIB9AFBVV95cUxPV2YxYmhYclA2eFpRaWVvTm52THpBTDM3RjJzN0htSF8ybm1RZVVpSGlYdTRPdlNoSjFTU3VRM3pZbkJTQVFSOFhNVkt6MFRnOTk1V0o3NGctS0JUcUlWLVdMSzI0UXk4TG1TX2xscl9SVDVINnNObzlmTlhSODFIbE9HRlhYdm1oM0dhYmF3RFg4eVNncXFQSFFaMXZlSk1keGFYMkJTRDZ0NWVXMWpCNEFzaEptME9NZ0tHeDB1cEhOLXdJYUhsYzRiYVZORG92OFdncUh5dWU5V3Y3a0trcUk5VTJIbWN3dG51cWFHd1FsdEdr?oc=5) — **fundsforNGOs** · 12-29 10:24
+- [15 Climate Action Project Ideas That Could Attract International Funding in 2027](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXd3NjVDa0RYbC13aTMyZDkwY0lETTRqUFNvSk1RdWRzWnh6d2QzUkQ2aExsbjhPeEgzMldZTXpFYVQzTTRUcmZVelNEMzRmTHNsNW1KZk9JTnptalhmNDV4LTEwZjJMT1RoNzRfWngwZTJ1OEIxSm9rdDE5UTNtLXlpbWg3cWlTUGFLOE9JTlBXN1lNT0N1TDNTSDBVVlp4eFJQZEhHekFWalRVTzBHeHhYaDJBQdIBuwFBVV95cUxNeThkRHFmY2VHNHhnemNKWHR5bGdSQV9teUd0YlI2NDBEMlllZlpzSzJGNjNXN3kxTkt6cVB6dHJLN0xPaTZBRlhwMGl5UVdjZGFiajRqOFZ4a25BRk90SGhfcC1vcHhfWFQwSFU0aXEwTGZOZ0lZUnVOQmpTaFdsWS12SGZWNGtJeWlrZE1kdXJlYUNVMXhqQ25wYTJ2VHFIM24yUmcxN1JjZm5sRUdPVDJ2T1MxaE1mMVV3?oc=5) — **fundsforNGOs** · 12-29 06:21
+- [NDC slams Enugu gov over ‘psychiatric evaluation’ remark against gov candidate](https://news.google.com/rss/articles/CBMingFBVV95cUxOUTNFRm9qbjFvMm8xbmRpVjBNaHRiamdWb2duc3FSaXpNOVljcUZVQWQxTnhZLV9wY1oyYkVlb0xnZ0tKTXh2aWpyTHhKUXk0b3lOVVBEZlhIYVFuWTdBYm1sMzZRMDM4T0haeGloZjlrTWpWdDNyVFBnTEJxRHVsdXMxLXBJOEozRVIzNWw2dWFuZzJIaTFUUFVjVHRJUQ?oc=5) — **Punch Newspapers** · 12-29 00:06
+- [Climate action gap deepens food crisis and requires urgent reset](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVFwdjZVdFUxZHIxdlFwOEdzQUpUQVpOSTRqcXJCZjFHUlFKcXV2VmhISjVIYTVjY3Z6UXR0NlQtSi1KckVhWWJ4ZDB1UldVVDJsZmFjazYzRGRBR1lWWVdBMWhXaHctbXlRWXY2UEc5ZEJtWGNocktHeGNGa1JXVWRPaFA0QnE1VmRZVkpTN2c0WUxiYTZB?oc=5) — **Businessamlive** · 12-28 16:36
+- [Energising Viksit Bharat: India’s progress in climate action and clean energy](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWkyN01XN2N0TmpZY2JNRUEwWE9KWXNZQ0hIX2RrVWdxT3BxMG1TcURFNXExOUwtOG00SHBuSlNVSnA2RDg5Vk1rXzk1cjdSSUxlRHE5VmFzUVNUbXpSaXpzUWlXWS1fQzFzMUptRGtmR2dyclRqV1FsV2lIWEY1RTJCVUZWbXdpelZZcmRJbGtiLUtZQlNueHNHLXAyZzdhazdlWGRVU2dvcFZJ?oc=5) — **Northeast News – Northeast India news 24×7** · 12-28 16:15
+- [Climate action: A lukewarm 2026](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQUdISTQ2bFJiY2dxM1p2RzBxRk14SU5fTEpTdW9KbjRtcEpCSFZ5T2hwR3gwTU5TZElHaG5WckJEejlQQ2h5NktNMzEzdzlSRzRzaF9rbnZVdm1KUHlOeFJSMHhXV1ZTRUczdnU2azVBZnNneGVfYXo1Nnd0ajY3SDRGMG1lSjVROGl0TkZLZk8?oc=5) — **ET Edge Insights** · 12-28 12:30
+- [Fiji needs \$18.5 billion for climate action](https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1l0YVZHUllCcElZbTJXN1hJOXFPTDU4dHBJRFJwQnlnaGtsQzQyNzVncHlhWFVDaEFoRU5nSFNBdHJsSml1bzQzME1pM1p4TUw0ajVVc2JQV1pYOVJTdk9ZUkt3dG5zdUo1c3Vrb0F5Wi1QZVY1MkpobzhFMFhJXw?oc=5) — **FBC News** · 12-28 12:14
+- [India's climate finance taxonomy could reshape how budget money flows](https://news.google.com/rss/articles/CBMi4gFBVV95cUxON0RONHh6U1c4Q0RQR0NQcDF4M0k5U2VzclJKZmIzd3hLemhSM3kyQllaa2tHVVVYQUxaS2RndVVuUlIxeXVzSGNFNGxTT05jZXd2X3NOS2NUbUhad01jOG43R1pUR2pUN0d1amhJMFBtVmVVSWhzanQ2WVJENkZGUnB5UDVuSl9Ba3V0NGtla0FrWmo1MjU2WFFNcjBDbFJXY0NuS29aS2JxZkNZbDlhQjFIUFV0WFg4WG1tWl9nZDRQQzg3VGFvYXotRll6UjRDRU02UHFQTlNGenhWWUtYSnp30gHnAUFVX3lxTE1HRzNucFpoTUpVc3pHSGtKNE41d050VEtEb0VaTE9YY2xGT0k5Z2p2TDV3ejZ5YmtpRVZFSHY0eDRTRnR2Z1YwWmp2eUgtLWtCRWVQTWRvc2pneVJiUjlscWp3OHpLQzliYzc2Z0VVYTU1cjNVSHVKOEJ1c0pqWDB4bkxZai1ua0lCYWVvR0RCUnVLb0Jzc05Wbm9ENzZiMGw2NGdlN3ZJMUZkQ2tJVlBkWW4wSjVHa2Z5bXRGLUJ4RDB3eFA0WXJHMlYtZ1VSX3piVmFRN0JWdks5aVljcFFxaDhqZEszWQ?oc=5) — **climate.economictimes.indiatimes.com** · 12-28 02:43
 
 ---
 
@@ -96,174 +142,220 @@ modified: 2026-12-28T12:21+09:00
 
 ### 국내 · 1건
 
-- [유럽 탄소국경세 강화에 현대제철 탄소저감강판 빛 보나, 이보룡 'EU산 우대' 대응 어떻게](https://www.businesspost.co.kr/BP?command=article_view&num=455180) — **비즈니스포스트** · 12-27 06:02
-  - 27일 철강 업계 취재를 종합하면 내년부터 영국과 유럽연합(EU)의 탄소국경조정제도(CBAM)가 시행되면서 탄소 배출량이 가격 경쟁력을 좌우하는 주요 변수로 떠오를 것으로 전망된다. CBAM은 수입…
+- [\[2026 철강 결산\] 中 저가 공세·美 관세·CBAM '삼중고'…현지화·고부가...](http://www.srtimes.kr/news/articleView.html?idxno=220990) — **SR타임스** · 12-29 12:00
+  - 특히 올해는 유럽연합(EU)을 중심으로 탄소국경조정제도(CBAM)가 본격 시행되면서 탈탄소 전환이 더는 미룰... ◆美 관세 장벽·EU CBAM 본격화…수출 더 어려워졌다 글로벌 무역 및 통상 규제…
+
+### 해외 · 3건
+
+- [EU agrees not to apply CBAM surcharge to Ukraine for unverified emissions](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmFpbldJZmVNb1M2UTZSZDBsSm1IWmVHVlZCOHFhODNsSlliSEVxNk52cjlPRHhtM3dLR3B6RnpxRU15X3pvUUJpY1c1d2cwTjFZQVltMWtSd0hYVkJyT2w0Vl9WRVR4MTVGSHBpQjRjSG1QTFgwckFsNE9HWno5Z3BQZnFMVW5sc2lxaU9IaEZGbXRibTJwRE1fR2xIb096T1VNdjVxYm1RVVVZWGfSAbMBQVVfeXFMTkw3dGpoTVhVZE9rVC1zX21oTUVNUF8tUTlKVDZNTkh4SnJONWhuZGc0cGgteWtnZWZYNFRKcG9KT2ZUZzh1MGRpczZtald0RmVVc0Z6RzBNNDFhbDlLWjZCU25lVDctc2dtSGJxby1JcXN6TDFLTDJnUnpUS1RYWlczeVMxT0YtNWxqT1RYZ1ViWnQwVGhWOEpJY1Q3LXc0b1ZCQ0ZCVGMwM0ZVNmFObVVUbEk?oc=5) — **LIGA.net** · 12-28 19:51
+- [Six GCC states insistently urge the EU to limit CBAM affecting aluminium and trade](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVhPTzhCNV9sQ1M0SGRzaGpNcFphdTMzUWRzU1BmbzlIa2lhZFc0R1pia0lRamRENFl1aWVRYmdhOGVzMnNlQzU1MVQ1T3NkR1JLV0NzUXE2Z1VBWjZsc2JZMGY4RmhjcEFVOEhGUkR0Ym54UHZ1dGprSGdEY2Z3SnU2WVFYa3dyOXpHTFd4NVFOV1pmcWdLUVR6dVlRXzVqdFh2czBXWGJHTUZtX3dNUTdHQUtPX2NZaU9V?oc=5) — **AL Circle** · 12-28 18:54
+- [SMM Analysis \| EU CBAM downstream deal brings new carbon-cost considerations for aluminium exporters](https://news.google.com/rss/articles/CBMigwJBVV95cUxPRjg0UUF6cjNZUFQ1SXJUM2t1RUdLU1hlUkFsakFxbUZsb1EyWmt1MzBocEdmMGxxOFVPTDl3SmpBclVsbW9KekdNd1V3RXZDTzc2cWZRdFZXQW5WYjFhV1pYelZnZVFXQTlDTHNLakhTM25UQVlnS3lKSFh3WlN0NnlXaC1OcXh3bjFQTEJfeGNDejIyQnFDeDRWRXRpZDFfQ0RyaE9Sa01nWHR1eVhrdUkwdVFWeWJ3UDBqd3ZwNmVrZ1dxZFlBWFZ1SUNocVJVcDQ2UWtvcEhPOWdaTzdFNjFOaE1zLTFCVlpWUE9FWloxT1UyTTBTQjBpcmFZaXJQdTZZ?oc=5) — **Shanghai Metals Market** · 12-28 14:33
 
 ---
 
 ## 자발적 탄소시장 / VCM
 
-### 국내 · 2건
+### 국내 · 15건
 
-- [해수부, 2030년까지 온실가스 70% 감축…블루카본 106만6000t 확보](https://www.dailian.co.kr/news/view/1732452/?sc=Naver) — **데일리안** · 12-28 11:02
-  - 해양 탄소흡수원을 국가 온실가스 인벤토리에 반영하기 위한 기반을 마련하고 해양수산 부문 탄소크레딧 발급·거래·활용 기준도 마련할 방침이다. 연안 재해 관리는 사후 복구에서 사전 예방 중심으로 전환한…
-- [해양 탄소배출 70% 줄인다…해수부, 2030년 목표 제시](https://www.newsis.com/view/NISX20261228_0003925212) — **뉴시스** · 12-28 11:00
-  - 민간의 탄소중립 활동을 유도하기 위한 해양수산 분야 탄소크레딧 발급·거래 기준도 마련한다. 기후재해에 대한 대응은 사후 복구에서 사전 예방 중심으로 바꾼다. 항만 방재시설을 확충하고 설계기준을 개선…
+- [한국표준협회, 국내 최초 국제표준 기반 탄소중립 시범 검증 완료](https://www.enetnews.co.kr/news/articleView.html?idxno=57902) — **이넷뉴스** · 12-28 15:34
+  - 한국기후변화연구원은 감축하지 못한 온실가스 배출량을 상쇄하기 위해 국제 탄소크레딧 인증기준인 Verra VCS를 충족한 탄소크레딧을 구매하고 소각 처리까지 완료했다. 문동민 한국표준협회 회장은 "기…
+  - 관련 보도 6건: [데일리안](https://www.dailian.co.kr/news/view/1732716/?sc=Naver), [스마트경제](http://www.dailysmart.co.kr/news/articleView.html?idxno=134660), [로이슈](https://www.lawissue.co.kr/view.php?ud=202612290952124294f34b3b3f63_12), [서울신문](https://www.seoul.co.kr/news/society/2026/12/29/20261229500031?wlog_tag3=naver), [문화일보](https://www.munhwa.com/article/11641731?ref=naver), [매일경제](https://www.mk.co.kr/article/12244902)
+- [기업 탄소중립 선언, 조직·제품 검증으로 입증한다](https://zdnet.co.kr/view/?no=20261229111904) — **지디넷코리아** · 12-29 11:19
+  - 기후변화연구원은 미감소 온실가스 배출량 상쇄를 위해 국제 탄소크레딧 인증기준(Verra VCS)을 충족한 크레딧을 구매한 뒤 소각처리까지 마쳤다. 문동민 표준협회 회장은 “기업의 탄소중립 선언이 신…
+- [\[해외브리핑\] 미 의회, 탄소 지하저장 규정 개정 수자원개발법 통과](https://www.esgeconomy.com/news/articleView.html?idxno=17937) — **ESG경제** · 12-29 09:12
+  - https://carbonherald.com/u-s-water-bill-could-open-more-sites-for-co2-storage/ 클라이밋액션리저브, 노후 한계 유정 조기 폐쇄 사업에 탄…
+- ["우린 탄소중립" 말로만은 안 통한다… 표준협회, 국내 첫 검증](https://www.fnnews.com/news/202612281752068532) — **파이낸셜뉴스** · 12-29 09:00
+  - 기후변화연구원은 미감소 온실가스 배출량 상쇄를 위해 국제 탄소크레딧 인증기준(Verra VCS)을 충족한 크레딧을 구매한 뒤 소각처리까지 마쳤다. 문동민 협회 회장은 "이번 시범 검증을 바탕으로 국…
+- [해수부, 해양 탄소흡수원 3종 산정법 개발 추진](https://www.vegannews.co.kr/news/article.html?no=432681) — **비건뉴스** · 12-29 06:08
+  - 해수부는 기존 복원 사업과 신규 탄소흡수원에 대한 연구를 병행하고, 해양수산 분야 탄소크레딧의 발급과 거래에 필요한 기준도 마련할 방침이다. 해운과 항만에서는 친환경 선박의 금융·재정 지원을 확대하…
+- [시민의 작은 탄소감축도 자산으로...SDX재단, ‘성숙사회’ 전환 모색](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nMkNWeS1QWDFyclQ4b3JEOG4wVUx0c0s3bUxlRWx4bTFOcmRTRWdNbFFzcTdGME5MMGc2VUpxdjR5SXBLS0wtWEtQbXp1ajNVb0dILTJUNnVvNUxJUHhvSlNIX3BTUmM?oc=5) — **산경e뉴스** · 12-28 19:38
+- [전국 갯벌 28% 품은 인천…블루카본 잠재력 눈길](https://www.incheonilbo.com/news/articleView.html?idxno=1340327) — **인천일보** · 12-28 19:20
+  - 특히 해양 탄소흡수원의 국가 온실가스 인벤토리 반영 기반을 마련하고, 해양수산 부문 탄소크레딧의 발급·거래 및 활용 기준도 마련하기로 했다. 탄소크레딧은 온실가스 감축·제거 실적을 거래할 수 있도록…
+- [해양 기후위기 극복 나선다···온실가스 70% 감축](https://www.ktv.go.kr/content/view?content_id=766249) — **ktv.go.kr** · 12-28 19:00
+  - 민간엔 온실가스를 줄이거나 흡수한 실적을 거래할 수 있도록 탄소크레딧 발급과 거래 기준도 마련합니다. 해수부는 2030년까지 해양수산 부문 온실가스 배출량을 2018년 400만 톤에서 120만 톤으…
+- [해양에서 탄소중립 해법 모색…2030년 온실가스 배출량 70% 저감](https://www.energy-news.co.kr/news/articleView.html?idxno=230927) — **에너지신문** · 12-28 16:08
+  - 특히 해양 탄소흡수원의 국가 온실가스 인벤토리 반영 기반을 마련하고 해양수산 분야 탄소크레딧의 발급·거래·활용 기준도 마련해 민간의 탄소중립 활동을 지원할 계획이다. 해운·항만과 수산업의 저탄소 전…
 
-### 해외 · 1건
+### 해외 · 2건
 
-- [MoHUA Hosts Carbon Credit Workshop for 15 Urban Local Bodies to Explore Infrastructure Financing](https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1hFeHJVY3JsUmNNcDRiWklocWFPOUtZeUxrMjJYUGhNbHhaN2g2OVpzSXRYR1NsQkdZems4b041Z0pfak1vY3BERlp4VEkyVlljb0JvNVh4S3VNem1aZjNmSGJwQVVvZmJNZVozT3pVbGw2a3ZJUEs0R1dnamRORVp2RHVxMFgtbGZOaWhJNGt1SncteWxKZHVVUjhtY2lybGYtUGRlYUFKWWFQRmNQTnVrb2pzc1ZUMHc?oc=5) — **Indian Masterminds** · 12-27 02:20
+- [EDC taps Japanese firm for forest carbon credits development](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRFpFT25iUUpjWFJDU3JTdG0xTHVRdHZDTGNxc1Q3bmliekZHWXhRMEJUQ29SbGFpOHI3XzdfZjRIZjNsUnc2MldRUUczS3hkbnl3aTQ3WG5TS3dic2VSUnlfSmsxSGJPejV2NlpYcEVXWTJKNFpua2M1MjNvWVIzV3JwQXNyUjJMSHE4eERLSmJQejhsbFBXdlRB?oc=5) — **Daily Tribune** · 12-29 00:42
+- [Oil Companies Can Now Earn Carbon Credits for Closing Wells Early](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLd1V2eUNUNGEzMEF6SS14MU1odEk1SENVNzA0WExkRmpwVDg2WlRQT00ySml2SVlpam5CdjRaaHJiWXg2eHV2TDFOX2ZMRnZTM0Zqd24xU1Q3c3Q2MUxpVkloei1YUmdTQmhhRmdDREs1Mmpa?oc=5) — **ESG News** · 12-28 20:40
 
 ---
 
 ## AI 온실가스
 
-### 국내 · 1건
+### 국내 · 4건
 
-- [AI의 기후 역설…탄소배출을 줄이는 기술인가, 새로운 온실가스 배출원인가](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OcjhfRHRSR2liWDVydU5DQ3JxLTdIRHA1RmJRSnpYbnV0bE14TEk2Q0xPZkFzdnpoZWtoYmJjMWNMSW9fcnBsUlY4THNZN1lVcUJxeWdPRVFja3pQMnZKU2lhTzJTLS01aEtCYQ?oc=5) — **https://www.climatepol.com/** · 12-28 09:59
+- [\[生기업TALK\] 신한자산운용, 2027년 AI 성장 방향성 유효하나 변동성 확...](http://www.sisacast.kr/news/articleView.html?idxno=102438) — **시사캐스트** · 12-29 10:52
+  - 2027년 펀드시장은 AI 산업의 구조적 성장 방향성은 유지되지만, 성장 과정에서의 불확실성은 확대될... 9%)로 역대 최고 회신율 기록 앞서 신한자산운용이 투자기업 120개 사의 온실가스 감축계…
+- [전주 미래성장 해법…AI·재정·문화에 방점](http://www.jeonmin.co.kr/news/articleView.html?idxno=452985) — **전민일보** · 12-28 20:30
+  - 연구원은 AI 특별 도시, 아시아 5대 문화산업 도시, 시민 돌봄 책임 도시, 잇고 지키는 플랫폼 도시 등 4대... 4%)에 크게 못 미친다며 감축목표 재설정과 건물 온실가스 총량관리제 도입을 주…
+- [英 이코노미스트의 2027 세계 10대 화두, 트럼프·시진핑·AI·비만치료제...](http://www.issuenbiz.com/news/articleView.html?idxno=83069) — **issuenbiz.com** · 12-28 14:20
+  - 태양광과 풍력발전 등 재생에너지가 탄소배출을 줄이는 수단을 넘어 국제 원유·천연가스 가격의 급등락에서 벗어날 수 있는 에너지 안보 수단으로 부각되고 있다는 것이다. 4. AI 투자 역풍…빚으로 데이…
+- [\[줌인\] 정부 3대 성장동력 추진…AI 투자·산업 전환·미래기술의 과제...](http://www.dailypop.kr/news/articleView.html?idxno=106247) — **데일리팝** · 12-28 13:30
+  - 정부가 반도체와 인공지능(AI) 투자를 뒷받침하고 기존 산업의 생산 방식을 바꾸는 한편, 장기간 연구가... K-GX, 저탄소 기술 개발부터 구매 수요까지 연결 K-GX는 철강·석유화학·시멘트 등…
 
 ---
 
 ## ESS
 
-### 국내 · 18건
+### 국내 · 12건
 
-- [삼기에너지솔루션즈, ESS 전력변환장치 냉각 부품 개발 착수...전력기기...](https://daily.hankooki.com/news/articleView.html?idxno=1439163) — **데일리한국** · 12-28 08:56
-  - 삼기에너지솔루션즈가 에너지저장장치(ESS)용 전력변환장치 냉각 부품 시장에 진출하며 사업 영역을 확대한다. 기존 배터리 부품 사업에서 축적한 설계·제조 역량을 기반으로 전력기기 기업까지 고객층을 넓…
-  - 관련 보도 5건: [뉴스핌](https://www.newspim.com/news/view/20261228000129), [프라임경제](http://www.newsprime.co.kr/news/article.html?no=760848), [데일리바이트](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlVMWk1xTm9xRENsSFFnQ0Exbm5XbzVuckdRTk05Q0d4eDFmeDFpWjFqTk5xYmxXSjNvU2U3dlV2bVlFc2MxazFsMnVQXzQzcHF5cXRKTzZpaXBEZTE3YzFRTVl4dGhnOHp5QTNXNkxyb0ZHV3JoemYyQUNyUnBZOEpxYzZsdzBIOWVLR3E0TTlkOUJocWc?oc=5), [아시아경제](https://view.asiae.co.kr/article/2026122809233515296), [핀포인트뉴스](https://www.pinpointnews.co.kr/news/articleView.html?idxno=518233)
-- [ESS가 떠받친 K-배터리 실적…다가온 국산 LFP 판도 확대 \[위클리배터리...](https://www.ddaily.co.kr/page/view/2026122622504348856) — **디지털데일리** · 12-27 12:00
-  - \<편집자주\> 국내 배터리 업체들이 올해 4분기에도 에너지저장장치(ESS)를 중심으로 실적 방어에 나설 전망입니다. 북미 ESS 공급 확대와 유럽 전기차 시장 회복이 맞물리면서 주요 배터리 업체들의…
-  - 관련 보도 1건: [디지털데일리](https://news.google.com/rss/articles/CBMiZEFVX3lxTE50Q3Zza0xrMVNnY2hYc2ZjckZ4MFZTRUo5UGZydXRTVVpqU3JZaEZ3dFdkY0VnNk5tSkFyQjlzS0VBdW52a2g0eUk2Z1ZXcDRKQ1A2VVFkNV95MzlpenZfZWZseWc?oc=5)
-- [LG엔솔, 폴란드 1466억 ESS 입찰서 역전패…원가 절감 과제](https://www.bloter.net/news/articleView.html?idxno=682494) — **블로터** · 12-28 11:18
-  - 폴란드 국영 전력기업이 발주한 1466억원 규모의 ESS(에너지저장장치) 사업 입찰에서 LG에너지솔루션이 262만원 차이로 역전패했다. 최초 개찰 당시 경쟁사보다 88억원 낮은 가격을 제시했으나 현…
-- [한국마사회, 2027년 안전경영 강화…우희종 회장, ESS 설비 직접 점검](http://www.queen.co.kr/news/articleView.html?idxno=468590) — **Queen 이코노미퀸** · 12-28 11:16
-  - 산업안전보건 관련 제도를 정비하는 한편 에너지저장장치(ESS) 등 주요 시설의 위험요인을 사전에 점검해 중대재해 예방에 힘을 쏟는다는 방침이다. 한국마사회(회장 우희종)는 지난 23일 4분기 안전보…
-- [전기차 주춤하니 'ESS'가 구원투수… 배터리 소재株에 다시 돈 몰리나](https://www.pinpointnews.co.kr/news/articleView.html?idxno=518261) — **핀포인트뉴스** · 12-28 10:24
-  - 전기차 시장의 성장세가 이어지는 가운데 에너지저장장치(ESS) 수요 확대와 글로벌 배터리 공급망 재편 기대가 맞물리면서 양극재와 음극재, 전해질, 분리막 등 소재 기업으로 매수세가 확산하는 모습이다…
-- [코윈로보틱스, 미국향 ESS 자동화 공급 이어 피지컬 AI 확장…"로봇에 눈...](http://www.newsprime.co.kr/news/article.html?no=760863) — **프라임경제** · 12-28 09:58
-  - 코윈로보틱스는 올해 미국향 에너지저장장치(ESS) 로봇 자동화 프로젝트에 해당 기술을 적용한 솔루션을 공급하고 있다. 이처럼 로봇 기술 개발 성과가 실제 제조현장의 수요로 이어지는 배경에는 코윈로보…
-- [삼기에너지솔루션즈, ESS용 PCS 냉각 부품 샘플 제작 수주](https://www.newsis.com/view/NISX20261228_0003925306) — **뉴시스** · 12-28 09:13
-  - 삼기에너지솔루션즈는 국내 전력기기 대기업으로부터 에너지저장장치(ESS)용 전력변환장치(PCS) 냉각 부품의 개발용 샘플 제작 2건을 의뢰받았다고 28일 밝혔다. 회사 측에 따르면 이번에 개발하는 제…
-- [삼기에너지솔루션즈, ESS 냉각 부품으로 사업 확대…美 AI 데이터센터 시장 겨냥](http://www.popcornnews.net/news/articleView.html?idxno=145576) — **팝콘뉴스** · 12-28 08:52
-  - 삼기에너지솔루션즈가 에너지저장장치(ESS)용 전력변환장치(PCS) 냉각 부품 시장에 진출한다. 배터리 부품 분야에서 쌓아온 설계·제조 기술을 활용해 인공지능(AI) 데이터센터 확산에 따른 전력 인프…
-- [中 ESS 기업, 유럽시장 공략 가속…한국 기업들은?](http://www.choicenews.co.kr/news/articleView.html?idxno=174355) — **초이스경제** · 12-28 08:52
-  - 중국 에너지저장장치(ESS) 기업들이 유럽을 비롯한 글로벌 시장 공략에 속도를 내고 있다. ESS 전문기업 하이퍼스트롱과 선그로우가 최근 독일에서 잇따라 대규모 ESS 사업 협력 계약을 체결했고 다…
-- [화재 관리 못 하면 허가·보험 문턱 높아진다…대형 에너지저장장치의 새 조건](https://www.g-enews.com/view.php?ud=2026122805574439288c1ed9d56c_1) — **글로벌이코노믹** · 12-28 06:42
-  - ESS뉴스는 지난 21일 미국 애리조나주 랜돌프 인근의 출력 200MW, 저장용량 800MWh 규모 플랫랜드 에너지저장시설에서 화재가 발생했다고 보도했다. 이 매체는 변압기와 절연유에서 불이 시작된…
-- [삼성SDI, '전기차 대신 ESS' 승부수 통했다…1.7조 적자 딛고 올해 6300억 흑자 전망](https://www.consumernews.co.kr/news/articleView.html?idxno=771335) — **소비자가 만드는 신문** · 12-28 06:10
-  - 삼성SDI의 실적 반등은 기존 전기차용 배터리 생산라인을 ESS(에너지저장장치)용으로 전환하며 늘어나는 수요에 제때 대응한 성과로 풀이된다. 삼성SDI는 전기차 배터리 수요 둔화에 대응해 지난해부터…
-- [\[2026결산-⑧배터리\] LG·삼성·SK, 전기차서 'ESS'로…성장축 이동](https://www.shinailbo.co.kr/news/articleView.html?idxno=5099247) — **신아일보** · 12-28 05:00
-  - / \<편집자주\> 2026년 LG에너지솔루션, 삼성SDI, SK온의 배터리업계는 ESS(에너지저장장치)로 눈을 돌린 한해로 평가됐다. 한국 이차전지 수출은 4년 만에 증가세로 돌아섰다. 28일 산업통…
+- [서진시스템 22% 점프에 변압기·배터리까지 들썩… ESS 릴레이 시작](https://www.pinpointnews.co.kr/news/articleView.html?idxno=518690) — **핀포인트뉴스** · 12-29 11:02
+  - 삼성SDI는 ESS용 배터리 공급 확대와 에너지저장장치 시장 공략을 강화하고 있어 글로벌 전력 인프라 투자 확대가 중장기 성장 동력으로 꼽힌다. LG에너지솔루션과 SK이노베이션도 배터리 산업의 주요…
+- [\[기업분석\] 지투파워(상) , 수주잔고 1천 3백억 돌파…원전·ESS로 체질 ...](https://www.pinpointnews.co.kr/news/articleView.html?idxno=518664) — **핀포인트뉴스** · 12-29 11:00
+  - 지투파워의 액침냉각 ESS 사진\=전세원 기자 차세대 사업으로 내세운 것은 액침냉각 ESS(I-ESS)다. 배터리 모듈을 절연성 냉매에 직접 담가 화재와 열폭주를 막는 방식으로, 지난 6월 KC 안전…
+- [특징주, 삼진엘앤디-전력저장장치(ESS) 테마 상승세에 29.89% ↑](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5odWV4dW52c2xqdG12SHA1d2xhYUl4WXBSVjRoYlFnbVZhUVgyVHllenBjelRaUWpGcGlaMFRxYXVqeDB1ZnJ4MXdCUFY0WUU3dFE?oc=5) — **매일경제 마켓** · 12-29 10:23
+- [\[특징주\] 서진시스템, 내년 영업이익 4배 급증 전망에 15%대 급등...ESS·...](https://www.widedaily.com/news/articleView.html?idxno=306979) — **와이드경제** · 12-29 09:58
+  - 반도체 장비와 에너지저장장치(ESS), 수소연료전지 등 주요 사업 부문의 고른 성장에 힘입어 내년 영업이익이 큰 폭으로 늘어날 것이라는 증권가 전망이 나오면서 서진시스템이 장 초반 급등하고 있다.…
+- [\[애널픽\] 서진시스템, 반도체·ESS·연료전지 전부문 고성장](https://theviewers.co.kr/View.aspx?No=4377707) — **뷰어스** · 12-29 09:10
+  - 뷰어스 문재혁 기­자 mjh1994@viewers.co.kr 서진시스템이 반도체 장비와 에너지저장장치(ESS), 수소연료전지 등 주요 사업부문의 고른 성장에 힘입어 내년에 가파른 실적 성장을 보여줄…
+- ["서진시스템, ESS·반도체·수소연료전지 고른 성장-병목 해소 적임자"-...](https://www.edaily.co.kr/News/Read?newsId=02601046645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article) — **이데일리** · 12-29 08:37
+  - SK증권은 29일 서진시스템(178320)이 에너지저장장치(ESS)와 반도체 장비 회복, 수소연료전지 성과에 힘입어 2027년 본격적인 성장 국면에 진입할 것이라며 투자의견 ‘매수’와 목표주가 7만…
+- [의지하던 日 최대주주도 자금난…WCP, ESS 사업 성공 '절실'](https://www.bloter.net/news/articleView.html?idxno=682504) — **블로터** · 12-29 08:30
+  - 신규 사업으로 시작한 ESS(에너지저장장치)에 투입할 자체 현금이 부족한 가운데 최대주주인 일본 기업 W-SCOPE(더블유스코프)도 이달 WCP에 대여할 운전자금을 차입으로 마련했을 정도로 상황이…
+- [SK證 “서진시스템, ESS 사업 정상화에 신사업 성장 기대…병목 해소의...](https://biz.chosun.com/stock/stock_general/2026/12/29/ZWM3D3W43RF5HI5MAWICTHGLNY/?utm_source=naver&utm_medium=original&utm_campaign=biz) — **Chosunbiz** · 12-29 07:54
+  - SK증권은 29일 서진시스템에 대해 반도체 장비 사업의 견조한 성장세와 에너지저장장치(ESS) 사업의 실적 회복, 수소연료전지 사업의 성과에 힘입어 내년 본격적인 성장 국면에 진입할 것으로 전망했다…
+- ["서진시스템, ESS 정상화·반도체 호조에 내년 고성장 기대"-SK](https://www.hankyung.com/article/2026122972196) — **한국경제** · 12-29 07:45
+  - SK증권은 29일 서진시스템에 대해 에너지저장장치(ESS) 사업 정상화와 반도체 장비 수요 확대에 힘입어 내년 영업이익이 올해의 4배 이상으로 늘어날 것으로 전망했다. 투자의견 '매수'와 목표주가…
+- [전기차 넘어 ESS 시대 열린다…2027년 세계 에너지저장 시장 638GWh 전망](https://news.google.com/rss/articles/CBMibEFVX3lxTE9zSy1YVnQ4R1NQRzJHVy1mUjB6T2wyUnd6QXpuaTZiQjZZQS1GSDVqLVJpZ1JlTzhuai1JR24xRTBKQno5dm1OZTRndnczN2NEVTlfUlRfdDluaHBXLU51V2tBcXRFRTBMYmIzbw?oc=5) — **https://www.climatepol.com/** · 12-29 06:36
+- [한국마사회, 안전보건위서 규정·2027년 계획 의결…ESS 합동안전점검](https://www.gukjenews.com/news/articleView.html?idxno=3794712) — **국제뉴스** · 12-28 18:12
+  - 우희종 한국마사회장(가운데)이 ESS 설비 안전 점검을 하고 있다(사진\=한국마사회) 서울경마공원 내 에너지저장장치(ESS) 설비에서 합동안전점검이 진행되는 등, 한국마사회가 안전보건 관련 활동을 강…
+- [1년간 투자 0원 쓴 SK온 서산 증설 또 미루고 ESS로 전환](https://news.google.com/rss/articles/CBMicEFVX3lxTE5KdjRPRTNxNXFfMHRjR1lFWVlLRTF2eXdPQ3JnSTl3OHd1Y3hTc1d0X3A4Yl92RE51RnJ0T3NPRXRnLW1sbTBKTm1GS0ZHSEJ2MW9wQnpPYm4tdXJzcGhwOUZfMFpYbG82M0s4cnFuZUY?oc=5) — **리드경제** · 12-28 17:40
 
-### 해외 · 9건
+### 해외 · 16건
 
-- [Battery Energy Storage Project Set To Begin In January](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEJLZGgtb3A4N28xekpHc1BucWtVQzdyNmE2YmxqZHhfbXJsYzliUTlLU2FZRURSR3pUa200QVJzaWs4MElZSGxwcHI1c25mYlRpd19BNzhNZjBWekxxOGI3ZFU0YXZnUmVSZ2FKUGtZM2oycVkwZEViajc1b01raEhOTmtBSGx5Z2dSZFRiT2gtSjJ0?oc=5) — **Newsfirst** · 12-27 12:21
-  - 관련 보도 1건: [Hiru News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQalQ5YzJmaW5DMUxvU2ZDeHR0NUEtWTNKNVVuRDRFX0E3RUI5Vm1Ja29rUDN0Z0FYZG9rTzR1RWdVZDJqZzJwT3NiZ0V5a3pTMzF4RU1Ic1g1bElPMG1MdVpBQldDc0s4elQtOEtHN0NjS2ktRW1MbTB2b1ZpSHNCd3FZYmtZdW9PMDNyaW1jTl9YVFJ5?oc=5)
-- [Utpadan Nigam to start 1,000 MWh battery storage plants by April](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMUhQVFhiWjhBSDNPWFJrUmwwUHFUTmJPMlVBNHZZRklpbk02S3hGV3NYeUhtRDBPM3c4U1dkWHVYMXlOcTZpUF91WnA4V1hoNVI0R1RSM2YtbmJpLS0xaWZ4WnA1LVVXRXZlM19PeU9ubkE1WUJEUmtOTkhqR25WdlNDemd2RU1Wb19qOU1ZWWVMb0JmSnEyeXdZUTAxX0hBcHhKSk5Tbi1qV3FiYWNNSGdMSG14eTFVcUJKZHgwcHo5QmhGdXNaSlZzR3plWFJ4U0F30gHYAUFVX3lxTFBTUDQ5LXVSUXRiTWJYMmw3MHVDY3VHRlNEUTFiSng4MWlhNHBfQUdxX3RuTzJqUDVrWjM2cGZqcnRQSUJTdmRLYmpydVhtVER4YkhhQWNxUE91dS05U2Y1NjVEZ1hPbjdwVnV4OWJzb3VtbHJtTzVkMmlLcFdvUnFCdTRnS180ZmdVTXFZZHFNVGFDZzF4bUtsZWYyS1dxMVlfcFNQVGtGYlBXQkszeEtiNFBzQnVac01OVzd4dGoxaE1xeFllNmhKTTNEcVBiMmpvYVpzU2l2LQ?oc=5) — **The Times of India** · 12-28 05:19
-- [KLS GIT commissions 750 kW battery storage facility](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjFkdWhVZGVVc2lFT2k0QW1Jd3BDcXNFazY1eHdnempmcXNPcXo0SUVoN2xnVWtvOTZVTjRNQ3lTZUVEWHNKa1RuVkNZV052NzJ0VlVKMjFlNFJFYmY0WGhuN3JrN1dXdVEwUDEzNVJrMjBIQWFyRnFwQ1hRbjlhaC01RVhRZmJFbUl2SE1ZeDdRVjAxMU9VeEV4MVc?oc=5) — **The Goan** · 12-28 04:12
-- [‘This seems way too easy’: Bess Byers talks government accountability, farmers’ disputes, and online conspiracy claims](https://news.google.com/rss/articles/CBMifEFVX3lxTE9iWTRERjZpNC02NUhCSVd6cHFIZDdYQTZQYkRNbjNlQ28xb0UwRHU2UlB5UlNTU3hsQ3ZwRklXN1hINGE3QWV6OVJJTHR0TU5MLVlEUEVhM0dzVjdmdVVhaUhIMmlHdm9xZWdfWXBTXzNxSnF3N3JyejBWVG4?oc=5) — **MyNorthwest.com** · 12-27 22:00
-- [BESS vs Data Centres: Which Business Can Become Hitachi Energy's Bigger Growth Driver](https://news.google.com/rss/articles/CBMiygFBVV95cUxQMko1QklCSEZ6di14VlJHWVpMblhlTzc4MmlaT3VSWXpTTW1PZDdnVHUycE5EM2FzVkRnOXNnZW1HTVlTR0t0M1R4R1FLeGk1blFObEJZVzNjWDNIYzVrZ1h1c0tJT3pCNGVpOVllNlpVVFhHVllXVUxXR1B2Tk9uZlptOFVhRHIzZWpoMzI1N2JQR3pVTVR2TjlhZTEtaURXRWRLakFaaV90blBmUktLLTVRR3VaVXFjemlhUVFmeE1yaEdCUjRxTDd3?oc=5) — **Trade Brains** · 12-27 18:00
-- [Pace Digitek secures ₹179.4 cr BESS order from BSES Rajdhani](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmxKVFlrSlpjQ3hYLUg3cjBCdVoxM0tRMUhUSXl4WTYyTlo2T0dTUnF5TDBiZ25ZZ2RuR1JCRkhqc1pWaXB1dU5Xb28xRWM5M1pDLUNCYUpIcXA0aFAyWG5wZFpqbk10Ym5DVkNyX3FuMDVUOGdvOE9NcHdRWDkxTFZILXJqbk9LNHhrZmk1dDVyVWpjRVFMZks4WnRnRmtaazZFWV9Sdzl4X3E2bUN4ZVBxOG5RZUxRVG1XX3VFY2syb0U?oc=5) — **scanx.trade** · 12-27 01:42
-- [India’s energy storage tenders surge 1.9-fold to 197 GWh in 2026 but execution remains key challenge](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTFV1UjM5Vlhqa0JwRG5YRVdkMFdCX1dxRVhzVVF2MlBsdUtfWmprSkhwTGxtUXBJTWwzQXdRb0FaMlJ4T2NtMW1hckZBa3ItRDFvdkQ5ZnEtMXN2RWV3a1BwOTFQY1BHelV1TTZZQk9UQ2c2WXZUQW5ERmJGYWNCRWlLOUZJa1NYeFdNSWdNM3RwUVVDQnVyUlFMYU9MY0xhblV2UUhXR3pGVHNTRThhbFA4Z1QtaDhJN0ZmcklqRlR1UzREQk5VR0lDcWE2bjgzVVBoclZUQkZLTFp5ZFNv0gHmAUFVX3lxTE9zekI1MzFHaEwwek9RYXdIRy12UEFYX3NrMWN1UFRvbkE1R3lvMkhNeVRmLThFUHJ1QllYMXFCZXllOTBxWnYtcmFPbEFxTy1DWEhGWGdDQjBmSUtUTVVhdFNNTjNhbnFNRmJyb0RaOE5ZdG8zcDIwZElKblZKdGU5cmltSk1fLUpaWHNwbkhwOEU1NGNTajc0dVZWWk1JeFhvQ19iNnNObHVkWExSU0IyNDBwajA4TVVKMWdkQTluZURWT214eFQ5RjdrVThtbzA3YTlWRG9mR2lSZ0QtTXpGLXVZZGFR?oc=5) — **Indian Chemical News** · 12-26 18:41
-- [Solar power after sunset? Govt considers battery storage in PM Surya Ghar 2.0](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWhjN3NWc3dHeGRZZkVjLUNDaWx1T1dyOXY0RXRvNi1ONFhRVlJWZi04UElzeDIzdEtFd0NQbFNvMzJlUE4xbVh1N1IwMkxPSFRIOXpDemNQWFExeXdFU1IzMkpBMDYwM3JMc2RmejNTbC1uQlhfMndvYzRoSVlCaVR2SGo2bnpYdzFhX3hlNU9wTkgzLW9zcDdMbEpFcHFLeUpMRWJHVzFRalJjZGUzag?oc=5) — **Business Upturn** · 12-26 18:06
+- [Pace Digitek NCD Issuance: Rs 250 Crore Raised for Solar BESS Project](https://news.google.com/rss/articles/CBMivgFBVV95cUxPWDBWVi1mX2tQYXp4S2c0MXNGbFpVTkVrOU9nZ1lqWjZRc1YtUE9JNy1ZajktVWJOWUEzWFYtdDFMQXgxZzJrdjg1ZjdHUzVtTUw2dkRXNFI2Y0pvNUYwVTUyLXN4THVqZlBTZndxYkdGWWlfZzR6YzdxQWN4QTRjbU1NTW9WR0tjWUJXUndNZzRjWDE2ZnRPdEUyS2JCU09pZDMxam9jeDZZT05aaGF2OWZocDh1WVBlR1hxOUxR?oc=5) — **Kalkine India** · 12-28 17:10
+  - 관련 보도 1건: [Power Peak Digest](https://news.google.com/rss/articles/CBMigAFBVV95cUxNUmtqV1hTZFdfdm1aZG9EZUp1UGU4bFhHMlVLa0ZnRmpENHhfWngxdXVmYVM4dFZFRDg4VkRQRE15UkhMVEJiMFNEY3dINHFBWTNFZnRGRlpyeTBJLVNxaVRTMllNYTlRNmU1WE5ZYUlHamRlaGdRRHZOX1ZzcllCdg?oc=5)
+- [Uttar Pradesh Battery Energy Storage Systems Plan](https://news.google.com/rss/articles/CBMiekFVX3lxTE03MWRyX1JLUEY4VWlZRzF5R1BzeTl0bndEUUFFb1Q4UkZDU1ZLV1lROEM1ODE3LVhuRmZQRjc4MVNWT2Z1dVpGeE1tc2hKS25OcFNTbGduc011NmVuQ2lrMkVVTVgxZmdjbFp5U01xOFZyUlJreFpxNFRB?oc=5) — **urbanacres.in** · 12-28 16:40
+  - 관련 보도 1건: [Eagle Country 99.3](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczNSLW95NFlldU5YUGVRZGdpdWRHQ1FvTE5xNmlCLXZzR3h5QkVCcXZRRTJNYXVySXRlX1JXZktQVVVLM2dHUmdsMGJlbklXcVZkcHAwZVFlbndibW5NRjg5MzFqenVEd2J1UXVneGxhYXhlbkQzLXBWazNiRzBJUklzNDZkQm5Ha01KV1ctSnR2N0JGQXBKNXVhOTBnaFlCbDUxWGpjQU5lVTIwTEE?oc=5)
+- [Pace Digitek Commissions 1.37 GWh of BESS Capacity in Maharashtra](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUHNRcHM0RGVzXzRCR1NYeFFpLUJibDB4QVZ6blBOVnVXbkx4T2t0eVhfVDVWdXJBNFZTNXVncXBaLThBWGVxdFhzRjBkREVlMzRiXzlxNlEtREJHX0EyY0VMZ0J0dVBMRUM0QWFRR0RuVjN4SzNINVgyemJXcnZOUnBHQnVwRGM3MEpXYzVTWHZuMHBzcEVMTVRFTTd5MzNUTTQ4MHhlQ0MxSnB4TU5XemgxUnFKTjJ2V0szTGlfOVp0YzFjQ1NfMEdKTnp6TmhnQ1R0bw?oc=5) — **Construction World** · 12-28 15:12
+  - 관련 보도 1건: [ESS News](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVjYxeGZ1WDBBNzM1SWkxOTZtY0RySUZvZkpYSUo5SU9lRVI0Q25Fa0NvNEptMGg2SGJqcXU2SmVZRy1vbFctZDItR1B2cW02TzdLQUZURzhCY19aeERYVnBxaF84RnRUZ3dkU2hLaExGam1DVnBLOGNiRlVrSWlMN1o4Yk5BSlhYcWQ2cGtnMUxFZw?oc=5)
+- [Lineage Power secures Rs 3.67 billion BESS order from G R Infraprojects](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0lEYUtEOEk3c09UOGRRYmJUQ3V6dzExNmdqSl81WnpyRXJMU004Zm45VUdoYWYwZ0tmRlBzeVVXemZ6S0tURTJXWWZHZlFBLW5oZEdjaWFvQk9iMnhpNHBZc0JUMmhvTGlBdDdpRDcwcWl1M25uSGN4NTVNS1p3SkNCS1R3Z3Q2WENtdXNkZTdPcFoxVTJTaDNnRG5JVUR3dzhYSEtXTHVIaVJNcWc?oc=5) — **Powerline Magazine** · 12-28 15:04
+  - 관련 보도 1건: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE81M2RYbGVocEFqN1BoRHRFalRDQXFYbURKTVNPSy1feHpCazM5RmlUVkN4Z3djVXF4SG5DeTgxMG1GVFVRU0trZzRKZXFJNjFxbFFOLU9IMHY1VTZ0bWxscUJzWTlsMVh4UjdQMEhFYTNObDBhNldRdmR3?oc=5)
+- [BESS regulations to be finalised in January](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9laWg3dkRTajhEWWZXbmpEa3hWQlRSLUZURE8yM0l5X2Y2V2ZXZGRkQlhqVmZydXR1UmxMcGpyc2lVLVRQSFg1Z0ZkOGRkRVhTYWh5SENtYk5PLWVpaVBGRm5YRjYyZw?oc=5) — **The Morning** · 12-29 11:47
+- [Fern Bess MacDonald Obituary (2026) - E Granby, CT - Weinstein Mortuary - Hartford](https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXJrcnFkRkYtcVRTUUQ2ZXlUZmllcnhwZG9hWlBiUGpfN2R4LXZSeDJlVWVoWHJZN1dsa0wyQWNmR29DLThLalZXbTdEX1loaGRXMmlDLVlZV3ZkUGNmbTBaRms2NVZYQUtwQnpGNmtRekNrRko5NVQydzZHcWNYQks5aw?oc=5) — **MLive.com** · 12-29 08:14
+- [Mary Katherine Bess Obituary (1928-2026) \| Palm Coast, FL](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2pjT19idmlRR09BUS1NZFNFbTRJb25zXzhzQXkyVzNEc1l3MzhQRzZJTWdnWkQ2WlliSEhBSWN5VFItS0tJV0dZTUh3M1d4WEM1eEdESWdheHVHOGREVEVOT0RHcnpHTm1nX095aWc2R2MyRlRUeGNVVmtBOG5DMi0weFplZkx2?oc=5) — **Echovita** · 12-29 06:28
+- [Japan/United States Battery Energy Storage System Market \|](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSUcwS1VLbDRyQ2xHdlRmQURTRUU3MVdncDFmd1AwSkx6dF9xOGNSS2hUUGlWdUZDOUg4MFFPX2hrdmdDMU0zcVVKT0JMa0t3eno3WFRHTEI3QjRrX21pTld5MUlURkluN3VPaTJFczRmMGhTOXJIS0d3QUhtWmkxVUYxanJIRmZVTkVFOGp2LVZDaFBmeXhN?oc=5) — **openPR.com** · 12-29 02:57
+- [Edison and Zelestra sign 15-year agreement for 100 MW/400 MWh BESS in Campania](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTNieGhldDMwcXZpZS1SemJiTjN2YzNHM0ZjOGdXMzNUSWhyUXQ5UlZpU29CMzFsVWYwVEJqNVJLQ1BxN2ItN1RRMnRpVzFqeFU1SWE5RjBfUS1FZ0xBYVBNc1ZpYWpMMG1reXdfb1E0ZVc2TXFsTTBRZkxGRllEbVgtN2R4dXJyd0diU0NBbkFCRzVqajdQWDBnNEpTXzJ1LTJVVDhxd3FyY1lPRkZjbnpJTEUwN3NYY0JzZUxUSVZiSTJ6eWhKellMOA?oc=5) — **Energy Global** · 12-29 02:33
+- [Space-Saving, Ultra-Quiet, and Powerful: Sigenergy Launches the SigenCube C&I BESS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcTZwZjhlTC1SeExKbU80RkRjS3dvU2Z5RnN0NGRzZDNqWFJ0ZUZsNjJSYXlTcV9QT3kzR1cxVlZMM3RXMEJnTXVjZHJHbGNzczJ0UUR4VllrdDRFQVJqTFQ4MldtM1llWTNsYVJtXy1MVnhTa2NmeUlZakRDaWNwZFljdzBJX2djUmZGcElNblVYYXh5YmN1X3JGdTFkWHFRSndxOFhuNTNnT1lMNzRONWpOLWhZNEtQb3hIWE9KMA?oc=5) — **pv magazine Global** · 12-29 01:17
+- [Amper Wins €4.8 Mln Contract For Supply And Installation Of A Battery Energy Storage System](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYXhjeElHQWtycmdWVW5WbkRVbHpSc01IN011eDVib3g3bl92akVJNXUxOGdaandUVEtGcko5c0dHTUVxMzd3RW9yR3d6VkxMZjZpS3pBRGF5Tk5OdUctNVVIUlJMb1FPS0hfeG5ubmtna2dyWWIxNGlrc3V2dl9lMDVxYzVTMml6alRhZTVURWFUMUlMU095cTZieE9lSUVrTVplRzUycGE5MW1nMEJncXpWVEtoN2RId0dMcENuQzZ5a3RMaWpTZjVybVpmSXZMTUdRX0pkZV9xR2RCNEJQU3BHQlRWVmxrT0djNGpMVWtodw?oc=5) — **TradingView** · 12-28 23:50
+- [CATL and Entech partner on sodium-Ion BESS in Europe](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVnZtS1FpRk5RVkhqSmNuZTEzbXp3bEpiZGlWaFVIOFdWRDdUUDMtTXhGTWJOVGxnaVQwcFk1ejdSUW5OemdRMmtKLUhoNmdQaEw0TVV2Wm85bjk2cjlGUjRLenp0Xy1NdC14bDVSLVNkUkpOdjY1Z2RJeXZ1Mk5tLUc2d0dOR3VfMndNaUd5WFc0Sm9mOXhWMGxDWnpPWDd6YnJNX1VNcWFTNlVXSWY0OWR1dm0za05QSm9KZDBuSUVGNzlSMXotRkJhSFN2V2M?oc=5) — **Solarbytes** · 12-28 22:54
 
 ---
 
 ## 전력망
 
-### 국내 · 12건
+### 국내 · 23건
 
-- [조현준 효성 회장, 미국 전력망에 베팅…‘백년효성’의 초석 놓다 \[2026 올해의 CEO\]](https://news.google.com/rss/articles/CBMibEFVX3lxTFAxc0lYOEtYVWlRY192dnVfcGVad2c3Tm1CZ1VhTUx5eGJ4enByMXl3cUNYUFBMZTlqUzlEVW8zQ1AxZGZ5MnJ0UFdpM1BZbUZ5eE5DY0Q2OHdGWnJqNUdObDV5WHRQbzVmZlB0Mg?oc=5) — **한경매거진** · 12-28 07:58
-  - 관련 보도 1건: [한경매거진](https://magazine.hankyung.com/business/article/202612224043b)
-- [김찬기 박사 “송전망과 배전망은 운영철학부터 다르다”… 대한민국 전력정책, 기본과 상식부터 바로 세워야](https://news.google.com/rss/articles/CBMia0FVX3lxTFBmemhrSHVaTHBBOVJINzlOdnFpSDZpLU9iZlpORU1EUWZncnZaRnN4c0l1NjgwWlpraGozZEZ2YjIwNlRJVEVCa29veHBlY2ttYTREcUJ1dXBkTURpb0JpR0J3eVdQemVPTnlr?oc=5) — **독립신문** · 12-28 09:41
-- [“전력망 연결돼야 사업 일정도 세우죠”](http://www.kwangju.co.kr/article.php?aid=1798413600806693006) — **kwangju.co.kr** · 12-28 08:24
-  - 특히 기껏 전기를 만들어도 팔 수가 없는, ‘전력망 부족’ 문제부터 정부가 앞장서서 해결해 달라는... 이들 마을 중 정부에 전력망 확충 및 ESS 설치 지원이 필요하다고 응답한 마을이 42곳(40…
-- [히말라야의 물이 남아시아의 전기가 되기까지… 인도·네팔 전력망 통합 추진](https://www.g-enews.com/view.php?ud=2026122804441320948c1ed9d56c_1) — **글로벌이코노믹** · 12-28 05:58
-  - 남아시아 전력망 통합이라고 보도했다. 3국 전력망 연결과 민간 투자 확대 인도와 네팔은 2024년 1월 4일 체결한 유효 기간 25년 장기 전력 무역 협정을 통해 향후 10년 안에 네팔의 대인도 전…
-- [\[AI 전기료 전쟁②\] 데이터센터 사업 접으면 깔아둔 전력망 비용은 누가 내나](https://www.g-enews.com/view.php?ud=2026122717570861499a1f309431_1) — **글로벌이코노믹** · 12-28 03:00
-  - 협회는 전력망 연결을 검토해 달라고 요청했다가 사업을 포기하는 업체가 있다는 점을 지적했다. AEP오하이오 측은 당시 “데이터센터 사업자가 계약서에 서명한 물량만 반영하도록 전망치를 수정하고 있다”…
-- [정부, 발전 5사 통합 추진…전력망·저장장치 시장도 재편](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMmdWMmlhRllXRnYyYWdmc1VEbVFYZjUta1BFcWFZSjBuNXg3bEtnMTZmaklvMkl2SmxyRnR0YTZVX29TVXB2YnFacUREa21JbFA0cGl4Y1hwV3Z2cEFrS0pkYlJRZHRuVnVMWENSTUdLTTl2SkRCVjhTazVXODAyVzVvMlJVeFdRWXlUaVRvMFcyNnFfOG82dUlsRTJlQmk5QlpvZms0WEw?oc=5) — **Traders Union** · 12-28 01:25
-- [군산 나포면, 분산에너지특화지역 지정…마이크로그리드 구축](https://www.gukjenews.com/news/articleView.html?idxno=3793807) — **국제뉴스** · 12-27 20:42
-  - 행정복지센터와 20가구의 주택을 중심으로 소규모 독립형 전력망이 구축될 예정이다. 사업 추진을 위해 기존 주택용 태양광 441㎾에 더해 100㎾의 태양광 설비가 추가되며, 에너지저장장치(ESS) 2…
-- [섬 전력망은 그리드포밍 인버터로 전압·주파수 조정](https://www.vegannews.co.kr/news/article.html?no=431637) — **비건뉴스** · 12-27 20:30
-  - 드룹 제어로 발전기와 저장장치의 출력을 나눠 맞춘다 본토 전력망과 연결되지 않은 섬의 전력망은 지역 발전기와 전력변환장치가 전압과 주파수의 기준을 직접 만든다. 미국 에너지부의 마이크로그리드 운영…
-- [한수원, AI로 지키는 국가 전력망...재난관리 대통령 표창](https://www.newscj.com/news/articleView.html?idxno=3461006) — **천지일보** · 12-27 18:26
-  - 한국수력원자력(사장 김회천)이 인공지능(AI) 기반 재난관리 시스템을 앞세워 행정안전부 주관 '2026년 국가핵심기반 재난관리평가'에서 대통령 표창을 받았다. 2010년 제도 도입 이후 16년 만의…
-- [이아이피그리드,건물별 전력 수요 시간대별 조율해 지역 전력망 부담 줄여](https://www.hankookilbo.com/news/article/A2026122416470001880?did=NA) — **한국일보** · 12-27 14:50
-  - 에너지 소프트웨어 기업 이아이피그리드(대표 이휘성)가 ‘완전 관리형 커뮤니티 에너지 관리 시스템 및 방법’으로 ‘2026 제20회 하반기 대한민국 우수특허대상’ 전자/IT 분야에 선정됐다. 이 시스…
-- [투저우못 메트로 - 호치민시 프로젝트를 위한 전력망 이전 조사](https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXd3cXpiSXNVN2YxQUZ3Vm1ibnF4bEpBdllROUlvSkE1c201LWZfNVlmYVVXSHo2QUtiYzFrcW9vb2g0LUpMWS1SdTY4c3daRGprVmhTRDh3cUQyNE1FV1FWWnpabUJEMlZrekpvcS14UUJ3Sk5kYjJwVzlPVWJLZzhqUzN6Ykcza1ZRdVJBQnVwRG9ka25PM1kxZHFFMnhSanhlVWhZdw?oc=5) — **Laodong.vn** · 12-27 12:24
+- [재생에너지 6.8GW 전력망 연결 앞당긴다…변전소 113곳 확충](https://www.dailian.co.kr/news/view/1733044/?sc=Naver) — **데일리안** · 12-29 10:01
+  - 정부가 재생에너지 발전설비 6.8GW의 전력망 접속 시기를 앞당기고 배전망 접속 대기물량 1.4GW의 즉시 접속을 허용한다. 기후에너지환경부는 한국전력과 서울 종로구 석탄회관에서 ‘전력망 주요 정책…
+  - 관련 보도 6건: [아주경제](https://www.ajunews.com/view/20261229092334632), [전기신문](https://www.electimes.com/news/articleView.html?idxno=376719), [와이드경제](https://www.widedaily.com/news/articleView.html?idxno=306991), [아시아경제](https://view.asiae.co.kr/article/2026122908520786117), [매일일보](https://www.m-i.kr/news/articleView.html?idxno=2036212), [전자신문](https://www.etnews.com/20261229000227)
+- [재생에너지 전력망 병목 해소한다…6.8GW 조기접속 추진](https://www.ekn.kr/web/view.php?key=20261229023189027) — **에너지경제신문** · 12-29 10:08
+  - 정부가 전력망에 접속하지 못해 발전사업에 어려움을 겪고 있는 재생에너지 발전설비 6.8GW의 접속 시기를... 기후에너지환경부는 29일 서울 종로구 석탄회관에서 이호현 제2차관 주재로 한국전력공사와…
+  - 관련 보도 2건: [기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxMmlKRTFXUV9fdi1yOVd1ZXNLU3RZeVZFXzRHb2xjTzdXNUc1Tm1ndlJ5YkxfMkRnT1R5UDNKZ1Y2TjJKaDhOTkJPWDc1dFYzNnlETnU0aUVZU01sZmc?oc=5), [머니투데이](https://www.mt.co.kr/economy/2026/12/29/2026122909554910123)
+- [기후부 "재생e 확대 위해 2030년까지 변전소 113개 추가 구축"](http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009464) — **국제신문** · 12-29 11:23
+  - 기후에너지환경부는 29일 서울 종로구 석탄회관에서 이호현 기후부 2차관 주재로 한전과 함께 ‘전력망 주요 정책 점검회의’를 열어 이 같은 방안을 논의했다고 밝혔다. 회의는 지난 9월 발표한 ‘전력망…
+  - 관련 보도 1건: [투데이에너지](https://www.todayenergy.kr/news/articleView.html?idxno=307616)
+- [기후부, 전력망 혁신대책 후속조치 점검 회의 개최](https://news.google.com/rss/articles/CBMickFVX3lxTE56NWJmZlZQSG5VOUc4MTBZaEpubW9FaGdmeDVPM1JNYklGX1VBc0hhZHdadGVPZk5paEpLQnRvYjhlRWRmLWhUdF9UdmlPTDVINjZmRk84VHBmTi05RGlqcThvY2kyeHVaazRoMWdQZzFXdw?oc=5) — **www.ecojournal.co.kr** · 12-29 10:13
+  - 관련 보도 1건: [연합뉴스](https://www.yna.co.kr/view/PYH20261229051800013?input=1196m)
+- [2030년까지 변전소 113곳 더 구축…재생e 전력망 연결 대기 해소](https://www.yna.co.kr/view/AKR20261229042300530?input=1195m) — **연합뉴스** · 12-29 10:00
+  - 변전소 신설 시 원전 8.7기 맞먹는 12.2GW 재생에너지 전력망 접속 재생에너지 조기 접속 신청 접수 결과 86... 기후에너지환경부와 한국전력은 29일 서울 종로구 석탄회관에서 회의를 열어 9…
+  - 관련 보도 1건: [매일경제 마켓](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Hb2tYRHFFNm9qNlZYeFFhYWVteWtDM0xlX2lwOWI0QmpPdHJ4ZEl1dHBTLUdTZTgxNERIeDgxWjlOcWdFUFFaNTNFbkVyMi1TbUE?oc=5)
+- [내년부터 재생에너지 전력망 ‘선착순 접속’ 폐지…계약시장 낙찰 때만 허용](https://www.kyeonggi.com/article/20261229580127) — **경기일보** · 12-29 11:37
+  - 발전사업자의 전력망 ‘선착순 접속’ 방식이 폐지된다. 앞으로는 계약시장에서 낙찰받은 설비에만 접속권을 부여한다. 기후에너지환경부는 29일 서울 종로구 석탄회관에서 한국전력공사와 ‘전력망 주요 정책.…
+- [“전력망 지연 책임, 발전사에 떠넘기지 말라”…9개 단체, 지역별 도매가격제 반대](https://www.segye.com/newsView/20261229504909?OutUrl=naver) — **세계일보** · 12-29 11:22
+  - 전력망 확충 지연의 책임을 개별 발전사업자에게 일방적으로 전가하는 방식은 공정하지 않다”고 비판했다. 이에 △요금 인하 재원과 비용 부담 구조 공개 △모의정산 결과 공개 △기존·신규 사업자 보호 △…
+- [재생에너지 전력망 접속 앞당긴다…2027년 6.8GW 조기연결](https://www.newstree.kr/article/view/ntr202612290009) — **뉴스;트리** · 12-29 11:16
+  - 재생에너지 발전사업자가 전력망에 접속하기까지 기다리는 시간을 줄이고 기존 전력망 활용도를 높이고자 정부가 변전소 확충과 배전망 선제 투자에 나선다. 기후에너지환경부와 한국전력공사는 재생에너지...
+- [李 태양광 질타 일주일 만에…변전소 59곳 준공 당기고 34곳 더 짓는다](https://www.sedaily.com/article/20132013?ref=naver) — **서울경제** · 12-29 10:56
+  - 정부가 태양광 등 재생에너지 보급의 걸림돌인 전력망 부족을 해소하기 위해 2030년까지 건설할 변전소를... 기후에너지환경부는 29일 서울 종로구 석탄회관에서 이호현 2차관 주재로 한국전력공사와 전…
+- [\[초점\] 정부-한전, 전력망 주요 정책 점검회의… ‘전력망 혁신대책’ 후속조치 이행 현황 점검](https://www.energydaily.co.kr/news/articleView.html?idxno=206621) — **에너지데일리** · 12-29 10:42
+  - 정부가 2030년 재생에너지 100GW 시대를 뒷받침하기 위해 전력망 확충에 속도를 낸다. 재생에너지 발전사업자의 전력망 접속 대기 물량을 조기에 해소하고, 154kV 변전소 113개를 추가 구축하…
+- [고려사이버대, 전력망이 멈춘 뒤 다시 불을 켜는 법 연구 \[PS\]](https://sports.donga.com/society/article/all/20261229/135282102/1) — **스포츠동아** · 12-29 10:32
+  - 고려사이버대 김지훈 교수팀, 전력거래소 지원 연구용역 수주 전계통 정전 복구 단계별 전압·주파수 운전 기준 마련 태양광·풍력·ESS의 전력망 복구 기여도 정량 분석 \[스포츠동아 양형모 기자\] 전력망…
+- [기후부, 재생에너지 6.8GW 조기접속 추진…변전소 113곳 확충안 마련](https://www.bizwork.co.kr/news/articleView.html?idxno=422217) — **bizwork.co.kr** · 12-29 10:28
+  - 기후에너지환경부와 한국전력공사가 재생에너지 6.8GW의 전력망 접속을 기존 계획보다 앞당긴다. 배전망... 기후부는 29일 이호현 제2차관 주재로 전력망 주요 정책 점검회의를 개최한다고 밝혔다. 지…
 
 ---
 
 ## 메가특구특별법
 
-### 국내 · 1건
+### 국내 · 2건
 
-- [한국 메가특구 주 52시간제 특례 난항, 첨단산업 근로시간 유연화 지연](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmkzTWRnTU1mVC1qWElFR0tYZHRxSjR6eXh5RUtlbU1iejVyOWNZWFFBRHhldUluUnFTU3FKMldSQUxPd1hSMEx0X1lhX0JhSlhhVHVWOVljT3VDdm1zcUcxTV8tMGJLT1RwaWZJcDdtaFJVY0Zrdl9pbUJBVENtQUFpMTJiRlY4U3lDRmgybkplWWo3SENMc0FB?oc=5) — **Traders Union** · 12-27 17:48
+- [메가특구 노동특례 쟁점과 노동의 대안 -좌담회를 중심으로](http://news.inochong.org/detail.php?number=6737&thread=14) — **news.inochong.org** · 12-29 11:16
+  - 머리말 정부와 여당이 호남권 반도체 클러스터 등 초광역 첨단산업 거점 조성을 위해 추진하는 메가특구(초광역특구) 특별법에 노동특례가 담기면서 노사정 사이의 뜨거운 감자로 부상했다. 거론된 노동특례에…
+- [탄핵 충돌에 민생 뒷전…메가특구·서발법 해 넘긴다](https://www.sidae.com/article/2026122813512213622) — **www.sidae.com** · 12-29 06:17
+  - 이재명 정부의 지방주도성장 전략을 뒷받침할 초광역특구법(메가특구법)과 15년째 표류 중인 서비스산업발전기본법(서발법)의 연내 처리가 사실상 무산됐다. 쟁점 조항 절충안까지 마련됐지만 조희대 대법원장…
 
 ---
 
 ## 탈석탄
 
-### 국내 · 4건
+### 국내 · 5건
 
-- [석탄은 죽지 않았다…중국·인도·인도네시아가 주도하는 아시아 석탄경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE5rZ3lIeGhIT2Rqa2V3REE2UXhkWTMyQ1hWVUNtdEZELWVULU5tanNmRUlyTEloMHRMbndBMDZyWThXOTJPNDVKMDl5TGs5dDM2eW5JX3hEQmZsYl9RYVFWUkpOTFRJSWNabWdBQw?oc=5) — **https://www.climatepol.com/** · 12-28 09:37
-- [한전KPS, 원전·LNG 정비 물량 확대…석탄 폐지 공백 메운다-대신](https://www.edaily.co.kr/News/Read?newsId=01938486645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article) — **이데일리** · 12-28 08:17
-  - 대신증권이 한전KPS(051600)에 대해 신규 원전 건설과 발전자회사의 액화천연가스(LNG) 발전 증설로 석탄발전소 폐지에 따른 정비 물량 감소를 상쇄할 것으로 전망했다. 국내 원전 정비 매출 회…
-- [\[월요마당\] 석탄산업전환지역의 먹구름과 조직적 대응의 첫걸음](https://www.kado.net/news/articleView.html?idxno=2093921) — **강원도민일보** · 12-28 00:06
-  - 전환지역 공동체가 탈석탄 시대로의 이행 과정에 속수무책이었던 것은 아닙니다. 석탄산업합리화 정책에 따른 대대적인 폐광 조치에 맞서 주민들은 '석탄산업전환지역 개발 지원에 관한 특별법'(폐광지역법)을…
-- [12차 전기본 내년 1월로… 원전·석탄·송전망 계획 순연](https://www.fnnews.com/news/202612271814505186) — **파이낸셜뉴스** · 12-27 18:16
-  - 그 사이 신규 원전 규모와 석탄발전 폐지 일정, 송전망 투자 계획은 모두 발이 묶였다. ■수요 전망·원전 공론화로 3개월 더 27일 기후에너지환경부에 따르면 12차 전기본 정부안은 이르면 내년 1월…
+- [태안에서만 13조 피해…충남, 석탄발전 전면 폐지에 비상](https://www.joongang.co.kr/article/25491461) — **중앙일보** · 12-29 00:05
+  - 26일 충남도에 따르면 기후에너지환경부는 최근 ‘석탄발전 폐지 및 지원 로드맵(이하 이행안)’을 발표했다. 이행안의 핵심 내용은 2040년까지 전국에 있는 석탄발전 60기를 모두 폐지하는 것을 목표…
+- ["4분기 반등은 기저효과뿐…한전KPS, 1분기 다시 역성장·탈석탄 이중고...](https://www.newsquest.co.kr/news/articleView.html?idxno=307856) — **뉴스퀘스트** · 12-28 19:16
+  - 변동성과 탈석탄에 따른 중장기 매출 공백이라는 이중고에 놓였다. 대신증권은 28일 한전KPS에 대해... 중장기적으로는 국내 탈석탄 정책이 최대 리스크다. 2040년까지 가동 중인 석탄화력 60기(…
+- [\[에너지논단\] 석탄발전 폐지 및 지원 로드맵을 보고](https://www.energy-news.co.kr/news/articleView.html?idxno=230939) — **에너지신문** · 12-28 17:20
+  - 또한 발전공기업 통합과 연계해 탈석탄의 제도적 기반을 마련하고 노동자와 지역사회의 정의로운 전환을... 조기 탈석탄 시나리오의 타당성도 함께 검토해야 한다. 둘째, 개별 발전소 대체를 넘어 전력시스…
+- [한전KPS, 석탄 대신 원전·LNG로 돈 번다...4분기부터 매출·영업익 우상...](http://www.lkp.news/news/articleView.html?idxno=87638) — **리버티코리아포스트** · 12-28 16:16
+  - 한전KPS가 석탄발전소 폐지에 따른 정비 매출 감소 우려를 신규 원전 확대와 발전사들의 액화천연가스(LNG) 발전 증설로 상쇄하며 중장기 실적 반등 국면에 들어섰다는 분석이 나왔다. ◆ 계속운전 승…
+- [\[황종택의 SDGs 리뷰\] 탈석탄의 조건](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFUGYyQWNLQTBPUHk3dWJCZGhXaEdOa2QyRkhPMGhlSmFwZHNWNjl4SXRlRTBDYmZwU3VKMXhmQUlkQW0tUXZuMFRISjdOSnNwcFJGTG84eXlMU3MxNF9KNFdqMy05MGfSAWtBVV95cUxPMlg3T1FrYlJDU29ubC15TkxoNVVCU0FXeEwtRTNHTVBKNEo1TldUN0lyWkFHc2Y4MFpFc1ZVUVAtcWxIaWp5ZTNtTi1uZlR6dkt5S0NiblhzVkxDZjhzbFBrV3l5dkpnX1gxbw?oc=5) — **SDG뉴스** · 12-28 11:06
 
 ---
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 8건
+### 국내 · 5건
 
-- [\[인터뷰\] 남태섭 전력연맹 수석부위원장 “통합발전공사, 에너지 전환 위해 정부 출자·특수채 발행 필요”](https://www.ekn.kr/web/view.php?key=20261228028158347) — **에너지경제신문** · 12-28 10:24
-  - “통합발전공사가 에너지 전환을 주도하려면 안정적인 자금 조달 기반부터 마련해야 합니다. 한전이 51%, 정부가 49%의 지분을 보유하는 방식으로 정부의 직접 출자 길을 열어주고, (한국전력의 한전채…
-  - 관련 보도 1건: [기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VNHhHXzhNek5jZ1J3WDZCQ2JTUDdNOU1IaEF4SXp0clBZQzBPR1BYMG9mNElYbW5sQVNMMTNzOHljNW9hNkNBQ1R3V082UkxheUI3Uk1lLWYwSlhDbHc?oc=5)
-- [영양군, 탄소중립·에너지전환 미래 발전전략 모색](https://www.dkilbo.com/news/articleView.html?idxno=565876) — **대경일보** · 12-27 14:00
-  - ▲ 지난 23일 영양군청 대회의실에서 공직자 100여 명을 대상으로 탄소중립 및 에너지전환 전문가 초청 특강이 진행되고 있다. 영양군 제공 영양군이 기후위기와 에너지 대전환에 선제적으로 대응하고 지…
-  - 관련 보도 1건: [신아일보](https://www.shinailbo.co.kr/news/articleView.html?idxno=5099583)
-- [영양군, 탄소중립 및 에너지전환 전문가 초청 특강](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sSEQ1RGM2akd1VTlVelE5YS16RTBIN0VQSGVhbWlSQ2hrX3RobERjcDdUZmozX1ZSUGNiMWxDMmx4SERGXzZxb2lBOXNkdnRRQmxhYVk2ellBZUs5bUpFSmJVRHdEczV00gFrQVVfeXFMTmpTbkhIczhDY2s1aktvVEpHU2FURS12QmRaQnphNnFfZjZFd2N3WnJTdmtZTkwzZUdnVXhVR2tMX1ZITThWQk41MDJaWkVNdU9JeVBXMnFlM0UwSm5aVHdZMlpHMndoX0Z5MTA?oc=5) — **시사통신** · 12-27 12:35
-  - 관련 보도 1건: [전국도민일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WMXptZ3Z4R1FEWk1hWVlXbml4dFVkV1V4dEtrY09TeHBIT1VzSHRhcmFtVC1QYXpSaUNDeFg2c0tDVFJ5dG8yYmF1eGpqa1ljZzZHcm1PYXZMYjk5eFpPZHVLcmhtYU000gFrQVVfeXFMT0lxWUtvWGtQcWVRQk1ldlViS0x5R3RnYlFZbnFTNWxoeE5qeXpob0FzT21mbU9kdDUybkgzYUhTUTIwa3Y1Wm13SDVxeFBKVmFvb3pRRUNvelpyS3dRRVJ5SjVseDJtQko3Nnc?oc=5)
-- [\[2026 국내10대 뉴스\] K-에너지 대전환 원년](https://www.todayenergy.kr/news/articleView.html?idxno=307534) — **투데이에너지** · 12-28 09:48
-  - 2030년 국가 온실가스 감축목표(NDC) 달성과 나아가 2035년 감축목표 수립에 대비해 온실가스 배출 총량을 엄격히 통제하는 한편, 기존의 분산된 에너지·환경 재정 체계를 통합하여 기후위기 대응…
-- [기후총회 합의 실패에도 청정에너지 전환 가속…2026년 기후위기 대응의 긍정적 성과](https://news.google.com/rss/articles/CBMic0FVX3lxTE1LWHFkUm9vMVpRRnk3QUtKaHVLT2EtTXU3SlRXMjRuaEcxN3hMSW9DZ0VyU21NQ3JDWkZhVmdrVGt1ZHJLcmFpbjd0aEh6aFI4cjA5TUp1LU1UVmNIRFdxQ0dkSERTeGh2TjRUbGwxRFl1cmc?oc=5) — **ESG비즈니스리뷰** · 12-27 23:40
+- [\[팩트체크\] 경제성장·탄소감축 동시 달성 40개국에 독일도 포함… 산업 경쟁력이 무너지는 나라가 에너지 전환의 성공 사례인가](https://news.google.com/rss/articles/CBMia0FVX3lxTFBlX1Z0WDJOMmowSlpxOUdhRlBHV3JYZlhBb1dOWWhIS1ZZWi1lX2tWT3ZfLS03d25neGhZZjczR09SdnowX181SUpiRWwzZm1oVzFDU1BFTGowb1ZaTzFNZzRHaVcxcWNPOC1v?oc=5) — **독립신문** · 12-28 23:03
+- [남부발전, 하동복합 건설현장 안전점검…에너지 전환사업 본격화](https://www.sentv.co.kr/article/view/sentv202612280180) — **서울경제TV** · 12-28 21:14
+  - 남부발전 안용환 에너지전환본부장은 28일 하동복합 건설본부를 방문해 사업 추진 현황과 착공 준비 상황을 확인하고, 건설 과정에서 발생할 수 있는 위험요인에 대한 사전 대응체계를 집중적으로 살폈다.…
+- [남부발전, 하동복합 건설 현장경영…"안전 기반 에너지 전환 속도"](https://www.gukjenews.com/news/articleView.html?idxno=3794783) — **국제뉴스** · 12-28 19:50
+  - 한국남부발전 안용환 에너지전환본부장이 하동복합 건설본부를 방문해 착공 준비현황 및 안전관리계획을 점검하고 있다. /제공\=남부발전 남부발전은 28일 안용환 에너지전환본부장이 하동복합 건설본부를 방문해…
+- [윤희신 태안군수 “2027년, 광역교통·에너지 전환 백년대계 실행”](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuZDNNOHRYcFFVdFJZR3I1TlZJXzVtckFmLUl2a2JjUE1HMzFwNU5lOE9XQ2VyTzAzMVV0ZS1OYUZ6TTNGeHdydWF6ZnVIbUFWR1RxV1FpMi0zT0QxNkdVaEVR?oc=5) — **시사매거진** · 12-28 16:23
+- [2027년 환경 이렇게 달라진다…에너지 전환에서 기후재난 적응까지](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ER25aUnJPUjlTMDg0Z2t2b3lLc0ZGTDFRS3EtX0hsSi1OSzcxNHJlWVotalMzMVNiaFlFLWhadTRTMGlYUDFidE90T2dTZ3Fna1ZmM3Rn?oc=5) — **어반톡** · 12-28 14:59
 
 ### 해외 · 12건
 
-- [The energy transition is also industry!](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXBjdHFQY1hZdTlUY3dsS19WWWM2T282WGNOM2JiS1pQM09ud0R0enZuenU3N3NHWEN0b3NKVFYyc0pCbHYzcWFYVl90aVlOaUJRZkhVY1p4eHhTdXhJR1hxV1VOQU5fYTd5TFRVZjFfbk1XdDRTNTdvYVI0cENYX1RWU25PSVJTN2UtSWpod1lXZW0xMTRnX25n?oc=5) — **The Portugal News** · 12-27 17:39
-  - 관련 보도 1건: [The News Pakistan](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHR4TjNPeWJYcDYybmNtZlAtc0dhbEw1M1FjdXVmdGRNVDJ1OWVvcVNyNWtYa0paeE43Z25xTENqQVBnQ1kzOUtYVFAtNXh1UGlFaV9hRlhSbkkxLU5tSVlnNk9lR21RS3hzZWxnOEowRXVPMTlqS0ljbXMxQW1faVF4VVpCRklod2c?oc=5)
-- [Vobis ARC & Coforge Partner for AI Identity Security \| Gujarat Alkalies Advances Clean Energy Transition \| Top Buzzing Stocks Today](https://news.google.com/rss/articles/CBMikANBVV95cUxOMXE0V2F4QWRzckZWcW40a01RMFZlQWk4VzBZSm1iYWZ6OGszOG4zNEd1ZzF2VjltQk15aDZ2bHF6MG55Q24tQ2FfaDhuSGx4bHJJUnI3aDFEWmE5Z3k3bnZtME5KM3hZb3liWk1abW1xcFFldTJZUzh5RUdaMXpsLU5sazl1dXQyOVpscE1mUXoyakUta3ZIT3djMG83WGYwQWJJQnljQWhWS09FTVB6b0M4YW04MDNpUm53bnEzSUo0Q29UM3A1Q0tHMGc3RXJxcGhGNDZRNkJUdjdKSHZ2amdNajJmd2hKYWVlX3kwM2o0MmhycTh3NmxQenNIUjRqOE9qdFA2aGJ3bkRucTJoSDcyRVVHT0VhT25VeHlwVXI3S01iNDlpdDFtbm84TklJVlRnT0ZVUDE2XzZlRTVER1h3cFgxM1V6REx5WDM4MkVVVzFMMVNsWWZmWWdlTUJQU0EyQWJucjhMQjFLV3N6cnozcDlnUTZzZ1BpYXVJZ2M4ZVhDMlNKZWZSX2g1TUJM?oc=5) — **Equitymaster** · 12-28 09:30
-- [EECA 2024 forms part of the country's longer-term energy transition and decarbonisation goals](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRXprUVRUZGw3QzlmUGh4VjdwcURzaWpSOHBRWW0zWHpNLWtnQTF5aWRsamJmMm5odHVPTzhtODQyWlI2aDQyYkhRV2Z1OU9Ib2ROdDhRYVRFOEN0bVV1enhEMVhNNm9mNkxJWVhFaWd5bnZfLVZFOURCNEc3cHNIYjlsM3pyZjF4dTNBdnVCZnlRYUtBSExkTUgtaGVJSm9PSUg1V3k2VWtGcy1peVFsN2c3QXNqSHpiMkZoUjloWXJ3UlFCbkpnNm5pc0JGLURDbkM1Tw?oc=5) — **The Edge Malaysia** · 12-28 09:00
-- [Renewable energy transition faces daunting challenges](https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXR3Q1JMRlhNUWFadUJvaHR4YUt0ZW1JUmtmZnAwOG1CbTRQZFEwMW1Xc2NGa3VrRkhUb1hVaC1MU051YWNMRHJDeE5MNEtsSHNlZnItZ2ZqX08zYjUyZm5GSzdzNWtHdGZhZXhxVGsxU3BRc3d1c2Y5UjFnVUtzb3RiRk5ZcTZsQURJeHA2dTY0dw?oc=5) — **New Age BD** · 12-28 08:29
-- [India’s clean energy transition now central to economic resilience: Pralhad Joshi](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUF6dkRtaktDTTA2MzJReHhRMHhfQ2NYV0dlVjVBR1NCdWt5aHRrYmNaOTNpTmpvcmxVb0JQcXZZZ1dyNUY1eGxVY1c0RERvRnlrNmJDVWJNV1FhU19NZF85eWtlNGw4SEhvdjNZNHdMV3d2U1ZuMnVzYnd4VjFITW9vNHRBS1FiajNjUHlELTFLS1VyaVBVNkVvZ2liZHA4X2MxbTlkYnY?oc=5) — **DD News** · 12-28 02:24
-- [Economic Watch: Chinese new energy firms accelerate Asia-Pacific footprint to power green transition](https://news.google.com/rss/articles/CBMifEFVX3lxTE9sangyS1cyb2NDQmk1SXl0Mnl0OUtpZks1R0c5NmVUWXVqaHREMGR1ekR6WW15dkNIM2hGbXhFTHJDdjVXRlhZdWtOZ1RmRDZRM294eTJXdGp0Rlo5N19hNXFhMUdHb1dDQUR1NG5UdU83blhKd3JyTlViUkc?oc=5) — **Xinhua** · 12-27 22:54
-- [Energy transition needs to protect workers—DOE](https://news.google.com/rss/articles/CBMihwFBVV95cUxQLTJfdWlNV1JSUFJ6dzVGcXo0anB3NjJUTWI4TDYta1VnMVFxUlhtOVhLcGpHT1VIWkJpcTVLdWtPaVhobmpYQWF2TVJnSy1oSlc1QkFhN1BLZGp6bmFGNGxVOHlZbXZZdnhIVVFXY1NWeFpSZ3Z2eURCdzdfV3pTT1Z1RlNwd1k?oc=5) — **Manila Standard** · 12-27 22:43
-- [Renewable energy transition inevitable; Muntinlupa water crisis is getting worse](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQTh4c1hXdG1tdW94bGZPUkZRb3VWZjFMNFhzN0QwampVMDctM2xvNGhFQjRYMk9GVGRwYm5RekdTUDk0MzR2bDJNNTFPbDRXa0F3NXV6WVM2WkdGNzhNNVJqQ1NoUGV6dEY2MTFQSzl0bEVzWDliUXRldnJQbVVQNG0ySnFyVWtzdmJoS3JKejQxU2p4eVBoeWoyeEZLbXpqSkpUZi10OGFKSE0xaG5CcUQyR3Zjdw?oc=5) — **Manila Standard** · 12-27 21:31
-- [Energy Transition Special Opportunities Market Cap – NYSE:ETSS](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mX2I0c3RDWk5BamRUTTUzc0RITHJ5VG1RYW5oYlhYNDB5ZDdEQm9xYmZLcHdHMEVHYkRydktlN0cySzBXQXpvQXJiSHcxZWFEUnY0bEZoUDhXWTZRQXdOWHphOFZwTEVtelN6d0ZXM01wZzFQbTVJ?oc=5) — **TradingView** · 12-27 20:44
-- [Roadmap toward energy transition](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNVZkVlbXpTMF9rWnhrX0hOLXY4RTd6SWpoUVFZcGs4enBPSVdDT3RDeVlHWW52RGFkQU81czl5enVhWUV5S0kxNEE4Mlp5RVNmUG8xYmJPYnlQUS1TU2xrcE1OMm8yZzhiOGRLbU9ONzJrMlBqLVFBVW50Y2stUDNpa9IBiAFBVV95cUxOa2JWeHlzenRHSXhBc2ctUkhlVDRLRkgyOHhLdUhXUTgzc1JoZkhjaDZCeEtKMk5MaWRkaXd1elJqMWtjMTdHa1Q0dk9pMkNFcjlQM0tpNmY2Q2JTbFBnNS1iV0J6U3QxX3hyZktmRUNaR25lLW5rLVVadjBPWDkzaXJQcTdhVnRG?oc=5) — **Nessma TV** · 12-27 20:18
-- [India’s Wind Energy Transition: Expanding Capacity and Strengthening Energy Security](https://news.google.com/rss/articles/CBMirAFBVV95cUxPblJOWFJYMEdUem5EVnBvb3l2WVVMc1NDRHRnVHQxNXpmbk1qTXljYzZ3bVpnZkFJMXVKb3FaTi0xOGpZRzU2RzM2TlFnUTZTVkp0TnVQck50UEFUTGhEVmhzelFReEVFVk9RSXJPQ19SbDc0MG1Xcm1LTDQtWGF6VnVkVnhHV1Q3TWE4dy14TXd0ckxmUF9ER0ZKeVVJdVpHdDV0N3g1d0c4UlZx?oc=5) — **DD News** · 12-27 04:19
+- [H2G Appoints Anson Tan as Group CEO to Lead Next Phase of Growth in Southeast Asia's Energy Transition](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS3dqdlJsNVNYTmM2QklSTmFGVlRUUEhuOWREZHFqcmZudHF5WEt0b0NqVGFrWEsxZ3FWdEh0OUt2Y25aaGRqZnFZelNDb01MRGZqNkVwNTluN280dEpmSkUwdHMxWXhYY2pWSmpsdU43Q1kzMi1Ma25jeGVZNHZURi1mdGlybDJqeEdEWU9ub3hxbDN1VUc3aUJycjBfblo2RHNhTUpzV1I2UExHSTJfVzUweE5Dd0xYNkZjWlVDd21JbmNBZ1FPNjhPWG41U1VIOWlRQkQxRGVKSmtZZ0F1azlDekxiRVA1TkRjc1JEUkhvSjVa?oc=5) — **PR Newswire** · 12-29 09:19
+- [Energy Transition Starts with Existing Fleets: dynaCERT Adapts HydraGEN™ to Emerging Markets Such as Vietnam – a First Step Toward a Decarbonized Future](https://news.google.com/rss/articles/CBMirgJBVV95cUxPTjhSckZxd29ZdnJ1V0g0NDNXQnBoN2F6bWlma092M1JUYUYtNDZVZUl0aldkMmc3Tmllb3lMNTMxN3ozMzU0cWpkLUpHR1p4bmFoNkhKVVhlTFgtN0U4aXJLcUNKUWFLV2ljeGx0eUh2OVNjMmh0alVaOWR5S3FaM1BjS1llcXF2eV84RVBUT1NGM1phbkxqZm10eldybWE3VGFTV2lVZ000Nk9Hd1huQ05rX0N1cnRsd1dxX0hCdmpxRGZxVmp6emY4NEVVempVN3FWelliVXZlcDJpRE1sdFVVUnhjLWFfc180S0JuTVBqOS1mM2NYdlhKLWw5RldzM0U4aXl2U1FfbnVLNFp4VTJjUlZ2SUNvNzYzRHN5VDdueUp4dnQ1cDJZTUY5QQ?oc=5) — **Business Wire** · 12-28 23:00
+- [‘Energy in Transition—Powering Tomorrow‘](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRdVA2UVlEclVpYWdrZi1janc5MGJ6ZThja1RUbVdNeTk2bU82SktLMmN1QnFhU0JvYzZjVjVJSHYxeHdIUEl6Tm04OHFfaTRXX3BzREZ5R2tJdmJLa3pSR2xnZGIwbEpJZHB6UzY1SjFlZXUwLXp5eWpWTVNVZw?oc=5) — **Manila Standard** · 12-28 22:34
+- [Why intelligent energy consumption matters to India’s energy transition](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjRRczBVcEpxQ2NXOWtNMWtsRlM3T1FTRW9ZT1VHN3VmS2c5azNkLUY1UHdSNGRpaXE5NXhnNWVKVGpUbk4zR293TzZPZTJTSHRxVnoxeTI1QkMwdy1jVkpZUC15UHNvckpjeU9uck5wWWRNWlN2ZEVRaG8wT0ZwSGRPNmo0dHp5YzBxU21mbk81dTVkSExuM3J0MlJ6Rnd2V3ZodGhreC1kb0JNUTFjN0xweDM0dw?oc=5) — **ET Edge Insights** · 12-28 21:13
+- [Energy Transitions Part 4: From Fossil Fuels to Photosynthesis, Degrowth and Equity](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWtMZFhic1hMeDd3ZE43VUZRWllfZTNpaGRLSjl6WFRoTU5iUGgyUVRRZkh0Q3oxZkhBYTZmRFRVMnJwVTFSQ3BhcldGWGpWaVo3Vi1GbV9Qa3RhOFVtLVMtZlEyYTBpVFJqU1RqUnMtYktVSDViZmpteVFjTm9rM09KLVJCRmxMa2RoWGNEYW1WMzBUMWVUUHVVVkduT1pKN195SWdUNUhVNG5JS2RBdjl4WEtCUFM2dHc?oc=5) — **Countercurrents** · 12-28 21:05
+- [Customer needs at the heart of energy transition](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1FzaUxqcXpsZlRlaUM4XzdTazhQUFR3amMwN0xfaW1ySEJ5dVRSQmhvc0hILWFtd0sxaWRqN2NFdTZKbEZfSXVlVHM1U0FRU1dOWVhjd2lkTU1oU0VSd3l4Rk1ocXNUazJvbG8ySUxnQ0lHYzdiNlVWS1g5QXhveTBZLUVkQTFIQ2RUdVRVWkJFcDZkNnBlanJUWnVnazVwbkxiZkwxcXU?oc=5) — **The Scottish Farmer** · 12-28 21:00
+- [Energy transition](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aNDhSR0d2MUp6aFE0R0k3UEtRTkUxZFJsNUxpanp4U2VqbHNBNm1id0JXLUlGY1BrWEI0V3dRRVBOUEs1dTlEakxaR3l2T1JBalVYRUhOc2hCY3k2UkowdWpLN1Y?oc=5) — **Manila Standard** · 12-28 19:56
+- [IN-DEPTH \| Logistics sector faces structural change as AI, automation and energy transition accelerate](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOXBJdzhPeTMtV19MUE9mNm5fdVZmbHVCUXdja1JYdkNVbmlCYzJBYV9KZEhTUlkydDZGLTE3VU95QTdBUjROdnR3ZG1kTURGSDAycUNDbk9nS25jdkFpZjJTeF9sRURqeGhJZHRVcG1sN3V3X2RyQ1ZYcFlzb0pwNDFpQTJ3ZnBJdEQtdEctM0ZkWG1wMm5MRjhITF94a2tLTTdiRGhKRUd5a25GaHJ1MlBaSWtrTWJFYXJwX2xwcm8?oc=5) — **Breakbulk.News** · 12-28 18:58
+- [Decarbonising heavy industry and the next frontier of the global energy transition](https://news.google.com/rss/articles/CBMizgFBVV95cUxNbDNHcDJlVjNKbVVRd2w2elpsemstaFFjYURIaEo0dnJ4ekx3R3A0TktGZGZUMVJXMjRZcFlXYjB3QXlsS2dfR3Q3Z0ZaVnlyVC1TTTZHUldyb2xHenozX2xEelBEeWNCWC14TmhnQ0I3amtsVWk3OWFKWjVaVWNRMDVqU0hSaGZXUXpvZ3pDY0RWdXEzWlhNaFVWZktJN21RNENYM2JfWVEtMDl1a2d0NnBhN21jR19aNzJuZGo1UTdNWExTNUtwZmgwTEJCd9IB4AFBVV95cUxQTGFtVEJSZE9haXdmM2QzcnVwekk2aFlVaVpwQmVBQUNyX0I4WndzTy1STU1vTjFZaVNDQTJWTTZDSTRiMU51Q1RiX3lsSzBZZ3FUMzZ0UlpuVTZpUEdCQkx3Q0FiNllHS2J6UjNwdUs0NmxYdExlYjdLTEdHQmowTXRLS0M2RV9ocUJqUlFuZFNXNkRTMlhFekdkai1fX25ZNFU5Y2tWRkZ6VnVnWmgzV0RyZG5FWW95R1N6S0RxQWg5UEt3MVFKTTlrVVlGR1ZuNFEzeG1vQUhFMlhaelNBNw?oc=5) — **Gulf News** · 12-28 16:46
+- [‘Britain can no longer take refining for granted’ says Essar Energy Transition boss](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVRPak4tdnl4RGdRdzBZdk9YeVgzN1lCck9aNHlSTERnR3VzZUgxdUNKYThRM0E4NUh3cjlMV3V2SmR6dVdhN2RZbFVUVWJKXzBrUC1ZUWZTNnVSS29pN2hQcnlKZ3NrcWNoVlJicng4TktYWmg3T1ZDVTBjdzdjMnhabWFtOTBzRURRWUppdXIwOUl1eHFRRXF2T2Ezc1lnekFlT3hldUNzSVQ2UUtzSk5R?oc=5) — **Energy Voice** · 12-28 16:04
+- [Call for Proposals: ASEAN-UK Green Transition Fund Climate Policy and Energy Transition](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYjFxVWVORll4SVZ6TEQ1RmNUbDRPT1psWkY1UVZjdkVpZnp0RXhyVDhhdFRNM2xJQ2RPNl8yRmRmdi11bmZYY0xsMk0wZ2Q0cjgtRmNLZ25EWjRWbVlsc25xZjdENEIzRkVHR2tGU0hSUmM2REhhU19NSFRZTGQ2UnVqa2tybTZpbHFTUWVPNmJSRkkwaEo5djc3b0NxdzNPWDl1dkVTMWxsRWFxZXhlN3VSZ2tqclVaS2d2WXFwSC1Da0loX0FUSNIBzgFBVV95cUxPYTFZd0xEVVNTYTdvZVVDSE5OY2dtclVKR3RNeUl2cWpNVDJocWY3T1lrUk1kVnY5clU2VlM2T3NLdVd4ZHdMWmFRbkQzQ2J2SnJvZ2RtQ3NGQmppdXY5czNfcWcydlNzaEFCZWZMTU5ETGIzOVpkQy13YkdGR3AxQndhNGRSbDJKekdCSkRsRmpTdEprcXNtZ09HaV9oX3NBLW5Ga1duR1BHVFBsRlFYR3NPRUZGR3E3ZExKNmxRbHNuUUd5TlZPWnN0VW9JZw?oc=5) — **fundsforNGOs** · 12-28 14:33
+- [Beyond Lithium: Seven Minerals Shaping The Clean Energy Transition](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdWdJaDJlVG16LTF4a3pTcnJ5aGc2RndIek9JN1pZVW9ySGdwLWo0STdHNGZYU0k2bW42a3NEMHZNaXdGYm90SUpQdG9aUkY2SEY2U0c1d2NjemstcFJWUFRGNUp0Vm9FblhxSE9VcVJZTkVPanlhSnVWZDBHZkF3S29OQVhYa1I1V2tJbnZHZDg1WkJSdDhz0gGfAUFVX3lxTE1WRnk3d3JFLU00U18ydXpqSms0bGJfMTRUY3FrN2N4d2Y5UEJMZnVoQlVCYkdpQ2tabld5TWtnem1ndG4yRENkd0NOc3NfcEFpcEh0ZDJMMUFtWGVzRTFCSldyRXlYUE1DclZYZ3Y2Yll5a2V5RzFMdHExb1hVNFFTWGpHQWsxVnZwQWJPWklyWnFsQ2lBc2V6NS1tYTFnUQ?oc=5) — **Trendsnafrica** · 12-28 10:46
 
 ---
 
 ## 냉매
 
-### 국내 · 4건
+### 국내 · 6건
 
-- [부산진해경자청, 입주기업 4곳 냉매·에너지 효율 개선 진단](https://www.sentv.co.kr/article/view/sentv202612280091) — **서울경제TV** · 12-28 11:26
-  - 진행한 냉매 관리 및 에너지 효율 개선 컨설팅을 마무리하고, 기업별 통합진단보고서를 제작해 제공한다고 밝혔다. 이번 사업은 냉동·공조설비에서 발생할 수 있는 냉매 누출을 줄이고 설비 운영 효율을 높…
-- [냉매 관리부터 전기료 절감까지… 부산진해경자청, 입주기업 맞춤 처방](https://view.asiae.co.kr/article/2026122810224579294) — **아시아경제** · 12-28 10:22
-  - 부산진해경제자유구역청이 르노코리아 등 입주기업 4곳의 냉매 누설과 에너지 낭비를 잡는 맞춤형... 올해 처음 도입한 '냉매 관리·에너지 효율 최적화 시범 컨설팅'을 마무리하고 기업별 통합진단보고서를…
-- [부산진해경자청, 입주사 4곳 냉매·전력 사용 개선안 제시](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DVVAtS0J0c1F5NENkMWlrYUh1SmRFdzNxQnk4OURRUTRpSE9ic0dwZmQ1MmM4WHZ4NEgxemZSdlI5cXV4aDc1czRRMlFFTkRYOXBLb3lxTlVNbVNmWUIzcnltVWU?oc=5) — **중도일보** · 12-28 09:56
-- [가스안전공사 냉매용기 검사에도 '이중잣대'](https://www.gasnews.com/news/articleView.html?idxno=128372) — **가스신문** · 12-28 07:58
-  - 가스안전공사로부터 검사받은 회수용 냉매용기. 이 용기에는 7가지의 냉매명이 각인돼 있다. 가스안전공사가 고압가스안전관리법에 따라 냉매용기의 설계단계검사를 하면서 충북 진천에 있는 용기제조업체의 제품…
+- [부산진해경자청, 냉매·에너지 혁신으로 기업 경쟁력 높인다](https://www.industrynews.co.kr/news/articleView.html?idxno=92370) — **인더스트리뉴스** · 12-28 18:16
+  - 냉매 관리와 냉동·공조설비의 에너지 효율을 동시에 개선해 기업의 지속 가능한 경영 기반을 강화한다는 전략이다. 경자청은 올해 처음 추진한 '냉매 관리·에너지 효율 최적화 시범 컨설팅'을 마무리하고…
+- [\[분석\] 회수용 냉매용기 각인 논란, 어디서부터 잘 못 됐나‘관리 사각지대’ 지적···부처 간 협의 필요한 듯](https://www.gasnews.com/news/articleView.html?idxno=128389) — **가스신문** · 12-28 15:58
+  - 냉매용기 프로텍터에 7가지의 냉매명을 각인한 모습. 최근 회수용 냉매용기의 각인과 관련한 이슈가 불거지자 가스안전공사 고압가스기준부는 중부지역의 한 냉매용기제조업체의 질의에 대해 "고압가스 법령에서…
+- [부산진해경자청, 입주기업 냉매 관리·에너지 효율 개선 지원](https://www.knnews.co.kr/news/articleView.php?idxno=1558481) — **경남신문** · 12-28 15:34
+  - 냉매 관리·에너지 효율 최적화 통합진단보고서 표지./부진경자청/ 부산진해경제자유구역청(청장 박성호)은 입주기업을 대상으로 실시한 ‘냉매 관리·에너지 효율 최적화 시범 컨설팅’을 마무리하고 기업별 맞…
+- [부산진해경제자유구역청, 입주기업 냉매 관리·에너지 실태 점검](https://www.metroseoul.co.kr/article/20261228500630) — **메트로신문** · 12-28 14:34
+  - 부산진해경제자유구역청이 입주기업 4곳의 냉매 관리와 에너지 사용 실태를 점검하고 기업별 개선 방안을 마련했다. 28일 경자청에 따르면 올해 처음 실시한 냉매·에너지 관리 컨설팅 시범사업에는 르노코리…
+- [부산진해경자청, 냉매 관리 시범사업 완료…기업별 개선과제 도출](https://www.nbntv.co.kr/news/articleView.html?idxno=4029799) — **내외경제TV** · 12-28 13:30
+  - 실시한 냉매 관리·에너지 효율 최적화 시범사업을 마무리하고 내년에도 기업 지원을 이어간다. 경자청은 참여기업의 냉매 관리 실태와 냉동·공조설비 운전 현황 등을 분석한 기업별 통합진단보고서를 제작해…
+- [칠갑농산, 친환경 냉매·스마트 생태공장 전환 마쳐… “동종 업계 확산 앞장”](https://www.fntoday.co.kr/news/articleView.html?idxno=411913) — **파이낸스투데이** · 12-28 13:18
+  - 사진제공: 칠갑농산 쌀가공식품 전문기업 칠갑농산(대표 이영주)이 오존층 파괴 냉매를 친환경 냉매로 전면 대체하고 공장 설비를 스마트 생태공장 기준으로 전환했다. 칠갑농산은 지난달 30일 기후에너지환…
 
 ## 지난 클리핑
 
+- [[radar/news/2026/12-28|12-28]] — 99건
 - [[radar/news/2026/12-27|12-27]] — 51건
 - [[radar/news/2026/12-26|12-26]] — 70건
 - [[radar/news/2026/12-25|12-25]] — 134건
@@ -293,6 +385,5 @@ modified: 2026-12-28T12:21+09:00
 - [[radar/news/2026/11-29|11-29]] — 82건
 - [[radar/news/2026/11-28|11-28]] — 190건
 - [[radar/news/2026/11-27|11-27]] — 274건
-- [[radar/news/2026/11-26|11-26]] — 222건
 
 이전 기록은 왼쪽 Explorer 의 연도 폴더에서 볼 수 있습니다.
