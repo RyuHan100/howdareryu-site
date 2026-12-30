@@ -3,16 +3,18 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-30
-modified: 2026-12-30T11:06+09:00
+modified: 2026-12-30T11:45+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-30 11:06 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-30 11:45 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-30|12-30 클리핑]] — 기사 **149건** (국내 87 · 해외 62)
+> [!example] [[radar/news/2026/12-30|12-30 클리핑]] — 기사 **155건** (국내 93 · 해외 62)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
 
+- [\[스페셜리포트\] 2027년 태양광 시장, 성장 기대 속 '계통접속·수익성' ...](https://www.industrynews.co.kr/news/articleView.html?idxno=92516) — **인더스트리뉴스** · 12-30 11:08 · 전력망
+  - 전력망이 혼잡할 때 출력을 줄이는 조건으로 먼저 연결하는 유연접속을 택할 경우, 가동을 앞당겨 얻는 수입과 출력제어에 따른 판매량 감소를 함께 계산해야 한다. 접속권 배분 방식도 검토 중이다....
 - [China's Commodity Demand Outlook: Industrial Policy, Property Activity and Energy Transition in Focus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXQ1SDFzTXd0cDdlRGY2WEthQnhzNVZFeTVTX1NCWE1RZTU0TkNEQ3Q3Y2MtNy1iM19lWmFZOU5UM28wbDZQMGtyTXBKZVkzUWs1emtIVkhzZUlOZkI2Z1gwNHYzY3NCVWR4d0dHTHp1V3NNbXhjMDBhLWNkRml6T19HUTF3cFlEamdYZl9FZ3NiVkVJUlpfel84RGttNzBySlJ0aTVrYmtVUFhxUEZ5aDdxSGY5TTBhSlBmSF9NZ2pKaGtYRmVXQlBzN21TdXhE?oc=5) — **kalkine.ca** · 12-29 23:46 · 에너지 전환 / energy transition
 
 ---
@@ -50,8 +52,10 @@ modified: 2026-12-30T11:06+09:00
 
 ## 국제감축 / Article 6
 
-### 국내 · 1건
+### 국내 · 2건
 
+- [한국환경공단, 국제감축사업 참여 안내 정보 제공](https://www.todayenergy.kr/news/articleView.html?idxno=307704) — **투데이에너지** · 12-30 11:24 · NDC
+  - 기후에너지환경부 산하 한국환경공단은 국내 기업의 국제감축사업 참여를 돕기 위해 12개 협력대상국의 파리협정 제6조 이행 현황과 실무 절차를 담은 '파리협정 제6조 협력대상국 가이드'를 기후에너지환경…
 - [땡스카본, 코트라와 캄보디아 메탄 저감 국제사업 추진](http://www.ikld.kr/news/articleView.html?idxno=346582) — **국토일보** · 12-30 10:58
   - 이번 협약을 토대로 캄보디아 바탐방주 벼 재배지에 벼농사 논물관리 기법(Alternate Wetting and Drying, AWD)을 적용해 메탄 배출을 줄이는 대규모 국제감축사업이 추진된다. 논…
 
@@ -124,8 +128,12 @@ modified: 2026-12-30T11:06+09:00
 
 ## CBAM
 
-### 국내 · 3건
+### 국내 · 5건
 
+- [환경공단, CBAM 모니터링 계획 영문 양식 제공…수출기업 작성 부담 완화](https://www.energydaily.co.kr/news/articleView.html?idxno=206692) — **에너지데일리** · 12-30 11:44
+  - 유럽연합(EU) 탄소국경조정제도(CBAM)에 대응하는 국내 기업을 위한 모니터링 계획 영문 양식이 마련됐다.... 한국환경공단은 CBAM 모니터링 계획 영문 양식을 국내 최초로 개발해 작성 예시와…
+- [한국환경공단, EU 탄소국경조정제도 대응 영문 양식 국내 첫 개발](http://www.queen.co.kr/news/articleView.html?idxno=468746) — **Queen 이코노미퀸** · 12-30 11:10
+  - 한국환경공단이 유럽연합(EU) 탄소국경조정제도(CBAM)에 대응해야 하는 국내 기업들의 행정 부담을 덜기 위해 필수 제출 서류인 모니터링 계획(Monitoring Plan)의 영문 표준 양식을 국내…
 - [한국환경공단, 유럽 CBAM 모니터링 계획 영문 양식 개발](https://www.todayenergy.kr/news/articleView.html?idxno=307699) — **투데이에너지** · 12-30 10:48
   - 유럽연합(EU) 탄소국경조정제도(CBAM)에 대한 국내 기업의 대응 역량 강화가 산업계 주요 이슈로 부각된... 기후에너지환경부 산하 한국환경공단은 CBAM의 필수 작성 서류인 모니터링 계획(Mon…
 - [2026년 유럽연합 탄소국경조정제도 확정기간 맞춤형 가이드 제공](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2hXRTVkSndKNURHa1pla2Z5SXdrVmthZ0tXQ1RSODZQVkh1RXJvdXgwTkxLX0xIS0FaY2hzcUNnSkJXSTZSRzZDQzVhZTVnMDR5WWR2dFh0aEVfWkNWU2xMTlpSeEViR0F0dy1NV3pzN0FWa1A3MkRnX19ZZWR5VUJnU1dfbUdFRGFF?oc=5) — **서울Pn** · 12-29 18:01
@@ -174,8 +182,9 @@ modified: 2026-12-30T11:06+09:00
 
 ## AI 온실가스
 
-### 국내 · 9건
+### 국내 · 10건
 
+- [하나금융, AI 거버넌스부터 철도 61km 생태환경 분석까지…ESG 공시 진화](https://news.google.com/rss/articles/CBMib0FVX3lxTFBodDF3RGJmd2huUTA1N1BTRERWVktKWGc0TzdlRExob2xpTlo0RFkxY2RIT3ZteFJnMkh0dTJOQ2RwWGhHZGx5bTZ3dkZMbFpHSnpyUDBhcG55TW1zRmJuR3R2b3lncXNOWF9Ieng2aw?oc=5) — **이코노미사이언스** · 12-30 11:21
 - [AI가 쓰는 전기, 누가 탄소배출 책임지나…기업 탄소회계 '사각지대' 논란](https://www.esgeconomy.com/news/articleView.html?idxno=17956) — **ESG경제** · 12-30 11:04
   - 그러나 앞으로는 AI 서비스를 제공하는 기업뿐 아니라 이를 구매해 사용하는 기업도 AI 관련 온실가스 배출량을 관리해야 하는 상황에 직면할 전망이다. AI 서비스 이용에 따른 온실가스 배출량은 일반…
 - [전쟁, AI, 이민…2026년 세계교회 10가지 소식](https://www.catholicnews.co.kr/news/articleView.html?idxno=40051) — **가톨릭뉴스 지금여기** · 12-30 11:04
@@ -207,6 +216,12 @@ modified: 2026-12-30T11:06+09:00
 - [\[SBA 초격차\] 이온어스 “인디고 ESS로 세계 이동형 전력 기반 선도”](https://it.donga.com/110273/) — **it.donga.com** · 12-29 16:36
   - 에너지 스타트업 ‘이온어스(aeonus)’가 다루는 것이 바로 이 ‘이동형·모듈형 ESS(Energy Storage System)’이다.... ESS는 저장한 전기를 사용하므로 전력을 공급하는 현장…
   - 관련 보도 1건: [동아일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE5IRWZEbnBEZFpDNWVMck90aThrSVd0Ny0xLThTbGNPcHQtUGVrTHYxQWdrMUxpMTc3TEJvT3Fad19ITDZMa01MdWQ3WEFGeGIwLXlGTzVJSmlkQXZiNzhJTjdtaVdVN0VhU0ptSWV0NNIBZkFVX3lxTFBsX0lxQVA2YlFRLWtyTkdTck5IZ053S1FDZ2hPX1lkOGt2X2UycXJwdmNTRHN2N1M1aWg3cng5aGdWSzV2RHByU245aENHclVBcEwtMWpRdlp5NlhFSkJlcWVwTTlWZw?oc=5)
+- [SM국일, 철광석 수익 발판 삼아 희귀금속 탐사와 ESS 장비로 영토 확장](https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437312) — **데일리스포츠한국** · 12-30 11:40
+  - 대진기계는 LG에너지솔루션에 에너지저장장치(ESS)용 배터리 생산장비를 납품한다. 세계 ESS 시장이 커지면서 관련 설비 수요도 늘어날 것으로 전망된다. SM국일은 인수를 마무리한 뒤 ESS 장비사…
+- [SM국일, 철광석 넘어 희소금속 탐사…ESS·반도체 장비로 사업 확장](https://www.businessplus.kr/news/articleView.html?idxno=122326) — **비즈니스플러스** · 12-30 11:14
+  - SM국일은 대진기계가 보유한 장비 제조 기술과 주요 고객사 납품 경험을 토대로 ESS 생산장비 사업을 확대할 계획이다. 글로벌 에너지저장장치 시장 성장에 따라 관련 배터리 생산설비 수요가 늘어날 가…
+- [SM국일, 철광사업 수익 기반 희귀금속 탐사…ESS 장비사업 진출 추진](https://www.inthenews.co.kr/news/article.html?no=96555) — **인더뉴스** · 12-30 11:12
+  - 대진기계는 LG에너지솔루션에 에너지저장장치(ESS)용 배터리 생산장비를 공급하는 기업입니다. SM국일은 대진기계 인수가 완료되면 기존 철광사업과 별도로 2차전지·반도체 생산장비 사업을 확보하게 됩니…
 - [SM국일, 철광석 넘어 희귀금속·ESS 장비로 사업 영토 확장](https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578535905690) — **메가경제** · 12-30 11:04
   - SM그룹 제조부문 계열사 SM국일이 철광사업의 안정적인 수익 기반을 바탕으로 희귀금속과 에너지저장장치(ESS) 생산장비 분야로 사업 다각화에 나선다. SM국일은 몰리브덴·텅스텐 등 희귀금속 탐사와…
 - [에스엠국일, 철광석 기반 수익 다변화…희귀금속·ESS 장비로 확장](https://www.edaily.co.kr/News/Read?newsId=03102886645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article) — **이데일리** · 12-30 10:53
@@ -219,11 +234,6 @@ modified: 2026-12-30T11:06+09:00
   - 배터리 에너지저장장치(BESS)를 공급한다. 초고압 변압기를 앞세워 호주 송전 시장을 선점한... 양사는 당시 서울에서 양해각서(MOU)를 체결하고 총 2.5GWh 규모의 ESS 제품 공급에 협력하…
 - [\[2027 태양광 시장전망\] 데이터센터로 넓어지는 ESS 수요… 태양광 연계는 투자 회수가 관건](https://www.industrynews.co.kr/news/articleView.html?idxno=92496) — **인더스트리뉴스** · 12-30 09:34
   - 인더스트리뉴스 이건오 기자 데이터센터 등 중요시설의 전력공급용 에너지저장장치(ESS)가 2027년 ESS 분야에서 가장 성장이 기대되는 활용 분야로 꼽혔다. 본지 설문에서 응답자의 47.8%가 이…
-- [\[PV·ESS리더스클럽 37\] 원광에스앤티 이상헌 대표, "끝은 새로운 시작"...](https://www.industrynews.co.kr/news/articleView.html?idxno=92460) — **인더스트리뉴스** · 12-30 09:02
-  - 태양광, ESS 산업 분야의 대표 CEO를 만나는 이번 주인공은 원광에스앤티 이상헌 대표입니다. / 편집자주... 회수한 유리 중에는 발포가 가능한 소재가 있는데, 이를 배터리 운송 과정에서 발생할…
-- [이정복 사장, 겨울철 정비 현장·ESS·발전소 제어실 잇따라 점검](https://www.energydaily.co.kr/news/articleView.html?idxno=206677) — **에너지데일리** · 12-30 08:56
-  - 한국서부발전은 이정복 사장이 지난 29일 충남 태안발전본부를 방문해 발전설비 정비 현장과 에너지저장장치(ESS), 발전소 제어실 등을 차례로 점검했다고 30일 밝혔다. 이번 현장 점검은 연말연시 안…
-- [\[서치 e종목\] 서진시스템, ESS·반도체장비 동반 성장에 실적↑…주가 다시 뛸까](https://news.google.com/rss/articles/CBMibEFVX3lxTE5WbXMxYlhRT3B0RWNnYUl1RDJEcXdpLWV2bFg5YlYzNGE5MEpmODk5TEdoeTVOeFg3a0tIVnBxRnhvOUwwYlVzbXgwWkJ2M0x5SE9JajlMM0tVdkVHQ0FPUlZfZVB3ZGMzNkdJOdIBb0FVX3lxTE5MTkprdmhNemoxcGFXN3ItLXVSV055MWRVVTU5R2t6bHlVWmR3RDFxOEtYUXFKc3FoeEU2aE1VNEw5Qm5mVVNoSUx2dVBnTkxZaDJ2d1EwOE1HWWRMLUdEQklVMTV1NHZhcm02enRHVQ?oc=5) — **데일리인베스트** · 12-30 08:20
 
 ### 해외 · 16건
 
@@ -236,12 +246,12 @@ modified: 2026-12-30T11:06+09:00
 - [Decision on battery energy storage facility goes back to hearing examiner](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRG42V1ZBUnpXcGlrZ21PbWE0eV9vYnh1MHRTVS1CbWRiTDR0cUJUZjVvM0NDZDNiOHVPamFKUjZ5RVpabnNGWnBsZ1RJTmlZckMtOTFqaWVxNDAyendqRDUtVXRaaWdOVFZqcUkyaXFPOHNVNmExeWc1UmJLZ0VNRTJiQjE1R21YX3VZYTFDU0lJOW4tRUZuYmkxbExNalBqMVBMV3pUY3lDVjktR1p1WEpGT2NueGFDWWhRU3lKYkxSenppRXIyNVNQSUZnaVNzdFZNMGVwMTV2ajlIaDVMbUV6ajBUcVNfNW5DV05oT19BQVBQZVE?oc=5) — **goSkagit** · 12-30 10:00
 - [India commissions just 1,060 MWh of 12,230 MWh VGF-backed BESS](https://news.google.com/rss/articles/CBMie0FVX3lxTE1rVnlETjRYSFVxaXBSXzVSaXJUaVhWdjJJMHJpckJUSjY0R1NUWl9RXzkwRmZROGUxTlBnMi11MTBZSVl0ZWpsLUc1ZXBjTEJvcExGd2VCZmJ0dFRZeFUxZ0NQZy1jMEROdnFMRExxVVdlNUZsTmJaby1Bdw?oc=5) — **Power Peak Digest** · 12-30 08:00
 - [Port of Iquique discharges 200 BESS batteries for solar project in Vallenar](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2I2SkRvYjBzMmowejZyV2R5bVRwTUJfS2xweVlWX3VvN0J2T0RhbWVSUGxvcU9xdW1Pazk1VG4tZ1k5NDRHdGNfcUZYTkRMbmVWX2hub2VwVVdIaUtOTjFUUlZaUlF1Yll0YU9CeUFlYjUyM0xsWnJ2ZGVaeWg3dnNWX1lzTkwyQW1xTlo3akJxZkFkV18yS1NmbVo2MV9oVXplUVlLaXNVZTVzcWlybS1PNXpxd1BMaldaaVNFSG5Dc2s?oc=5) — **Data Portuaria** · 12-30 06:40
+- [Ruthie Mae Bess Obituary (1948-2026) \| Dumas, AR](https://news.google.com/rss/articles/CBMid0FVX3lxTE1EWlVxaUgyX1JJTVd0QUVScmVCWXk5RDc1d2pZb18zY1pKQ1hCZ3BVbXN4aVpFZm5PQ2F0ZVNIOXkwcFFHdll0T2JLSk1OSXZMbTgwZGV5YzhxdWZOb1NuejlHU0Y1enM3QUJFWnNRU1hWZ1RvRl9n?oc=5) — **Echovita** · 12-30 04:00
 - [Italy Awards 12 GW of Battery Energy Storage Capacity](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazNXeTlVZHFQR2pLc0tiOUNTVW1qZnppZWUzMHlUSWVUbG5BY2ZSdnpQQ0NkaUNQZHFvOTRTNkJrclk1STJfSEJ0MUh3OEhfdUlib0lXVEdITWZDNzRhazZMdVFRVVJZSndFWlN1eEluWkVRWkxjR2pZcFVwNUlfOE5RaldxSnVB?oc=5) — **Mercomindia.com** · 12-30 03:35
 - [Data center, battery energy storage system regulations coming in Kalamazoo in 2027](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5bXQ3bldRWU84VUxxN3JmZ2FPTjR3M2VnMjRBalZFRlpRZVdiTWxuclp6YjYyQUl6VE5MUU91djlRREU5azhqUUZYMWc?oc=5) — **WKZO** · 12-30 02:09
 - [Zelestra and BKW sign financial tolling agreement for Thunder battery storage project in Germany](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVjhYbTN5SkE1WFBYclhuLVZueTlkZVFKYkJnZUd4TE1ING5SOHBVSmFtN2NGdlpvM01kMTNuU1RwV1JWQm04Rl9VSHNTVHd2OHFQVHdXZmI0T2F1dEJsXzN5ZGlBTEtGSVB5b1czVmo3NnliU3JrSDRIUmp2ejNsS29FaHNFV2YxaXRJT0RFY1dtZ1lxTExLb3M2aDN5b0RsZU1NODBPVlRhcWs1SkU4SDRQU2hwakdUU0w1XzR6RlNYWkhuU3Z3cEZOdlY5Ykh5TW80dXpQNEFmR1hFQm9TRnBJTFI?oc=5) — **Energy Global** · 12-30 00:15
 - [Chile sets operational limits for renewables and BESS and opens a technical debate with private companies](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVTZIbHFJemd2NExrWlZ5Uk8yQ2ZxYUt6MUgtWTB0MjV5V25FQnVESHRoODQtRGZBTjhoaldLTGh0V2NYUzJDS3lwN3R1bk01bU90cC00RTRBYjNWQXRTQ1JjUmlsemhRc3Y1Q1hJbUt1ejA5NURCdy1wQWxTVTdOdEYzeWdZQ29kYkNMNjdpVklXUFdyR1pSLW9Oc1BhbHhmT0JGUFlsUGFkTHVVNUZsSEt6V2ZnZXJPX05nWE54ZE9oc0FOYjVIcDZOTFpLbWJMazhzeXc4QnBDdVJELU5VUXRuT19UQXZBOFFSVFdyd2VZSk81dTlDc1Exc1dyR28?oc=5) — **Energía Estratégica** · 12-29 23:48
 - [How RelyEZ executed a 2 GWh BESS megaproject in three months and is targeting a 10 GWh RTB portfolio in Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHVEYndGOHBSbWZUSWpobW1iRC1aMUVMMEhhNWJuVG1sb3VERE51S0xQQUtYa2VfUlR4NFViWFdsT2lWM2ZRNDQ5eF9kQVRmYmk1S3h3QVhtc0tKaGVraDlvWkFSRVozRUhEQXQzRDBydXZTN3BlaGxxYjVraVlack1sX1I5UC1URDJyNWJCbFpXVEstLV9xQVE5WGZ5eDhueXlpRnJ1Z2J0R2lXUjFZaDFINUZucGltTzB2b1ZPSkxzQlZWUHhsbGhvbGxnUW5nQV9LOXcybm1kdjdfNUhFVGc3NU02MHhoM3c?oc=5) — **Energía Estratégica** · 12-29 23:25
-- [Emerald Energy Launches Its Storage Business](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlZRQlpTbmJrUGpFMUQyVF8zSTE2bkRwQTBUN2c3S3RvSTFmNGJqV2ZSMnEzR3lDd3ptRmFOUzFna2lIclB0azVSVXpSeXlBRnFMcDl1X2VIRnVRMXdTVmpWbE5UcVlxaWV0RnNaY1FfRlVCeXY3MVl6MFFnNm5mMDZkY3pOSnYyQndfNll0S3poSnA4UmlxYTQ5TUVIVkk?oc=5) — **TradingView** · 12-29 22:16
 
 ---
 
@@ -263,18 +273,17 @@ modified: 2026-12-30T11:06+09:00
   - 관련 보도 1건: [대한민국 정책브리핑](https://www.korea.kr/news/policyNewsView.do?newsId=148978954&call_from=naver_news)
 - [中 공급과잉 해소·韓 전력망 확대…태양광株 급등 \[이런국장 저런주식\]](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUWGYyVmx4MUpWV21xOFRRbk9HYW1tMFJXbk9kYUFkTndPYlQxaVQ2ZXZCQVJzanpuVnFYRHRfQ1NwaDgzMFZzbG00SlFNalZSN2fSAVNBVV95cUxQU2FMRm5neS1FSzhQSFZ3cTFaSnZZSDJxeGRiT1pFSldDbHpNUzI3ODhVNG1YaDVWZEpjX0FzV1ZkbEdPZnNrWFhoc1M1dkd1OFJTWQ?oc=5) — **서울경제** · 12-29 15:44
   - 관련 보도 1건: [서울경제](https://www.sedaily.com/article/20132183?ref=naver)
+- [빛나는 태양광株…국내 전력망 제약 완화에 설치 확대 기대](https://www.mt.co.kr/stock/2026/12/30/2026123011074328758) — **머니투데이** · 12-30 11:23
+  - 국내 태양광 전력망 확충 계획과 함께 중국의 태양광 산업 생산능력 조절 계획이 맞물리면서 호재로 작용한 모습이다. 증권가에서도 국내 전력망 제약이 완화하면서 태양광 설치가 확대할 것으로 전망하고 있…
+- [정부, 154kV 변전소 34곳 더 짓는다… 전선업계 '수주 랠리' 본격화하나](http://www.the-biz.co.kr/news/articleView.html?idxno=734359) — **the-biz.co.kr** · 12-30 11:08
+  - 정부가 재생에너지 보급 확대에 대응해 154kV(킬로볼트) 변전소 34곳을 전력망 구축 계획안에 신규... 30일 기후에너지환경부(기후부)에 따르면 기후부는 지난 29일 한국전력공사(한전)와 전력망…
+- [\[경제\] 中 구이저우 전력망, 산지 태양광 '녹색 전력' 수용 뒷받침...연간 발전량 5억㎾h](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWkVhMHNEZXlISzhJLV9fLV9MZzhBbkN0RXdsOWxpdVZmUHJ5QlFJcHdmMG9Tbk9DY0k5eDByRzVxd3dOVGN5LWZhc1NYTndwdFBNbE9hUjdBczBwOFk5QzJmdlg2RUFjUDJV?oc=5) — **서울뉴스통신** · 12-30 11:07
 - [\[ESGX 이슈 5\] 재생에너지 전력망 병목 해소…변전소 확충 추진](https://www.etoday.co.kr/news/view/2666826) — **이투데이** · 12-30 11:02
   - 발전설비의 전력망 접속 시기를 앞당기고 변전소 확충에 나선다. 유럽연합(EU)에서는 산림전용방지법이 본격 적용되면서 기업의 원재료 생산지 추적 의무가 강화된다. 재생에너지 6.8GW 전력망 조기 접…
 - [\[사설\]평균 6년 걸리는 변전소, 4년 만에 113곳 짓겠다는 정부](https://view.asiae.co.kr/article/2026123009441807634) — **아시아경제** · 12-30 11:00
   - 기후에너지환경부와 한국전력은 29일 전력망 주요 정책 점검회의를 열고 2030년까지 전국에 154킬로볼트... 정부가 전력망 확충에 적극 나선 것은 환영할 일이지만 문제는 실현 가능성이다. 올해 국…
 - [\[2027 태양광 시장전망\] 태양광 EPC, 착공의 관문 '계통접속'… 개발·수...](https://www.industrynews.co.kr/news/articleView.html?idxno=92502) — **인더스트리뉴스** · 12-30 10:06
   - 허가를 받아도 전력망에 연결할 시점이 불확실하면 기자재 발주와 착공 일정을 확정하기 어렵다. 접속이... 전력망이 혼잡할 때 발전 출력을 줄이는 조건으로 먼저 연결하는 유연접속 확대도 추진한다. 유…
-- [\[에너지 고속도로\] 철도길 따라 송전망을? 이미 증명된 '공동연계'의 과...](https://www.redaily.co.kr/news/articleView.html?idxno=18702) — **철도경제신문** · 12-30 10:04
-  - (공사기간 2022년 8월\~2027년 7월) 또한 154kV 서서울2\~봉담 송전선로(T/L) 지중화 공사는 화성시 매송면 원평리 일대 등 노선 경유 구간에서 경부고속철도(KTX) 철도보호지구를 통과…
-- [정부, 전력망 선제 확충·계통 배분체계 개편](http://www.ikld.kr/news/articleView.html?idxno=346551) — **국토일보** · 12-30 09:48
-  - 위해 전력망 병목 해소에 나선다. 기존 설비의 수용능력을 확대하고 발전사업자의 계통접속 지연과 배전망 보강비용 부담을 줄이는 데 정책 역량을 집중한다. ■ 전력망 수용능력 확대, 재생에너지 조기접속…
-- [\[송년뉴스⑤\] AI 데이터센터 구축, 전력망·냉각·입지가 공기 좌우](https://www.datanet.co.kr/news/articleView.html?idxno=301760) — **데이터넷** · 12-30 09:40
-  - 대형 시설이 특정 지역에 몰릴 경우 변전소나 송전선로 증설이 필요해지면서 전력망 확보가 공기 관리의... 인근 전력망 안정성을 함께 검토해 입지를 결정하는 추세다. 비수도권 구축 사례로는 SK그룹과…
 
 ---
 
@@ -291,8 +300,10 @@ modified: 2026-12-30T11:06+09:00
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 7건
+### 국내 · 8건
 
+- [고려아연, 호주산 그린수소 국내 도입 추진…온산제련소 에너지 전환 검토](https://thetracker.co.kr/View.aspx?No=4379613) — **더트래커** · 12-30 11:19
+  - kr 더트래커 \= 장진 기자고려아연이 호주에서 생산한 그린수소를 국내로 들여와 온산제련소의 에너지원으로... 이번 연구는 고려아연이 주관하고 기후에너지환경부가 지원하는 에너지국제공동연구사업의 일환이…
 - [태양광 전력 변환 손실 줄인다… 직류 건축물로 친환경 에너지 전환 추진](https://news.google.com/rss/articles/CBMia0FVX3lxTE00c3VTU3FvMHI1cGh3bFdUamlTNGUxdlQ4d3RqUXhCTUFnVEFLcXNHTkZBU25hS3hFQjZWVkdhOGZjSHVVZzhNMURKU1UxZExBZmJDUDdlbnhDZ2Q0NDQteDQ1NFl5ZjI5Q0R3?oc=5) — **충청시사신문** · 12-30 10:41
 - [에너지 대전환, 전력과 가스를 따로 볼 수 없는 이유](http://www.e-platform.net/news/articleView.html?idxno=108324) — **에너지플랫폼뉴스** · 12-30 10:22
   - 최근 가스업계 관계자들을 만나다 보면 정부의 에너지전환 정책에 대한 위기감과 함께 적지 않은 소외감을 느끼고 있다는 이야기를 듣게 된다. 재생에너지 확대와 난방 전기화 등 정부의 에너지 정책이 전력…
