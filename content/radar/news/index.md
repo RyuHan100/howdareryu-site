@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-30
-modified: 2026-12-30T11:45+09:00
+modified: 2026-12-30T12:45+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-30 11:45 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-30 12:45 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-30|12-30 클리핑]] — 기사 **155건** (국내 93 · 해외 62)
+> [!example] [[radar/news/2026/12-30|12-30 클리핑]] — 기사 **161건** (국내 98 · 해외 63)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -21,8 +21,10 @@ modified: 2026-12-30T11:45+09:00
 
 ## 탄소시장 / carbon market
 
-### 국내 · 7건
+### 국내 · 8건
 
+- [땡스카본, 캄보디아 메탄 배출 저감 국제감축사업 추진](https://www.todayenergy.kr/news/articleView.html?idxno=307712) — **투데이에너지** · 12-30 12:12 · 국제감축 / Article 6 · NDC
+  - 한편, 글로벌 탄소시장에서는 메탄 등 '슈퍼폴루턴트(Super-pollutants)' 감축의 시급성이 크게 부각되고 있다. 메탄은 20년 기준 이산화탄소(CO₂)보다 80배 이상 강력한 온난화 유발…
 - [땡스카본-코트라, 캄보디아 벼농사 메탄 감축 투자 협약 체결](https://www.businesskorea.co.kr/news/articleView.html?idxno=284926) — **Businesskorea** · 12-30 09:16 · 국제감축 / Article 6 · NDC
   - 글로벌 탄소시장에서 메탄은 이산화탄소보다 80배 이상 강력한 온난화 효과를 지닌 '슈퍼폴루턴트'로 분류되어 감축의 시급성이 강조되고 있다. 대기 중 체류 기간이 짧아 감축 즉시 온난화 속도를 늦출…
 - [\[해외브리핑\] 올해 극한기상 대부분 악화…인간 대응방식도 피해 키워](https://www.esgeconomy.com/news/articleView.html?idxno=17952) — **ESG경제** · 12-30 09:14
@@ -52,8 +54,10 @@ modified: 2026-12-30T11:45+09:00
 
 ## 국제감축 / Article 6
 
-### 국내 · 2건
+### 국내 · 3건
 
+- [국제감축사업 12개국 승인절차 한눈에…환경공단, 실무 가이드 발간](https://www.energydaily.co.kr/news/articleView.html?idxno=206696) — **에너지데일리** · 12-30 12:14 · NDC
+  - 국가마다 다른 국제감축사업의 담당기관과 승인절차를 정리한 실무 안내서가 나왔다. 해외에서 온실가스 감축사업을 준비하는 기업의 정보 탐색 부담을 줄이고, 사업 초기부터 제도적 요건과 추진 가능성을 검…
 - [한국환경공단, 국제감축사업 참여 안내 정보 제공](https://www.todayenergy.kr/news/articleView.html?idxno=307704) — **투데이에너지** · 12-30 11:24 · NDC
   - 기후에너지환경부 산하 한국환경공단은 국내 기업의 국제감축사업 참여를 돕기 위해 12개 협력대상국의 파리협정 제6조 이행 현황과 실무 절차를 담은 '파리협정 제6조 협력대상국 가이드'를 기후에너지환경…
 - [땡스카본, 코트라와 캄보디아 메탄 저감 국제사업 추진](http://www.ikld.kr/news/articleView.html?idxno=346582) — **국토일보** · 12-30 10:58
@@ -94,6 +98,12 @@ modified: 2026-12-30T11:45+09:00
 - [첨단산업 전력공급부터 태양광 보급까지…기후부 전담조직 신설](https://www.mt.co.kr/economy/2026/12/29/2026122910441510486) — **머니투데이** · 12-29 14:14
   - 국가 온실가스 감축목표의 이행 상황과 기후변화의 영향·위험을 분석하고, 온실가스 통계를 관리하는 업무를 맡는다. 김성환 기후부 장관은 "기후위기 대응과 에너지 대전환, 순환경제 사회로의 전환은 대한…
   - 관련 보도 1건: [매일일보](https://www.m-i.kr/news/articleView.html?idxno=2036454)
+- [기후부, 태양광 보급 전담조직 신설… 2030년 재생에너지 100GW 달성 지원](https://www.industrynews.co.kr/news/articleView.html?idxno=92534) — **인더스트리뉴스** · 12-30 12:12
+  - 인더스트리뉴스 정한교 기자 정부가 2030년 재생에너지 100GW 이상 보급 목표 달성을 위해 태양광 전담조직을... 국립기후과학원은 온실가스 감축 이행 분석과 기후변화 영향 및 위험에 대한 과학적…
+- [기후부, 순환경제실·태양광추진단·첨단산업전력공급과 등 신설](https://zdnet.co.kr/view/?no=20261230120851) — **지디넷코리아** · 12-30 12:09
+  - 기후과학원은 앞으로 국가 온실가스 감축목표 이행 분석과 정책 효과성 검토를 강화하고, 기후변화 영향과 위험에 대한 과학적 분석과 적응 역량을 높이는 역할을 한다. 또 국가 온실가스 통계 정확성과 신…
+- [‘기후위기·AI 시대’ 첫 전력 청사진 2월 확정…탄소중립 시간표 맞출...](https://news-s.kr/view.html?id=L261230114439d38f) — **news-s.kr** · 12-30 11:48 · AI 온실가스
+  - 2035년까지 ‘아시아·태평양 최대 AI 허브’ 구축을 목표로 18.4GW(기가와트) 규모의 데이터센터 증설도... 2030년대 온실가스 감축이지만, 대형 원전 1기를 짓는 총사업 기간은 167개월…
 - [괴산군, 온실가스 '순흡수지역'…충청권 기초지자체 중 2곳뿐](https://www.inews365.com/news/article.html?no=950028) — **충북일보** · 12-30 11:06
   - 군은 2030년까지 기준연도 배출량 대비 100.73% 감축을 목표로 설정했다. 산림 탄소흡수원 관리와 생활... 부문별 온실가스 감축 이행 상황을 점검해 탄소중립 정책을 추진하겠다"고 말했다. 괴…
 - [괴산군, 온실가스 배출보다 흡수가 많다…충청권 두 곳뿐](https://www.newspim.com/news/view/20261230000295) — **뉴스핌** · 12-30 09:42
@@ -110,12 +120,6 @@ modified: 2026-12-30T11:45+09:00
   - 과학원은 국가 온실가스 감축목표의 이행 수준과 정책 효과를 분석하고 기후변화로 인한 위험을 연구한다. 온실가스 통계의 신뢰성을 높이는 업무도 담당한다. 재생에너지 분야에서는 태양광보급추진단을 신설해…
 - [기후부 1실·2국·4과 신설…전력·용수·순환경제 역량 결집](http://www.newstomato.com/ReadNews.aspx?no=1325648&inflow=N) — **뉴스토마토** · 12-29 16:32
   - 이 외에도 국가 온실가스 감축목표 이행과 정책 효과를 분석하는 국립기후과학원이 출범을 예정하고 있습니다. 김성환 기후부 장관은 “기후위기 대응과 에너지 대전환, 순환 경제 사회로의 전환은 대한민국의…
-- [기후부 조직 개편, 메가프로젝트부터 기후정책까지 대응 강화](https://www.todayenergy.kr/news/articleView.html?idxno=307657) — **투데이에너지** · 12-29 16:16
-  - 앞으로 국립기후과학원은 과학적 분석과 정책 현장을 잇는 기후정책 연구 총괄기관으로서 국가 온실가스 감축목표의 이행 분석과 정책 효과성 검토를 강화하고, 기후변화 영향과 위험에 대한 과학적 분석과 적…
-- [기후부, 조직 개편...과학적 기후정책 수립 등 '다중 포석'](https://daily.hankooki.com/news/articleView.html?idxno=1439816) — **데일리한국** · 12-29 16:12
-  - 신설되는 첨단산업전력공급과는 반도체 산업에 걸맞은 전력을 2035년 국가 온실가스 감축목표(NDC)에 위배되지 않게 공급하는 방안을 모색할 것으로 보인다. 이 외에도 전력과 용수 분야에 9명씩 총…
-- [기후부, 1실 2국 4과 신설·56명 증원…순환경제정책실 출범](https://www.kukinews.com/article/view/kuk202612290144?mtm_campaign=naver) — **쿠키뉴스** · 12-29 15:50
-  - 국립기후과학원은 국가 온실가스 감축목표(NDC) 이행 분석과 정책 효과 검토, 기후변화 영향 및 위험 분석, 국가 온실가스 통계 관리 등을 맡는다. 이번 조직개편에 따른 증원 인력 56명 중 14명…
 
 ### 해외 · 4건
 
@@ -128,20 +132,22 @@ modified: 2026-12-30T11:45+09:00
 
 ## CBAM
 
-### 국내 · 5건
+### 국내 · 6건
 
-- [환경공단, CBAM 모니터링 계획 영문 양식 제공…수출기업 작성 부담 완화](https://www.energydaily.co.kr/news/articleView.html?idxno=206692) — **에너지데일리** · 12-30 11:44
-  - 유럽연합(EU) 탄소국경조정제도(CBAM)에 대응하는 국내 기업을 위한 모니터링 계획 영문 양식이 마련됐다.... 한국환경공단은 CBAM 모니터링 계획 영문 양식을 국내 최초로 개발해 작성 예시와…
 - [한국환경공단, EU 탄소국경조정제도 대응 영문 양식 국내 첫 개발](http://www.queen.co.kr/news/articleView.html?idxno=468746) — **Queen 이코노미퀸** · 12-30 11:10
   - 한국환경공단이 유럽연합(EU) 탄소국경조정제도(CBAM)에 대응해야 하는 국내 기업들의 행정 부담을 덜기 위해 필수 제출 서류인 모니터링 계획(Monitoring Plan)의 영문 표준 양식을 국내…
+  - 관련 보도 1건: [디스커버리뉴스(DISCOVERYNEWS)](https://www.discoverynews.kr/news/articleView.html?idxno=1111236)
+- [환경공단, CBAM 모니터링 계획 영문 양식 제공…수출기업 작성 부담 완화](https://www.energydaily.co.kr/news/articleView.html?idxno=206692) — **에너지데일리** · 12-30 11:44
+  - 유럽연합(EU) 탄소국경조정제도(CBAM)에 대응하는 국내 기업을 위한 모니터링 계획 영문 양식이 마련됐다.... 한국환경공단은 CBAM 모니터링 계획 영문 양식을 국내 최초로 개발해 작성 예시와…
 - [한국환경공단, 유럽 CBAM 모니터링 계획 영문 양식 개발](https://www.todayenergy.kr/news/articleView.html?idxno=307699) — **투데이에너지** · 12-30 10:48
   - 유럽연합(EU) 탄소국경조정제도(CBAM)에 대한 국내 기업의 대응 역량 강화가 산업계 주요 이슈로 부각된... 기후에너지환경부 산하 한국환경공단은 CBAM의 필수 작성 서류인 모니터링 계획(Mon…
 - [2026년 유럽연합 탄소국경조정제도 확정기간 맞춤형 가이드 제공](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2hXRTVkSndKNURHa1pla2Z5SXdrVmthZ0tXQ1RSODZQVkh1RXJvdXgwTkxLX0xIS0FaY2hzcUNnSkJXSTZSRzZDQzVhZTVnMDR5WWR2dFh0aEVfWkNWU2xMTlpSeEViR0F0dy1NV3pzN0FWa1A3MkRnX19ZZWR5VUJnU1dfbUdFRGFF?oc=5) — **서울Pn** · 12-29 18:01
 - [EU·영국 CBAM·국내 배출권 부담...韓 철강, 저탄소 전환 속도](https://www.asiaa.co.kr/news/articleView.html?idxno=277996) — **아시아에이** · 12-29 14:52
   - 새해 첫 날인 1월 1일부터 영국 탄소국경조정제도(CBAM)가 시행되고 2월에는 유럽연합(EU) CBAM 인증서 판매가 시작되는 데다 국내 온실가스 배출권 구매 비용도 상승할 전망이다. 29일 업계…
 
-### 해외 · 7건
+### 해외 · 8건
 
+- [UK CBAM Starts 1 January 2027: Rates, the £50,000 Test and Key Dates](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fWXgxaEVkOXd4QUd4Z0R0N2s1ckpOU0tkTENZWWhKZjFwYmRqY0dKaVpMWU9nMGJLR2xmOHZRWllCdnJZM0Qxd0Flc1RBN2JtUGtwd285aVJ3TlVPQjB6X0s5X29MYkRieWR2VUJBaTNtd3l5a0ExRQ?oc=5) — **Legal Desire** · 12-30 12:31
 - [The EU updates CBAM default emission values for Egyptian-origin steel products](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1hFZXJsSUYyZHBZZjRwRW1sWnlTWGNwRHFhOENGRGI3VHRzbEw1SUsxbHFHVHZKT3lMRy11cEQtYXJNVEFTaC1EVEp6QWFyMUM5dzdXdzRiM3R3eTJUdXhKNHF6dTh0ZHU5UGZNS2VKWW5SSzhQel9wSEJPem5fR2lpeGMycEx0c1h1NXdSRTNKTjl1LVRWZTNUSFdCV3ZId3Bn?oc=5) — **EUROMETAL** · 12-30 08:27
 - [EU sets substantially lower CBAM default values for Egyptian steel from 2027](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUC0zODA2ZXJMa1BzRTFkOHhjOEFZVUZySXlMc3o2ZjVicDFYMmRYdnhncjltRXgzWlYtOUdEcHUzOHp2ck1ZLVlBSjBkR0xBWHZwWmgtYlVMcHRvRVM0bmtWM0U1dDRsLWpQVHZKWlZCS0ZLZ2RuTjM4LWZOMW05eC1PdXNlOG9wT3A5VUZHMkNHX3doVnpfVldjdmZwVFJ1U1B4Q3lEaXFPaTZDaHptVQ?oc=5) — **megaproject.com** · 12-30 05:21
 - [Ukraine continues dialogue with the EU to secure an exemption from CBAM – Oleksandr Kravchenko](https://news.google.com/rss/articles/CBMixgFBVV95cUxNLTY0bFk4Z3pvcldNTmVJcVBLYTQ2bnNNeFhZd3JIWENFNDhmcUgwOGRDbTlIS2JKSFg2NVNZMmRHN2tQckcwdEhjVXRURDk2UkpRMVA5cFhOM2pTUlc5dDFOVlNERjgyb3BWU3pJZUJPUlVKNDlnSTlGRGxfUGd3OUZVTEphVFdVTmZJM253REt6NHlmdlA5c2hSMG1kSmFmTnBGRHYxZHZISEkyQ2l5RmpaR0EtWkJxTUdUMm9QdUhkQTdROHc?oc=5) — **ЭкоПолитика** · 12-30 05:04
@@ -257,10 +263,12 @@ modified: 2026-12-30T11:45+09:00
 
 ## 전력망
 
-### 국내 · 19건
+### 국내 · 20건
 
 - [\[포토\] 전력망 혁신대책 후속조치 점검 회의 주재하는 이호현 차관](https://news.google.com/rss/articles/CBMibEFVX3lxTE02VGRuaEw3V2Z0bG9xS0prZXUyTktVVHYxLUtYWEhzNVE1SFByTHBOWTNMMWRENEpMZmpaNUF4YnBxLWs2QXN5UWNBeEpTS3h4TzB5dl81NHI4ek5Cb3hTM2dMbUcyb3lhb2V6ZQ?oc=5) — **파이낸스투데이** · 12-29 13:58
   - 관련 보도 2건: [환경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIV2NuQVRXQjN6bXdSNVp6bTZxUTNCTVh1Wm00TE85SjNHaHFVdlFCdkVudzFtYlhEYzFhUWY2YXRuTy1Wb3haeTd2enNTbXNVd181SHllSFlrd2tKNnR1WXcxQi1DM3JQ?oc=5), [워터저널](https://news.google.com/rss/articles/CBMickFVX3lxTE5jN3pQM2FJcTAwV09SSl9Ta05FYUhyc0VOWVFBYnh2cENEbktlV1hocXpYY3lrdE1TZ2VxNXNOc2lxZDhsVEV5eEc2dGxfN3NxM1prRGk1Y3R5dHhoNVFGa25aTndSZFJFSWNFdlF4eWU2UdIBdkFVX3lxTE0tYzZrSU02MGo0QlkyczVib1gwQmFqMjBPTFJrNjRlanBvdFQ0TnpLWHQ3ZS03RlBlSV9WYk9nNXBYbmNCVnZocUM5Zjh4b0tBR091VUljZFQyU0EtZGx3VUpqME1Yc3p6b1dKZnJGT2lrSFlRTWc?oc=5)
+- [\[경제\] 中 구이저우 전력망, 산지 태양광 '녹색 전력' 수용 뒷받침...연간 발전량 5억㎾h](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWkVhMHNEZXlISzhJLV9fLV9MZzhBbkN0RXdsOWxpdVZmUHJ5QlFJcHdmMG9Tbk9DY0k5eDByRzVxd3dOVGN5LWZhc1NYTndwdFBNbE9hUjdBczBwOFk5QzJmdlg2RUFjUDJV?oc=5) — **서울뉴스통신** · 12-30 11:07
+  - 관련 보도 1건: [동방일보](https://news.google.com/rss/articles/CBMic0FVX3lxTE9BdDJqNWpjRXp3OFhLM1JUcTd3OVM2d0VnNS1ENDRqRUVPRnl0RFhMZFhxQ2VkcnZWYU9tR3ZaVnd5VW1Ob3NsZEhYck41LWUtWVo4TWZpMHRjaE9yQWVNdEx5bUJ4cTFFV0pGTVJvSXhaY3c?oc=5)
 - [2030년까지 변전소 113곳 추가…재생에너지 ‘전력망 병목’ 푼다](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYdHVkQkZqNld5ODVlZHFIaFJac2hscFRmSm9paU1HV0dlMTlFUUhCR1hvcnpJZDhUWDFyV3VlNkJFeU9scVdmNTU4UVRsNWZBNjQ1SjJfYmN1ZDJPNUF1UW1TVG1VQdIBakFVX3lxTE4zRUlNS1k3djJRVWF5X1BoVExFZUM4bWluNDRvNFRhQ0k3MV9yazRzSnptNVJXWkJSdWpOc21PY3ktS2pRYVBXRTBrR21zLTFpNHpDWEtEc3ZWSHFUeld2YTMtY2NSWnpPTmc?oc=5) — **파인드비** · 12-29 15:19
   - 관련 보도 1건: [https://www.thedailyeconomy.kr/](https://news.google.com/rss/articles/CBMicEFVX3lxTE81V2VtSnFibXZMX25lblJUaWpZdWVuTkktYWJNVU1DYjRuV3phWWJhS2FyTmV3RXU0VEtZNUlUaVUzZ0pMZFRFNC1fdVlEZE1XakN3Q2NSamVPUDVtLW5HeTdfeFpRaEdhMkhzMkRIWWs?oc=5)
 - [2030년까지 짓는 변전소 20→113곳…재생에너지 12GW 추가 수용\[Pick코노...](https://www.sedaily.com/article/20132388?ref=naver) — **서울경제** · 12-30 06:20
@@ -273,17 +281,15 @@ modified: 2026-12-30T11:45+09:00
   - 관련 보도 1건: [대한민국 정책브리핑](https://www.korea.kr/news/policyNewsView.do?newsId=148978954&call_from=naver_news)
 - [中 공급과잉 해소·韓 전력망 확대…태양광株 급등 \[이런국장 저런주식\]](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUWGYyVmx4MUpWV21xOFRRbk9HYW1tMFJXbk9kYUFkTndPYlQxaVQ2ZXZCQVJzanpuVnFYRHRfQ1NwaDgzMFZzbG00SlFNalZSN2fSAVNBVV95cUxQU2FMRm5neS1FSzhQSFZ3cTFaSnZZSDJxeGRiT1pFSldDbHpNUzI3ODhVNG1YaDVWZEpjX0FzV1ZkbEdPZnNrWFhoc1M1dkd1OFJTWQ?oc=5) — **서울경제** · 12-29 15:44
   - 관련 보도 1건: [서울경제](https://www.sedaily.com/article/20132183?ref=naver)
+- [\[국제동향\] 피지컬AI 투자 확대…로봇 생산·전력망 전환 가속](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YU1VKd0dORzZCZ1NYSGozS3hDUUhuU210STVSUVp6ZTRQWEFpb0puVWhnSVpOdm41bUc5dDdVU3R5YnI4ZkhLLVhsbHJvbnFqTjB3?oc=5) — **산업종합저널** · 12-30 11:59
 - [빛나는 태양광株…국내 전력망 제약 완화에 설치 확대 기대](https://www.mt.co.kr/stock/2026/12/30/2026123011074328758) — **머니투데이** · 12-30 11:23
   - 국내 태양광 전력망 확충 계획과 함께 중국의 태양광 산업 생산능력 조절 계획이 맞물리면서 호재로 작용한 모습이다. 증권가에서도 국내 전력망 제약이 완화하면서 태양광 설치가 확대할 것으로 전망하고 있…
 - [정부, 154kV 변전소 34곳 더 짓는다… 전선업계 '수주 랠리' 본격화하나](http://www.the-biz.co.kr/news/articleView.html?idxno=734359) — **the-biz.co.kr** · 12-30 11:08
   - 정부가 재생에너지 보급 확대에 대응해 154kV(킬로볼트) 변전소 34곳을 전력망 구축 계획안에 신규... 30일 기후에너지환경부(기후부)에 따르면 기후부는 지난 29일 한국전력공사(한전)와 전력망…
-- [\[경제\] 中 구이저우 전력망, 산지 태양광 '녹색 전력' 수용 뒷받침...연간 발전량 5억㎾h](https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWkVhMHNEZXlISzhJLV9fLV9MZzhBbkN0RXdsOWxpdVZmUHJ5QlFJcHdmMG9Tbk9DY0k5eDByRzVxd3dOVGN5LWZhc1NYTndwdFBNbE9hUjdBczBwOFk5QzJmdlg2RUFjUDJV?oc=5) — **서울뉴스통신** · 12-30 11:07
 - [\[ESGX 이슈 5\] 재생에너지 전력망 병목 해소…변전소 확충 추진](https://www.etoday.co.kr/news/view/2666826) — **이투데이** · 12-30 11:02
   - 발전설비의 전력망 접속 시기를 앞당기고 변전소 확충에 나선다. 유럽연합(EU)에서는 산림전용방지법이 본격 적용되면서 기업의 원재료 생산지 추적 의무가 강화된다. 재생에너지 6.8GW 전력망 조기 접…
 - [\[사설\]평균 6년 걸리는 변전소, 4년 만에 113곳 짓겠다는 정부](https://view.asiae.co.kr/article/2026123009441807634) — **아시아경제** · 12-30 11:00
   - 기후에너지환경부와 한국전력은 29일 전력망 주요 정책 점검회의를 열고 2030년까지 전국에 154킬로볼트... 정부가 전력망 확충에 적극 나선 것은 환영할 일이지만 문제는 실현 가능성이다. 올해 국…
-- [\[2027 태양광 시장전망\] 태양광 EPC, 착공의 관문 '계통접속'… 개발·수...](https://www.industrynews.co.kr/news/articleView.html?idxno=92502) — **인더스트리뉴스** · 12-30 10:06
-  - 허가를 받아도 전력망에 연결할 시점이 불확실하면 기자재 발주와 착공 일정을 확정하기 어렵다. 접속이... 전력망이 혼잡할 때 발전 출력을 줄이는 조건으로 먼저 연결하는 유연접속 확대도 추진한다. 유…
 
 ---
 
@@ -300,8 +306,9 @@ modified: 2026-12-30T11:45+09:00
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 8건
+### 국내 · 9건
 
+- [잠비아 구리광산, 농민 땅 위에 놓인 에너지 전환](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1pOFQ4LWs5MHRjVHo2cUsybHZQczlzdUo1Z2JkbTlMd05KdkRELWFhbVRDLVFHWlhYUDBqNmszOENZZEk?oc=5) — **한국공공정책신문** · 12-30 12:15
 - [고려아연, 호주산 그린수소 국내 도입 추진…온산제련소 에너지 전환 검토](https://thetracker.co.kr/View.aspx?No=4379613) — **더트래커** · 12-30 11:19
   - kr 더트래커 \= 장진 기자고려아연이 호주에서 생산한 그린수소를 국내로 들여와 온산제련소의 에너지원으로... 이번 연구는 고려아연이 주관하고 기후에너지환경부가 지원하는 에너지국제공동연구사업의 일환이…
 - [태양광 전력 변환 손실 줄인다… 직류 건축물로 친환경 에너지 전환 추진](https://news.google.com/rss/articles/CBMia0FVX3lxTE00c3VTU3FvMHI1cGh3bFdUamlTNGUxdlQ4d3RqUXhCTUFnVEFLcXNHTkZBU25hS3hFQjZWVkdhOGZjSHVVZzhNMURKU1UxZExBZmJDUDdlbnhDZ2Q0NDQteDQ1NFl5ZjI5Q0R3?oc=5) — **충청시사신문** · 12-30 10:41
