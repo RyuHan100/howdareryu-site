@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-31
-modified: 2026-12-31T10:08+09:00
+modified: 2026-12-31T10:36+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-31 10:08 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-31 10:36 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-31|12-31 클리핑]] — 기사 **176건** (국내 127 · 해외 49)
+> [!example] [[radar/news/2026/12-31|12-31 클리핑]] — 기사 **180건** (국내 130 · 해외 50)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -124,11 +124,12 @@ modified: 2026-12-31T10:08+09:00
 
 ## CBAM
 
-### 국내 · 7건
+### 국내 · 9건
 
 - [환경공단, EU CBAM ‘모니터링 계획’ 영문 양식 첫 개발](https://www.dailian.co.kr/news/view/1733878/?sc=Naver) — **데일리안** · 12-30 14:56
   - CBAM)의 필수 서류인 ‘모니터링 계획’ 영문 양식을 국내 최초로 개발해 작성 예시와 함께 배포한다. 그동안 EU가 표준 서식을 제공하지 않아 기업이 겪어온 실무 부담을 줄이려는 조치다. 올해 1…
   - 관련 보도 1건: [전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTFB5MWZWd3RUaUh1Q21IQ04xeS1fcXB0T3dINDVwcHhnQXpFN0M3Wk5iaS05czVaWjZBM21CcEthYXltT1R5UEdqRHJzRWNpRXR6N1B1Z1BTeVlpRTRKRDFTeDNNeGo5LXpZVHY3dtIBcEFVX3lxTE9xS09qOFdpY0lnYm5qd19yMXFSU1NGREpJMHJXWXM5OUg1N2dtVnIyR1p0MUJHOV9uem9KeUV6WTJxdHN6U0d1ZVBmMWRMcXdrZkwtOU5xM08tSnZyN3E0MmlIMFNEaWY4dXJENDZLU24?oc=5)
+- [KG 모빌리티, 후시파트너스와 MOU 체결… EU 탄소국경조정제도 대응 강화](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVS1EZnR5NmpKN2R0VFVxdk1sSUZiV1Y0MlVVWXBHSTliWTdqWUVGbXlFYzU1SmlsLU1lTHgxRWpiTG56WWdxalJlQUNWQXR0ZkZOWFdObFg4MTNZeXRZNEhMZXlJelVHa0ROdjJkSzdIR3V1cHEzMFdWQV9lYVJHV2JEUnhMbkRnWV9JODg0ejUtWWpKcUFaNWhTS2dOQjdFT0hwbg?oc=5) — **다나와 자동차** · 12-31 01:31
 - [\[2027 환경지도\] 유럽 이어 영국도 탄소국경세… 1월부터 5개 품목 부과](https://news.google.com/rss/articles/CBMiZkFVX3lxTE93UFFzdW5SZG5YeWFtaU9CbF94Z3d4NEliaFY0bk0yRHljb1pMLXNPV0VRUlBVSlJHZFdEWjlkdXh0SmhEUnFYbHRjT3pncHd5VHJNTFprbk9Bd2lvRFJjV1NFWDNDUdIBakFVX3lxTE1oWnZBU1E4dTBtRzJtMEtRN25MWnMtcEZQNWdUVTZkb1poVE5fcGNjNm1hN2FUZWlpSXUyZnpxQUpBb1N3SHJndDZVSXpOTnNhakNZVS05TkVoSzJFelIyTEFEUEJaYkVsX1E?oc=5) — **파인드비** · 12-30 18:45
 - [EU, CBAM 한국 전력 배출계수 3.8% 하향…국내 수출기업 영향은 제한적](https://www.impacton.net/news/articleView.html?idxno=31290) — **임팩트온** · 12-30 17:38
   - 유럽연합(EU)이 탄소국경조정제도(CBAM)에 적용하는 한국의 전력 배출계수를 3.8% 낮췄다. 다만 국내... 지난 29일(현지시각) EU 관보에 게재된 CBAM 기본값 개정 시행규정(EU 202…
@@ -136,9 +137,11 @@ modified: 2026-12-31T10:08+09:00
   - ⓒ한국환경공단 제공 한국환경공단은 유럽연합(EU) 탄소국경조정제도의 필수 서류인 모니터링 계획의 영문 양식을 개발해 작성 예시와 함께 기업들에 보급한다고 30일 밝혔다. 올해 1월부터 시작된 탄소국…
 - [\[2027 환경지도\] EU CBAM 인증서 2월 판매 개시, 9월 첫 확정 신고](https://news.google.com/rss/articles/CBMiZkFVX3lxTE95YVRaeUxaMk5VZEhCbV9jRGpQZzhGX2VLU0NITDRSZklVd0pZcDBueXItRENPVHFzdGlSMTVjc3RQSHhCNHZHWUpTMlFZa3A3eTBfWE45Slp0Z0pNRVQ1MWNuNWJ3Z9IBakFVX3lxTE1SWmsyLXZzOVM4SXJjRGdneXA4elIyTFFxcUZqMlZPaDFzQjI0RjlGbXhNNjBLMXUwVUpCRjZOY3hLeE1kV01lcHRiLVZVbU1qcjNWclUzZDBVRHJRaHJwRjE3VFFRaHVkTkE?oc=5) — **파인드비** · 12-30 17:22
 - [한국환경공단, 기업 부담 줄일 CBAM 영문 서식 국내 첫 개발](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGw1eU4tNVg4U0xodUVfbDhJTXR2cHpMVGF2RFhIMU9pOHdiaDZack96R2VDckFNUW5ZOVhnd1BCSGZLMm1JeEJHLTR1ZkZ6VGVtVHlSUzRud2Qwd0FOTE81M1JfR1ZOYzl6WVh2amQxRkxaOHQxSjlIZXdvVW0zZ1ZfeDZud0pDb044b0xTbGNrMTBCVjF3?oc=5) — **Traders Union** · 12-30 17:12
+- [비야디 "탄소발자국 산정 못하면 입찰 논할 수 없다"...EU·CBAM 규제 준수 부담 커져-Xinhua](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ldUNXQmhBZktJYWJSOFB6dllCcjNUY2RIZGMwYkU2XzRXYm9NZWNpXzREeUQtSUYtWklWV05La1h4SmZucUxlQlVmYVlUbzA2Qk1Qd1FfTGZwdlJjTUpCbnE5dGpscjVFbEtpSW1LLXRqdmp1cW1VNmJuZzc?oc=5) — **新华网** · 12-30 10:07
 
-### 해외 · 6건
+### 해외 · 7건
 
+- [UK CBAM from 1 January 2027: HMRC guidance explained](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnU3ZC1WdXV2RnVuUVNLZmxBSnY1TV81bFpGakxJcGhHeTlxZWRjT2F5N19KUElHellfVVF2dVFwMFNmRnVvd3FyLVUtWmE3N1l0dHF0dVduZTVHNWZQSzRjVFBGdGdjX0ZBWGpfUmVHS3p0dXBjMlYtdkU1NXgzXw?oc=5) — **Trans.INFO** · 12-31 01:26
 - [The EU increases Türkiye’s CBAM electricity emission factor by 7.4%](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMkVUNVQ3cFMzYXVFMTJCcWEwSExkc1ZwSXFoMUQyUHJ6alc4ZmxESlQyTzlJeDBPOE0ydG4xMU50dHNRZ1dMa2lmcWtHTUhUaHdaR3RSMlNrUS1rT0NQeGg5azUwNlBDcE9iMEoydEI2Nm5lUlZTc01mRnVTcWxLanNWNmR2UjJuc1RFNWpaaHRFSElfYk9PNzlKLUxoRklFMXJF?oc=5) — **SteelRadar** · 12-31 01:23
 - [Wheels India (NSE:WHEELS): Why Did Its Board Approve a EUR 1 Million CBAM Guarantee?](https://news.google.com/rss/articles/CBMixgFBVV95cUxON3lZUjl3bm5TUEwzYlV0TkpDY3Z4MHNQQXVRby1jQ0NCYUdxVWRobUt3SE5jdE1tZDZnYktBLWYzQlVqR2FVSDRXVFJhVlk5bnQ3TUVBWmdOTzFlenYzX3BwMl9vX1ZvM1ZlRVA4Qzdsd2hKdEhKUk1zSFZmY09peHNIbk9iWXlrNFJ4MzhTcHRXMldVVlprUTQyUVpRQTZic25LRFhhVjluSTZPY0I4ckE2M2pCcHRQaDBKdFR6YnpiczRKLWc?oc=5) — **Kalkine India** · 12-30 21:50
 - [EU cuts CBAM Egyptian steel values, updates power factors for aluminium](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRk0tMXlYR25UOFg4eHZPZnJ3Nmpyc281LXdxMnQ5QWVTdkFGYVBMNW9iQ2hadk51aVlDWHh1SFhZbHlxMnJnN2Z0azY2djhXWktMUzVVQkpWdmFmUUR0WDJzd01uRmVQeE5OdU44UU5JclV5MTlDUlkxR3FXV1diQ1BvZEVSVzlOcVQtaW9RS3F0WjVFb3RNbnBDOUJvYTY3QWtQZGttdVh0Z3M?oc=5) — **AL Circle** · 12-30 21:19
@@ -185,17 +188,17 @@ modified: 2026-12-31T10:08+09:00
 
 ## ESS
 
-### 국내 · 30건
+### 국내 · 31건
 
 - [삼성SDI 최주선, 스텔란티스 합작법인 지분 전량 인수…북미 ESS 승부수](https://www.shinailbo.co.kr/news/articleView.html?idxno=5101196) — **신아일보** · 12-30 16:50
   - 기존 삼원계(NCA·니켈코발트알루미늄) 배터리에 이어 최근 ESS용 LFP(리튬인산철) 배터리 양산도 본격화했다. 삼성SDI와 스텔란티스는 합작관계 종료 이후에도 전기차용 배터리 공급과 정기적인 기…
   - 관련 보도 6건: [아시아타임즈](https://www.asiatime.co.kr/article/20261230500477), [아시아경제](https://view.asiae.co.kr/article/2026123017094618008), [중앙이코노미뉴스](https://www.joongangenews.com/news/articleView.html?idxno=574366), [IT조선](https://it.chosun.com/news/articleView.html?idxno=3000000004503), [DealSite경제TV](https://news.dealsitetv.com/articles/180752), [S저널](https://www.s-journal.co.kr/news/articleView.html?idxno=46940)
+- [\[비즈+\]BS한양, 고흥 96MW BESS 상업운전…ESS 사업 첫 결실](https://www.businessplus.kr/news/articleView.html?idxno=122379) — **비즈니스플러스** · 12-31 09:14
+  - 생산된 전력의 저장과 공급은 154kV 고흥변전소를 통해 전력계통과 연계된다. ESS 중앙계약시장은 재생에너지 확대에 따른 전력 수급 불균형과 계통 안정성 저하에 대응하기 위해 도입됐다. 전력거래소…
+  - 관련 보도 4건: [이코리아](https://www.ekoreanews.co.kr/news/articleView.html?idxno=89927), [ER 이코노믹리뷰](https://www.econovill.com/news/articleView.html?idxno=763017), [아시아경제](https://view.asiae.co.kr/article/2026123109535211484), [전국매일신문](https://www.jeonmae.co.kr/news/articleView.html?idxno=1327857)
 - [BS한양, 96㎿급 고흥 BESS 상업운전…15년 운영권 확보](https://www.news1.kr/realestate/general/6403974) — **뉴스1** · 12-31 09:01
   - 저장했다가 전력 수요가 높은 시간대에 공급하는 설비다. 태양광 등 재생에너지의 발전량 변동에 따른 전력 수급 불균형을 완화하는 역할을 한다. BS한양은 한국남부발전과 컨소시엄을 구성해 지난해 7월…
   - 관련 보도 3건: [연합뉴스](https://www.yna.co.kr/view/AKR20261231039100003?input=1195m), [뉴스포스트](https://www.newspost.kr/news/articleView.html?idxno=228980), [한국금융신문](https://www.fntimes.com/html/view.php?ud=202612310938477381b372994c95_18)
-- [\[비즈+\]BS한양, 고흥 96MW BESS 상업운전…ESS 사업 첫 결실](https://www.businessplus.kr/news/articleView.html?idxno=122379) — **비즈니스플러스** · 12-31 09:14
-  - 생산된 전력의 저장과 공급은 154kV 고흥변전소를 통해 전력계통과 연계된다. ESS 중앙계약시장은 재생에너지 확대에 따른 전력 수급 불균형과 계통 안정성 저하에 대응하기 위해 도입됐다. 전력거래소…
-  - 관련 보도 3건: [이코리아](https://www.ekoreanews.co.kr/news/articleView.html?idxno=89927), [ER 이코노믹리뷰](https://www.econovill.com/news/articleView.html?idxno=763017), [아시아경제](https://view.asiae.co.kr/article/2026123109535211484)
 - [삼성SDI, 스텔란티스와 美 배터리 합작법인 단독 운영…ESS 공략 가속](https://www.businessplus.kr/news/articleView.html?idxno=122355) — **비즈니스플러스** · 12-30 17:06
   - 미국 인디애나주에 위치한 '스타플러스에너지(SPE)'./사진\=삼성SDI 삼성SDI가 스텔란티스와 설립한 미국 배터리 합작법인을 단독 운영체제로 전환하고 북미 에너지저장장치(ESS) 시장 공략에 속도…
   - 관련 보도 2건: [더트래커](https://thetracker.co.kr/View.aspx?No=4380500), [더퍼블릭](https://www.thepublic.kr/news/articleView.html?idxno=333916)
@@ -210,12 +213,13 @@ modified: 2026-12-31T10:08+09:00
 - [삼성SDI, 북미 두 번째 단독 생산거점 마련…ESS 시장 공략](https://news.tf.co.kr/read/economy/2407306.htm) — **더팩트** · 12-30 17:04
   - 스텔란티스 합작법인 지분 인수 삼성SDI가 미국 두 번째 단독 생산거점을 마련하고 에너지저장장치(ESS) 시장 공략 속도를 낸다. 삼성SDI는 미국 완성차 업체 스텔란티스가 보유한 배터리 합작법인.…
   - 관련 보도 1건: [노컷뉴스](https://www.nocutnews.co.kr/news/6629279?utm_source=naver&utm_medium=article&utm_campaign=20261230171229)
+- ["태양광만으론 부족"···BS한양, ESS 앞세워 에너지 사업 확장](https://www.smartbizn.com/news/articleView.html?idxno=164014) — **스마트비즈** · 12-31 10:30
+  - 태양광과 풍력 등 재생에너지는 기상 여건에 따라 발전량이 달라지는 만큼 전력 생산과 소비 사이의 불균형을 조정할 수 있는 에너지저장장치(ESS)의 역할도 커지는 추세다. 이러한 가운데 BS한양이 전…
 - [전기차→ESS…美 배터리 시장 대전환](https://www.digitaltoday.co.kr/news/articleView.html?idxno=726728) — **디지털투데이** · 12-31 10:08
   - \[사진: 셔터스톡\] 미국 배터리 산업이 전기차 중심에서 에너지저장장치(ESS)로 사업 영역을 확대하고 있다. 전기차 수요 둔화로 생산 계획을 조정하는 가운데 상대적으로 가격이 저렴한 리튬인산철(LF…
 - [남부발전, 별을 향한 도전의 땅 고흥 나로에서 육지 BESS 시대 이끈다](https://www.energydaily.co.kr/news/articleView.html?idxno=206728) — **에너지데일리** · 12-31 10:08
   - 재생에너지 잉여전력을 저장해 전력 수요가 높은 시간대에 공급하는 대규모 ESS 인프라가 본격 가동되면서 호남권의 반복적인 재생에너지 출력제어 문제를 완화하고 국내 전력망의 안정성을 높이는 계기가 될…
 - [고흥에 96MW 대용량 ESS 가동…전력계통 안정화 기대](https://news.google.com/rss/articles/CBMiS0FVX3lxTE82cTZiZEZBaGtVTGVNcm5ydHV0THVsMnNQVjcxRTlob3VqcmY1ejRKbjR6aWotU20ta0FMU3AtNEU2aUtHaEhMT1BOMA?oc=5) — **재경일보** · 12-31 09:57
-- [론지·OX2, 스웨덴 코르스베리가 태양광·ESS 복합단지 맞손…88MWp 모듈과 240MWh 배터리 결합](https://news.google.com/rss/articles/CBMiaEFVX3lxTE03ZHhrbGJ0NHhIcV9vRTdYdldpRGxnQXY3LWI0MFYwcVhIS3VCNXc5TXo1V2RjTW05TExrV0JJa01rVDlMdzRDdUtjOTg1QmU3ZmZPc2xZQmY4SC1Rd3dRQjJkZVpZWWZl?oc=5) — **www.2news.co.kr** · 12-31 09:48
 
 ### 해외 · 14건
 
@@ -223,6 +227,7 @@ modified: 2026-12-31T10:08+09:00
   - 관련 보도 1건: [Sahi](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUZGdDVMenBnQ2xhbHpxYUhKbmtJeWk3VGZvLXFpUGQxZS1sbk9WZnozZ2Q4cVlUM2lpcWxFUkI1OW9iSVZtc1U4eDI2QVpWVmFIc1Z4YVBqRXRMdHl4aFo5ZjFzQWY0anpfcmhRRDF5TWFkcy1LLTR5dTFjWDY0dG5OcEJJLTE0VGozQ1QwM3FfbnRXZFItdl9QWG54WGt6WjlZRGZRUnQwUklRMzk4SUNxOVA?oc=5)
 - [METLEN sells 155 MW BESS to Nofar](https://news.google.com/rss/articles/CBMifkFVX3lxTFBkTlFqR1NkZVRhZjN2M2JaU2NRNTZsblpIQVFqMUczVG9VTlhKdTl1LTNVTG5JSVdnd0dIR2tTdnJfMU9oRV8wZXlfMzZlc0ViZHpIcXRHR0ppeEVCVVV3VHFLZzdlS3JnYlJRbVhnWTMtVlpUdXY2RlZRb2VvUQ?oc=5) — **Renewable Watch** · 12-30 16:33
   - 관련 보도 1건: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE5CNzYtOXBhOWxvZWh1bjZPVFRZMTFzb1ZONklKbDg5eHU2emZXbkgtYkJpVHRieHh1QXBuN0x4MEs4WG1SMlBJWEtYcENUbXFTVjkzQzRaT3NVbFhGRXFwSElMN0tpNTVZTnhZb0FmdnRScWxrN2NkeEVR?oc=5)
+- [Zelestra and Axpo sign three hybrid agreements in Spain totaling 291 MW of solar and approximately 1 GWh of battery storage](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRDl5ZUxkc3NDb0pQS2N6ajF2cXA0cjdDMlk3NlVXZFVKNUZWREJuYzV1U0dUdnF0b1FLNW9rTW54MC1INVo5VVU3QXg1RGtRQ3FZX1JfRndnMGwtTk4xODIxT2trTHV6R05IZmpKazRId1pCUHFYVmJTWU1qR3Rodl9YQUxBSzliUFRmSjM1NHN4cE5ycFEycFpDN3JBTEVsZVF3dVhtYjR4R1l0amYwUjQ2U3Y2T2lrZzVXSU5MQ1N2WGxwbzFEaEhuRFlhNmpRTm1OdnR0ektDYmhYQ3FuaE9BN1VZbWVIN0U4UHhYelZEVmFoSTkyamo4WEFIVnlEbHhlUll2VHY4UXM?oc=5) — **Energía Estratégica** · 12-31 08:24
 - [Form 4 Blaize Holdings: Lane Bess (Director, 10% Owner) For: 24 December](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVzkxZ0xpRDRWTTh1NkJ6bWpNQmpUSWpDY3A0a3FfN3Bzak5kNWVleHdiekFGaXRLUnJTTThCbldsTjdHcjVGOHFjclAyb19ib09OM1EwcXZLaG5CV0ppN0o3eF9jSXBoVUpxYzRiZ0FQNWJUVm1NcnRNU0QwbURWVGJGZjVaazhpcWNENUE3M0dKdmNDM2RURzZrQVFSNFlIYjYwdjZCbTlDQ29nYmNMYTc0RFZncThBelNWSDlCWHJDcnZoYnc?oc=5) — **Investing.com India** · 12-31 07:59
 - [Lane Bess Buys \$1M Convertible Note in Blaize Holdings](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcEN6WnBkaU1NRDBDZEtQVnpaeGRIMks1eDBiYTlXUXpxZWRWZEFjN0lma1A1b0NQZk9PTXlNRy1SczdUVnBJUUJNMENqTHNBWEQzQTY0ZGpHdTBEWDMxRnNmaE9sMVN6QjNJUXNOR2x6Sm9RWWw1MW05R1RYZzF5LTBVZDVFV1k0SWVmdGFwWVBEVlBYTmR3?oc=5) — **kalkine.com** · 12-31 07:21
 - [Byhmgard AB (publ) (BESS) Completes Finnish 50 MW / 120 MWh Project Acquisition](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0pWRm5lNVJMOHVfamY5UmNISmdYdGtCbGoyWm9NdVhVQ0xxeTBJNjRtckhhOWlRdE1TdUZrWU5PbFJObHJJR3k5ekxZTGtQNS1sR1JGMnpNNFlpbDBqQlhsS1ROZllSbGFYSkNUQlJOSk5yRGZEWHpGTkExN0pxRU5ZWFUwclBUVlJzc0pWeGNMWFVzSGlldmdnVmNuZHZTcnR3TkNvano1cllLWUQzRjdfaFptNWl5aHdnZzNXVDNFYzBueXZob0paTzFGaDMx?oc=5) — **TradingView** · 12-31 07:20
@@ -232,7 +237,6 @@ modified: 2026-12-31T10:08+09:00
 - [How Battery Energy Storage Supports Weak Grid and Remote Power Networks](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlBHMmM2WG1LTEl4cGZQcTdtei0tT3dSZ1B2Z1YzVlZ4Q1hHbzktLUNZZldoeWt5MG9yTWowSDVrcWNQZVZPREJZRkJXdXBnbjJkZDN3c2NnTnpXX3ZoYXRGS3Ata1VrQmE5aXBDTGNXV3RyTWd6SjZNaHdBRmg3OVhLYlAzMVdOUm5XbUJsZGxTS1NRbHZYczlXbF9zSUxXVlJaNQ?oc=5) — **PC Tech Magazine** · 12-31 06:00
 - [Planning Commission to hold hearing Jan. 15 on BESS ordinance](https://news.google.com/rss/articles/CBMioAFBVV95cUxNb2tZVW1BYkttS0pJM1FEUEVubEVfRHhGb1lTOHNSa0QyaXIwWW5VcmRlb1BiVnRYdXJoRTFKcmpiY2hDSWZFZ3JLcUgzNzU4RGVIRTVORG1hRm9HUHBVOEFEekFSdE5PMkZqdUdlUE50R1pkODJlWGs4NE5wRzlwM2hqTVdkTkxMOS01LVhPNDNGZWJHZ0phNjJGTHk1T3Jk?oc=5) — **Valley Roadrunner** · 12-31 05:42
 - [India increased its BESS tenders by 2.5 times and reached 155.1 GWh installed in 2026](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaWNEZldnVlhKSzktTHljeVloM3llWnMzX09lTTF0emZka1kzTDN2WG1NVC0tdm5HdXBpT3YtUzN3dWJvS2k4WGNYV0R3UndIV0kwR3Z3bUtHOG93U3oyYk1VVElYdjZmVXlIaW1wVXlnMkdfbnBTblp4dEtES2NjLWlBTkYxYlJ6Wk0wQk1wNEMxX0s2cTZjWUpXTktfUnp2MW9MUy1jcXdpWGtva3ZtaTR4dWJoeEx4aEFkb2pSb09LRG0xS01lcw?oc=5) — **Energía Estratégica** · 12-31 02:42
-- [Colden Town Board accepts local law on battery energy storage systems](https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkhIM1ktX0ZBMnhsMHFLVWZLeTdKWmhuQ1pRY2JqYlNJRGJfY2MyY0k1UEdTVDFuOExhSmtSMmplVjZEYUVQTWhPcll2MDEyZ3hTMzNpWVlNLU9mZTJ0UkpxSmxld21pRnh5eHVRaHlob3lkbXNreHJRRUZuRmFNVy1xdnI4aWtSa090TXJHLWlURW45WTRYSFZRTmlmQnhnUTBZdnBnd2N2R09TVXVHNU5LV2I?oc=5) — **Springville Journal** · 12-31 02:19
 
 ---
 
