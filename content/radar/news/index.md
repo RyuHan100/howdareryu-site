@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2026-12-31
-modified: 2026-12-31T10:52+09:00
+modified: 2026-12-31T11:49+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-31 10:52 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **12-31 11:49 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2026/12-31|12-31 클리핑]] — 기사 **186건** (국내 135 · 해외 51)
+> [!example] [[radar/news/2026/12-31|12-31 클리핑]] — 기사 **196건** (국내 144 · 해외 52)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -125,11 +125,11 @@ modified: 2026-12-31T10:52+09:00
 
 ## CBAM
 
-### 국내 · 9건
+### 국내 · 10건
 
 - [환경공단, EU CBAM ‘모니터링 계획’ 영문 양식 첫 개발](https://www.dailian.co.kr/news/view/1733878/?sc=Naver) — **데일리안** · 12-30 14:56
   - CBAM)의 필수 서류인 ‘모니터링 계획’ 영문 양식을 국내 최초로 개발해 작성 예시와 함께 배포한다. 그동안 EU가 표준 서식을 제공하지 않아 기업이 겪어온 실무 부담을 줄이려는 조치다. 올해 1…
-  - 관련 보도 1건: [전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTFB5MWZWd3RUaUh1Q21IQ04xeS1fcXB0T3dINDVwcHhnQXpFN0M3Wk5iaS05czVaWjZBM21CcEthYXltT1R5UEdqRHJzRWNpRXR6N1B1Z1BTeVlpRTRKRDFTeDNNeGo5LXpZVHY3dtIBcEFVX3lxTE9xS09qOFdpY0lnYm5qd19yMXFSU1NGREpJMHJXWXM5OUg1N2dtVnIyR1p0MUJHOV9uem9KeUV6WTJxdHN6U0d1ZVBmMWRMcXdrZkwtOU5xM08tSnZyN3E0MmlIMFNEaWY4dXJENDZLU24?oc=5)
+  - 관련 보도 2건: [전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTFB5MWZWd3RUaUh1Q21IQ04xeS1fcXB0T3dINDVwcHhnQXpFN0M3Wk5iaS05czVaWjZBM21CcEthYXltT1R5UEdqRHJzRWNpRXR6N1B1Z1BTeVlpRTRKRDFTeDNNeGo5LXpZVHY3dtIBcEFVX3lxTE9xS09qOFdpY0lnYm5qd19yMXFSU1NGREpJMHJXWXM5OUg1N2dtVnIyR1p0MUJHOV9uem9KeUV6WTJxdHN6U0d1ZVBmMWRMcXdrZkwtOU5xM08tSnZyN3E0MmlIMFNEaWY4dXJENDZLU24?oc=5), [ESG경제](https://www.esgeconomy.com/news/articleView.html?idxno=17976)
 - [KG 모빌리티, 후시파트너스와 MOU 체결… EU 탄소국경조정제도 대응 강화](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVS1EZnR5NmpKN2R0VFVxdk1sSUZiV1Y0MlVVWXBHSTliWTdqWUVGbXlFYzU1SmlsLU1lTHgxRWpiTG56WWdxalJlQUNWQXR0ZkZOWFdObFg4MTNZeXRZNEhMZXlJelVHa0ROdjJkSzdIR3V1cHEzMFdWQV9lYVJHV2JEUnhMbkRnWV9JODg0ejUtWWpKcUFaNWhTS2dOQjdFT0hwbg?oc=5) — **다나와 자동차** · 12-31 01:31
 - [\[2027 환경지도\] 유럽 이어 영국도 탄소국경세… 1월부터 5개 품목 부과](https://news.google.com/rss/articles/CBMiZkFVX3lxTE93UFFzdW5SZG5YeWFtaU9CbF94Z3d4NEliaFY0bk0yRHljb1pMLXNPV0VRUlBVSlJHZFdEWjlkdXh0SmhEUnFYbHRjT3pncHd5VHJNTFprbk9Bd2lvRFJjV1NFWDNDUdIBakFVX3lxTE1oWnZBU1E4dTBtRzJtMEtRN25MWnMtcEZQNWdUVTZkb1poVE5fcGNjNm1hN2FUZWlpSXUyZnpxQUpBb1N3SHJndDZVSXpOTnNhakNZVS05TkVoSzJFelIyTEFEUEJaYkVsX1E?oc=5) — **파인드비** · 12-30 18:45
 - [EU, CBAM 한국 전력 배출계수 3.8% 하향…국내 수출기업 영향은 제한적](https://www.impacton.net/news/articleView.html?idxno=31290) — **임팩트온** · 12-30 17:38
@@ -189,14 +189,14 @@ modified: 2026-12-31T10:52+09:00
 
 ## ESS
 
-### 국내 · 33건
+### 국내 · 38건
 
+- [BS한양, 96㎿급 고흥 BESS 상업운전…15년 운영권 확보](https://www.news1.kr/realestate/general/6403974) — **뉴스1** · 12-31 09:01
+  - 저장했다가 전력 수요가 높은 시간대에 공급하는 설비다. 태양광 등 재생에너지의 발전량 변동에 따른 전력 수급 불균형을 완화하는 역할을 한다. BS한양은 한국남부발전과 컨소시엄을 구성해 지난해 7월…
+  - 관련 보도 10건: [연합뉴스](https://www.yna.co.kr/view/AKR20261231039100003?input=1195m), [뉴스포스트](https://www.newspost.kr/news/articleView.html?idxno=228980), [한국금융신문](https://www.fntimes.com/html/view.php?ud=202612310938477381b372994c95_18), [전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9qdlJzdWlEMzlsaU5rcENUNnd1R1MxNkxGdU1QMGVIM3NRMmljSEhQYUNndTB4VDBiX0RhZUFGelBZeWhuMTJBSDAzeGdmdmlpaGZlSXJpakh4ZzlmYnZiaVgxczBrU2ltT1hketIBcEFVX3lxTFB5eXFHX0FSQTdsVkpDbXRxQVpTMXI1ajF6U0JYVHhndXEtanl4dU1nUEd4T2t4bzNRZ2pyWTJBWEZRNXlHeUFIck9qdnd6UUJJbkdxSE1EQXpHWGZOWE9zUGwyTWlZNGU0ZEV2QzZLaHo?oc=5), [이지경제](https://www.ezyeconomy.com/news/articleView.html?idxno=243429), [쿠키뉴스](https://www.kukinews.com/article/view/kuk202612310053?mtm_campaign=naver), [서울파이낸스](https://www.seoulfn.com/news/articleView.html?idxno=647366), [이투뉴스](http://www.e2news.com/news/articleView.html?idxno=337692), [이데일리](https://www.edaily.co.kr/News/Read?newsId=02610886645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article), [중앙이코노미뉴스](https://www.joongangenews.com/news/articleView.html?idxno=574437)
 - [삼성SDI 최주선, 스텔란티스 합작법인 지분 전량 인수…북미 ESS 승부수](https://www.shinailbo.co.kr/news/articleView.html?idxno=5101196) — **신아일보** · 12-30 16:50
   - 기존 삼원계(NCA·니켈코발트알루미늄) 배터리에 이어 최근 ESS용 LFP(리튬인산철) 배터리 양산도 본격화했다. 삼성SDI와 스텔란티스는 합작관계 종료 이후에도 전기차용 배터리 공급과 정기적인 기…
   - 관련 보도 6건: [아시아타임즈](https://www.asiatime.co.kr/article/20261230500477), [아시아경제](https://view.asiae.co.kr/article/2026123017094618008), [중앙이코노미뉴스](https://www.joongangenews.com/news/articleView.html?idxno=574366), [IT조선](https://it.chosun.com/news/articleView.html?idxno=3000000004503), [DealSite경제TV](https://news.dealsitetv.com/articles/180752), [S저널](https://www.s-journal.co.kr/news/articleView.html?idxno=46940)
-- [BS한양, 96㎿급 고흥 BESS 상업운전…15년 운영권 확보](https://www.news1.kr/realestate/general/6403974) — **뉴스1** · 12-31 09:01
-  - 저장했다가 전력 수요가 높은 시간대에 공급하는 설비다. 태양광 등 재생에너지의 발전량 변동에 따른 전력 수급 불균형을 완화하는 역할을 한다. BS한양은 한국남부발전과 컨소시엄을 구성해 지난해 7월…
-  - 관련 보도 5건: [연합뉴스](https://www.yna.co.kr/view/AKR20261231039100003?input=1195m), [뉴스포스트](https://www.newspost.kr/news/articleView.html?idxno=228980), [한국금융신문](https://www.fntimes.com/html/view.php?ud=202612310938477381b372994c95_18), [이지경제](https://www.ezyeconomy.com/news/articleView.html?idxno=243429), [쿠키뉴스](https://www.kukinews.com/article/view/kuk202612310053?mtm_campaign=naver)
 - [\[비즈+\]BS한양, 고흥 96MW BESS 상업운전…ESS 사업 첫 결실](https://www.businessplus.kr/news/articleView.html?idxno=122379) — **비즈니스플러스** · 12-31 09:14
   - 생산된 전력의 저장과 공급은 154kV 고흥변전소를 통해 전력계통과 연계된다. ESS 중앙계약시장은 재생에너지 확대에 따른 전력 수급 불균형과 계통 안정성 저하에 대응하기 위해 도입됐다. 전력거래소…
   - 관련 보도 4건: [이코리아](https://www.ekoreanews.co.kr/news/articleView.html?idxno=89927), [ER 이코노믹리뷰](https://www.econovill.com/news/articleView.html?idxno=763017), [아시아경제](https://view.asiae.co.kr/article/2026123109535211484), [전국매일신문](https://www.jeonmae.co.kr/news/articleView.html?idxno=1327857)
@@ -214,13 +214,13 @@ modified: 2026-12-31T10:52+09:00
 - [삼성SDI, 북미 두 번째 단독 생산거점 마련…ESS 시장 공략](https://news.tf.co.kr/read/economy/2407306.htm) — **더팩트** · 12-30 17:04
   - 스텔란티스 합작법인 지분 인수 삼성SDI가 미국 두 번째 단독 생산거점을 마련하고 에너지저장장치(ESS) 시장 공략 속도를 낸다. 삼성SDI는 미국 완성차 업체 스텔란티스가 보유한 배터리 합작법인.…
   - 관련 보도 1건: [노컷뉴스](https://www.nocutnews.co.kr/news/6629279?utm_source=naver&utm_medium=article&utm_campaign=20261230171229)
-- [발전 넘어 전력저장으로 사업 확대..BS한양, 고흥 96MW BESS 가동](https://kpenews.com/View.aspx?No=4381356) — **한국정경신문** · 12-31 10:46
-  - 한국남부발전과 컨소시엄을 구성해 지난해 7월 에너지저장장치(ESS) 중앙계약시장 경쟁입찰에서 확보한 사업이다. 올해 4월 착공해 9개월 만에 준공했다. 배터리 설치용량은 약 733MWh이며 방전용량…
-- [삼성SDI 美 합작지분 1조에 인수…ESS 공장 전환](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fTkZmMUpsdnlydVJiaXJQRnR1YjBJeWJlRWpaZUJ0QU1BdzRCZzNiaHVSdjRDQXJBbGN4bVpxa2V0MmplVXVoVkdxWVZ1enpoMXBkOURGbTRoR0pGTHVicW1Ua2FNS2Ro?oc=5) — **자본시장뉴스** · 12-31 10:40
-- ["태양광만으론 부족"···BS한양, ESS 앞세워 에너지 사업 확장](https://www.smartbizn.com/news/articleView.html?idxno=164014) — **스마트비즈** · 12-31 10:30
-  - 태양광과 풍력 등 재생에너지는 기상 여건에 따라 발전량이 달라지는 만큼 전력 생산과 소비 사이의 불균형을 조정할 수 있는 에너지저장장치(ESS)의 역할도 커지는 추세다. 이러한 가운데 BS한양이 전…
-- [전기차→ESS…美 배터리 시장 대전환](https://www.digitaltoday.co.kr/news/articleView.html?idxno=726728) — **디지털투데이** · 12-31 10:08
-  - \[사진: 셔터스톡\] 미국 배터리 산업이 전기차 중심에서 에너지저장장치(ESS)로 사업 영역을 확대하고 있다. 전기차 수요 둔화로 생산 계획을 조정하는 가운데 상대적으로 가격이 저렴한 리튬인산철(LF…
+- [BS한양, 고흥 96MW급 ESS 준공…15년 운영 돌입](http://www.inews24.com/view/9993990) — **아이뉴스24** · 12-31 11:45
+  - 지난해 전국 단위 에너지저장장치(ESS) 중앙계약시장에서 확보한 첫 사업이 결실을 맺었다. BS한양은 지난해 7월 한국남부발전과 컨소시엄을 구성해 고흥 BESS 사업권을 확보한 뒤 같은 해 11월…
+- [중부발전, 전국 11개 배전선로서 햇빛소득마을 ESS 구축](http://www.e2news.com/news/articleView.html?idxno=337694) — **이투뉴스** · 12-31 11:34
+  - 한국중부발전은 한국에너지공단이 공모한 '2026년도 커뮤니티솔라 사업'에 선정돼 충청권 9개 배전선로와 수도권·강원권 2개 선로에 햇빛소득마을 계통접속을 지원하는 ESS(에너지저장장치)를 구축한다고…
+- [BS한양, 고흥 대형 BESS 준공…상업운전 돌입 \[건설·분양오늘\]](https://www.sisaon.co.kr/news/articleView.html?idxno=207396) — **시사오늘** · 12-31 11:18
+  - 배터리에너지저장시스템(BESS)을 준공하고 31일 상업운전에 들어갔다고 밝혔다. 이번 사업은 BS한양이 한국남부발전과 컨소시엄을 구성해 지난해 7월 '2025년 제1차 ESS 중앙계약시장 경쟁입찰'…
+- [삼성SDI, 美 배터리 공장 '독식'…ESS 승부수 띄웠다](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sdUNJNkl5OU1QVmJWUVlwMTJJM1Q2N0xsb0FWMGZuamFybEV0TlZHSG1RZk9DeXQ1N1F4TG1IY0ZoMlFtQlpvV29YMkpGaDNwRk5V?oc=5) — **경제타임스** · 12-31 11:14
 
 ### 해외 · 14건
 
@@ -248,6 +248,9 @@ modified: 2026-12-31T10:52+09:00
 - [영종구, 정전 재발 방지에 131억 9천만 원 규모 전력망 보강 확정](https://www.livesnews.com/news/article.html?no=67662) — **livesnews.com** · 12-30 15:22
   - 한전, 을왕\~영종·영종\~중산 변전소 간 지중케이블 신설… 2027년 사업 추진 인천 영종지역의 정전 재발 방지와 안정적인 전력 공급을 위한 131억 9천만 원 규모의 배전계통 보강사업이 확정됐다.…
   - 관련 보도 3건: [연합시민의소리](https://news.google.com/rss/articles/CBMia0FVX3lxTE4yWkVPaHI3cEs2Y2dKNmg3TXE1djNxQm1Tc1ZqTHJCMDZvZ2s1M28xeGM2ckl6OXEzbUdIS3lQenNORjNKT0tyVXFiMmQwMDU3cEo3X0NJQk05XzEyU1VOTDF0VldEdmdOaVJj?oc=5), [여성종합뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Zk5jb0xUTEdpdWdxMy1abjQ3Y01XeU9FZTR3dlVSTmJXSXdfRWNJbjV5U3dTdDl1T21HNkVyY05RaE0yN0wzQUY1dm5fYmFudFFQMTdnbF9VYmJReGQyVjg4WDY4X2ZTejB3M2hfTQ?oc=5), [경기도민일보 미디어](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Yc2RoYTlqOEJ6emlTaUpXX2NGQ2xMTGhWcmtodUlhQVZIaDRXNUN2b291LWU3ZFJfakVuYi1lT3pEQ1VobU1wTnhnYVpydTY5N1oySHpvRm5vWmxlbDJhWEtPUlhZS1liY1E?oc=5)
+- [\[이슈\] ‘막힌 전력망’ 뚫겠다는 정부… 한전 209조 부채ㆍ주민 반대 ‘겹악재’ 넘을 수 있을까?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBzSUo4M0NPMnBxOGRyWElXYlBaZzNNdUFIUEgxU19KMjg3V2dnNDhDV3dSbHpObHhGUkZMeS1XaDBtSjRIOGVBUVpicHU0RW13cEpLWHFNbTZaYVZSaEFBWmxfTldYaDhIRjhvV3Jn?oc=5) — **산업인뉴스** · 12-31 11:41
+- [\[단독\] 효성중공업, 스페인 초고압 리액터 2년 연속 수주…대정전 이후 전력망 시장 공략 가속](https://news.google.com/rss/articles/CBMid0FVX3lxTE54NllDUTMtTktoWjE0cldNMkc4emhuWkc1WDZqOU9OQzNLeXpodEVBeTBnbDNiRXIzdUV2QlhaUmkyNnkzS0VWd3RCMVlXQ2RqX1EzTmdha09WbDJWRVlxd3RtdkhKUjhLUTg4enhBc2ZiaXNsZ3Jv?oc=5) — **이코노미트리뷴** · 12-31 11:22
+- [美 120대 의회 청정에너지 정책 복원 추진...전력망·인허가에 초점](https://news.google.com/rss/articles/CBMibkFVX3lxTE5WOE0tNUNqYUI3X2w0ZUFCcjFFZldzWXkzMFgzMnZwMUhvV0FJT1FDbnBvUW11T1Z1SU9NcUhESUxobC1wWUpmRUFoNS13aG5xeWZXejlxMjhvS00xSTE5WldwZUEwbWY1djNyeThn?oc=5) — **알파경제** · 12-31 11:19
 - [중부발전, 커뮤니티솔라 사업 선정…햇빛소득마을 전력망 연결 지원](https://www.g-enews.com/view.php?ud=2026123110214846151d2373fc0f_1) — **글로벌이코노믹** · 12-31 10:44
   - 한국중부발전이 햇빛소득마을 태양광발전소의 전력망 연결을 지원한다. 전력망 접속 용량이 부족한 지역에 에너지저장장치(ESS)를 구축해 태양광 발전 전력이 원활하게 공급될 수 있도록 할 계획이다. 중부…
 - [(2027 신년기획) '전류형' 고덕변환소, '전압형' 서해안 HVDC 구축의 디딤...](https://www.electimes.com/news/articleView.html?idxno=376570) — **전기신문** · 12-31 09:58
@@ -261,14 +264,7 @@ modified: 2026-12-31T10:52+09:00
   - 그러나 이번 모델은 배전선로 단에 ESS를 결합함으로써 기존 전력망의 수용 한계를 즉각적으로 넓히는... 안성규 한국중부발전 기술안전본부장은 "이번 사업 선정은 전력망 접속 난항으로 멈춰 섰던 햇빛…
 - ["정전 걱정 NO"…영종구, 131억 규모 전력망 보강](https://news.skbroadband.com/news/articleView.html?idxno=247393) — **SK브로드밴드 회사소개** · 12-31 08:04
   - 인천 영종구에 총 131억9천만 원 규모의 배전계통 보강 사업이 최종 확정됐습니다. 한국전력공사는 내년에 을왕-영종, 영종-중산 변전소 구간에 모두 36.12㎞ 길이의 고압 지중케이블을 새로 설치할…
-- [매일 흔들리는 독일 전력망…유럽·미국 안보 규제가 전력기기 판도를 바꾼다](https://www.g-enews.com/view.php?ud=2026123107001949548c1ed9d56c_1) — **글로벌이코노믹** · 12-31 07:36
-  - 독일만의 위기 아니다…유럽 전역으로 번진 전력안보 제도화 전력망을 겨냥한 위협은 세계 각지로 번지고... 국제에너지기구는 전력망의 디지털화와 전기화가 빠르게 진행되면서 에너지 안보 위험이 커졌다고.…
-- [‘송전 편식’ 시대 끝났다 ··· LS일렉트릭, 송·배전 패키지로 이익...](https://www.munhwa.com/article/11642435?ref=naver) — **문화일보** · 12-31 07:12
-  - 그동안 글로벌 전력망 슈퍼사이클(초호황)의 과실은 수주 단가가 높은 초고압 변압기 중심의 송전 설비 업체가 독식할 것이라는 시각이 지배적이었다. 하지만 ‘배전 강자’ LS일렉트릭이 HD현대일렉트릭.…
-- [글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어](https://weekly.donga.com/3/all/11/6520324/1) — **주간동아** · 12-31 07:02
-  - AI 개발보다 중요한 건 ‘수익 창출’… 메모리 반도체는 공급 과잉 경계 2027년 세계 거시경제와 자산시장을 둘러싼 상황은 녹록지 않다. 글로벌 투자은행(IB) 및 자산운용사는 일제히 불확실성 확…
-- [전력망 투자에 구리까지 부족…HD현대일렉트릭·효성중공업 관심](https://www.pinpointnews.co.kr/news/articleView.html?idxno=519443) — **핀포인트뉴스** · 12-31 06:46
-  - 인공지능(AI) 데이터센터 건설과 전력망 확충으로 글로벌 구리 수요가 빠르게 늘어나는 상황에서 핵심... 최근에는 AI 데이터센터와 신재생에너지 설비, 전력망 투자가 확대되면서 수요처가 더욱 다양해…
+- [채수조 교수 “햇빛은 공짜지만 전봇대는 공짜가 아니다”… 전력망 건설비와 유지비는 누가 부담하는가](https://news.google.com/rss/articles/CBMia0FVX3lxTFBKQWlxR3BFbElJeHp4QTdRTGlXRm1QQXJ2XzhKS3VrUGdqUFFadzN0VFEzSDVqeEJjcWRhaGVRSUZFN21DaHFMbnZQQmxMVHFkeENOb3hFWFhBSm90QzFLbHFENkNMVUM1clVJ?oc=5) — **독립신문** · 12-31 08:03
 
 ---
 
@@ -319,8 +315,13 @@ modified: 2026-12-31T10:52+09:00
 
 ## 에너지 전환 / energy transition
 
-### 국내 · 8건
+### 국내 · 11건
 
+- [인도 고드레지, 3억 달러대 송전·재생에너지 수주…발전이 아닌 '전기를 옮기는 능력'이 에너지 전환의 관건](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HUUVHTGptT0tReVZielh4TTE0TW9XSy1fMlFOZmFfcXZ6ZXNEMWdOSXlzNHZrSEJaMlVWX0JiSHdKMjhfcmZZX2tn?oc=5) — **뉴스N연합** · 12-29 17:00
+  - 관련 보도 1건: [얼리어답터뉴스](https://news.google.com/rss/articles/CBMiSkFVX3lxTE81aUtyNDZ1UHlsdEhwWEJHNDFzOEh0MnhWNlJkRERIYkFHcXhuQnF5RG9xX2ZaTHZJZW5BM3lXajFnVmZkNGExTHZ3?oc=5)
+- [\[신년사\] 엄승용 보령시장 “발전공기업 통합본사 유치 총력…에너지 전환 위기를 성장 기회로”](https://news.google.com/rss/articles/CBMia0FVX3lxTE9teDNyLXNHdnZsV0NidVFQemVraE1FZlNuSmtMTEZ2c2QwV2E4eUoyektNZ1E5SGJNRlhBNVNFbjJ2X000VC1FUEx6V1YzcmVUZlBua0RXUjlYOHp3QXR3SHlNZTVRcjZQZE5n?oc=5) — **www.hdnews.co.kr** · 12-31 11:24
+- [남부발전, 고양창릉복합 건설 현장 안전경영… 수도권 에너지 전환 거점 조성 본격화](https://www.energydaily.co.kr/news/articleView.html?idxno=206731) — **에너지데일리** · 12-31 11:02
+  - 한국남부발전은 안용환 에너지전환본부장이 지난 30일 고양창릉복합건설본부를 방문해 건설사업 준비 상황과 현장 안전관리체계를 점검하고, 안전 중심의 사업 추진을 당부했다고 31일 밝혔다. 고양창릉복합건…
 - [국내 첫 전깃불 140주년, 전력망 확충과 에너지 전환이 과제](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0NJYU1SbkJMem03RkRiNl9jTDdoenZVWVRTeEhuUWpBYm9RVHpYRUtJSHdMaUx3RDBTZ1VnNjljSF9PTEo0T1JfMUdpMnBfazFVM1JNUHp2OU1Hd0s0OVhUUWdhMWRBYnphaGFmYXNyMm93ZUlSWk51XzQ5MXlpNGhpN3JEMVk4RVJIYXVfUjdiUHNySUc0NC1TY0xSVmVNSVRUZ0xxTFJwcG9OVkdEbk1R?oc=5) — **Traders Union** · 12-31 09:42
 - [\[Vision 2027\] 저탄소 신사업 확대 … 에너지 전환 선제 대응](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42clUwem5la2pueVVmeFVJaUN4VmQzUk1tajl1cU40ZGNFQVRIZFlpNEJRRDhOX1pOODRNdjJLOXBWUjZiQW10QkgwekRfTTFLdjdpajJn?oc=5) — **중앙일보** · 12-31 05:30
 - [서부발전, 2040년까지 태안발전단지 청정에너지 거점 전환…재생에너지...](https://www.cstimes.com/news/articleView.html?idxno=733893) — **컨슈머타임스** · 12-30 21:56
@@ -331,12 +332,12 @@ modified: 2026-12-31T10:52+09:00
 - [서부발전, 태안 석탄발전 부지 청정에너지 단지로 전환](https://www.ziksir.com/news/articleView.html?idxno=159054) — **직썰** · 12-30 14:30
   - 이정복 서부발전 사장은 "석탄화력발전소 폐지가 지역의 위기가 아닌 새로운 성장 기회가 되도록 지역사회와 긴밀히 협력해 대체 사업을 추진하겠다"며 "태안을 청정에너지 산업의 거점으로 육성하고 에너지전…
 - [착실히 에너지전환 추진…서부발전, 청정E 개발단지 전환 본격화](https://news.google.com/rss/articles/CBMibEFVX3lxTFA1cVNiajJCanlvRU1Eck40MUc3N0kyeXBlV0UzOHpSV3ZRZmVSRGV0bloyRlcyVHVQYVBuZkRZSng5UEJYUGN0VjJKbVpBWklfVHNSQnBWd2pUbHdaMVJqZ21xODVnQ1hnLWJ1RA?oc=5) — **에너지타임즈** · 12-30 13:52
-- [인도 고드레지, 3억 달러대 송전·재생에너지 수주…발전이 아닌 '전기를 옮기는 능력'이 에너지 전환의 관건](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HUUVHTGptT0tReVZielh4TTE0TW9XSy1fMlFOZmFfcXZ6ZXNEMWdOSXlzNHZrSEJaMlVWX0JiSHdKMjhfcmZZX2tn?oc=5) — **뉴스N연합** · 12-29 17:00
 
-### 해외 · 12건
+### 해외 · 13건
 
-- [North Alabama debates future of natural gas pipelines amid energy transition concerns](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUpUa0Q4bk42bzliLVBieGpmb1lmMTdkaThnX2VFRXQwd1hKRFdOakIzV1VwSHE4M005d1N1UWlGSWk5dmhlZ1pLajBSNjY2MTBISkt2V2FQS21GZDJFYXlIS0h1NHFFUTI3SHpYdTZTY1YwcWItbkhZd1dOWGhza2c1TG9UNjUzamVISG9SbTFoZ2lD?oc=5) — **Yahoo** · 12-31 09:11
 - [Form 8K Macquarie Energy Transition Infrastructure Fund For: 30 December By Investing.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTdhSG1qVlI3WWNLM1UwTUtIby1WY3VlRGdEQUY0U0RkX2RiUWRwc1QxcnhubDltX01TbWFpbFd2QmVpM1ViMWxTQlJCSGM5U0VwdmFVdUgyZ2o4QjRTMnpwQXpBOFhCZnlUdEtvVjcxSzV3N1hYSGxPWVhZVk9PVlFOYWZRUl9HanBGcFBfajFndXBpYjlBWjdYNHRTVWphM3Q0cEgyUU0yalFfNGdzYW5UaG9WYnlQZFl0Ul9tQlhGRTIzSEZjSjg0c1M?oc=5) — **Investing.com UK** · 12-31 04:52
+  - 관련 보도 1건: [Investing.com India](https://news.google.com/rss/articles/CBMizAFBVV95cUxPQkpHMTVlZmtkUW5sR0xjbW1QdDhjWE9WZjhjeER6NFBYakhYaVFBenNJaDJXeVpvVDdSdnN3bVdvVENxTXRDT3N3VXBSOEdDY1hKaF9JOFRrMmJrSFJiVVUwWjNsamhZR0xnN1VOaEkzYnlHZlZ2RkFJbkZ2UDF3eUt1S25fREs2c3J4MHlNd1o4dVE0MEwwMFQ1emlVUWEtZmtwNGZzdU9sQi1NbWV2Ulp6cFRBUFYwaDJtQnBrZFgwUEt0N2toRDQ2RkU?oc=5)
+- [North Alabama debates future of natural gas pipelines amid energy transition concerns](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUpUa0Q4bk42bzliLVBieGpmb1lmMTdkaThnX2VFRXQwd1hKRFdOakIzV1VwSHE4M005d1N1UWlGSWk5dmhlZ1pLajBSNjY2MTBISkt2V2FQS21GZDJFYXlIS0h1NHFFUTI3SHpYdTZTY1YwcWItbkhZd1dOWGhza2c1TG9UNjUzamVISG9SbTFoZ2lD?oc=5) — **Yahoo** · 12-31 09:11
 - [Brazil’s Energy Transition Draws \$121 Billion Since 2015](https://news.google.com/rss/articles/CBMia0FVX3lxTFBzemk2YXBjdTFfekp6MzVpeGtXT3g0Szl6U2phb2JLVXd1S2lRWEdnNGRTWENXSTd4WkFrWllfWkdYZFZTeWIyTlBWLTR4SmduUWZGeGgwTkt1c3RrbG0zamxZYUhZanlhaDBF?oc=5) — **ESG News** · 12-31 03:16
 - [Energy transition mobilized R\$ 690 billion in financing in Brazil over 10 years.](https://news.google.com/rss/articles/CBMidkFVX3lxTE5pMm5HaDM5NmVTM2ZUZFhNYTlOV1gtQ2RzNTB5Z1gydlBYeGtNM0hMMmtkY3VpLXNDMEk3WVBGOW55a2NxWU5XdjRneFc2TXJCb3NFcEhheGhKNGFKM3prd1lwcEdYbGRiY1ljXzJ6S3UxUGVJelE?oc=5) — **Canal Solar** · 12-31 03:00
 - [Africa’s energy transition faces distribution, preparedness challenges – InfraCredit CEO Azubike](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzNUQ2dqc3BvRTdLNk5TbWRyN0xJOFBGOHZya2ppdWFQWndYLTVYNXNMUTBCTmVmbmU3X1dNeTE3TWRuV3hJY2hWeHVPaDBJM2pVcm9yQ1J5S1RiSENoUEVaZWV5QWUzajNsVjdReEFSajZkUDJ6LTJqYlpjNmVoSnNjWVNCc2Q5Y1lmYnpxNDkxTUJQZ0EzT3BjYXZQVFBDcGF3QjZHSkExd0o4eW45bnVSNXd0Q1MtVFlkUHZtNnlHRkxLaWVIN29uZw?oc=5) — **The Guardian Nigeria News** · 12-31 00:00
