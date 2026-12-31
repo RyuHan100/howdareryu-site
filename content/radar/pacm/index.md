@@ -2,20 +2,18 @@
 title: PACM
 description: UNFCCC CDM → Article 6.4 (PACM) 전환·등록 승인 활동 목록. 매일 자동 갱신, 최근 30일 변경 하이라이트.
 tags: [PACM, Article6.4, CDM, 탄소시장, 모니터링]
-date: 2026-12-31
-modified: 2026-12-31T08:31+09:00
+date: 2027-01-01
+modified: 2027-01-01T08:28+09:00
 ---
 
 > 출처: [UNFCCC CDM — Activities transitioned to A6.4](https://cdm.unfccc.int/ProgrammeOfActivities/deregistered.html) · [UNFCCC 전환 안내](https://unfccc.int/process-and-meetings/the-paris-agreement/paris-agreement-crediting-mechanism/CDM_transition)  
-> 마지막 확인: **2026-12-31 08:31 KST** · 마지막 변경: **2026-12-23** · 총 **46건** (PoA 16 · PA 30) · 연간 추정 감축량 합계 **15,533,699 tCO₂e**
+> 마지막 확인: **2027-01-01 08:28 KST** · 마지막 변경: **2026-12-23** · 총 **46건** (PoA 16 · PA 30) · 연간 추정 감축량 합계 **15,533,699 tCO₂e**
 
-> [!success]+ 최근 30일 내 변경 6건 (신규 6 · 삭제 0 · 수정 0)
+> [!success]+ 최근 30일 내 변경 4건 (신규 4 · 삭제 0 · 수정 0)
 > - **2026-12-23** 🆕 신규 전환 승인 — [PA 8474] [Maracanã Small Hydropower Project](https://cdm.unfccc.int/Projects/gotoProj?id=DNV-CUK1354249083.31) (Brazil)
 > - **2026-12-12** 🆕 신규 전환 승인 — [PA 9372] [Power Generation through Wind Energy at Gul Ahmed Wind Power Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2) (Pakistan)
 > - **2026-12-12** 🆕 신규 전환 승인 — [PA 9370] [Power Generation through Wind Energy at Metro Power Company Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05) (Pakistan)
 > - **2026-12-05** 🆕 신규 전환 승인 — [PoA 9626] [DelAgua Public Health Program in Eastern Africa](https://cdm.unfccc.int/ProgrammeOfActivities/gotoPoA?id=RVUJL2DMZ7HBKC1PEG4O8NA0WSI6TX) (Rwanda)
-> - **2026-12-01** 🆕 신규 전환 승인 — [PA 9960] [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) (Kenya)
-> - **2026-12-01** 🆕 신규 전환 승인 — [PA 9861] [Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79) (Indonesia)
 
 ## PoA (프로그램 활동) — Article 6.4 전환·등록
 
@@ -55,8 +53,8 @@ modified: 2026-12-31T08:31+09:00
 | 10345 | 2017-02-07 | [Institutional Improved Cook Stoves for Schools and Institutions in Uganda](https://cdm.unfccc.int/Projects/gotoProj?id=CarbonCheck_Cert1486462226.32) | Uganda | - | AMS-II.G. ver. 8 | 31,286 | 기준선 |
 | 10330 | 2016-10-28 | [Fauji Cement Company Limited Waste Heat Recovery Project](https://cdm.unfccc.int/Projects/gotoProj?id=KBS_Cert1476851159.75) | Pakistan | Germany | AMS-III.Q. ver. 6 | 28,648 | 기준선 |
 | 10077 | 2015-03-17 | [Reducing Gas Leakages within the Titas Gas Distribution Network in Bangladesh](https://cdm.unfccc.int/Projects/gotoProj?id=TUEV-RHEIN1418008670.0) | Bangladesh | Denmark | AM0023 ver. 4 | 4,378,506 | 기준선 |
-| 🆕 ==9960== | 2014-05-19 | ==[5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61)== | Kenya | - | AMS-I.D. ver. 17 | 9,941 | 2026-12-01 |
-| 🆕 ==9861== | 2014-01-30 | ==[Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79)== | Indonesia | - | ACM0002 ver. 13 | 207,158 | 2026-12-01 |
+| 9960 | 2014-05-19 | [5.1MW Grid Connected Wind Electricity Generation at Ngong Hills, Kenya.](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1400500770.61) | Kenya | - | AMS-I.D. ver. 17 | 9,941 | 2026-12-01 |
+| 9861 | 2014-01-30 | [Semangka Hydro Electric Power Project](https://cdm.unfccc.int/Projects/gotoProj?id=LRQA Ltd1389338094.79) | Indonesia | - | ACM0002 ver. 13 | 207,158 | 2026-12-01 |
 | 7100 | 2013-01-23 | [Los Cocos II Wind Farm Project](https://cdm.unfccc.int/Projects/gotoProj?id=RWTUV1346067874.54) | Dominican Republic | - | ACM0002 ver. 12 | 112,489 | 기준선 |
 | 🆕 ==9372== | 2012-12-31 | ==[Power Generation through Wind Energy at Gul Ahmed Wind Power Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356705874.2)== | Pakistan | United Kingdom of Great Britain and Northern Ireland | ACM0002 ver. 13 | 93,783 | 2026-12-12 |
 | 🆕 ==9370== | 2012-12-31 | ==[Power Generation through Wind Energy at Metro Power Company Limited](https://cdm.unfccc.int/Projects/gotoProj?id=BVQI1356702791.05)== | Pakistan | United Kingdom of Great Britain and Northern Ireland | ACM0002 ver. 13 | 96,005 | 2026-12-12 |
