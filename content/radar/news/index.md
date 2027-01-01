@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2027-01-01
-modified: 2027-01-01T11:49+09:00
+modified: 2027-01-01T13:03+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **01-01 11:49 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **01-01 13:03 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2027/01-01|01-01 클리핑]] — 기사 **145건** (국내 87 · 해외 58)
+> [!example] [[radar/news/2027/01-01|01-01 클리핑]] — 기사 **149건** (국내 90 · 해외 59)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -19,10 +19,11 @@ modified: 2027-01-01T11:49+09:00
 
 ## 탄소시장 / carbon market
 
-### 해외 · 5건
+### 해외 · 6건
 
 - [Ethiopia targets carbon finance to help fund US\$106.35 billion climate plan](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTVoSVhqMW9MSW1UeWYzWWk4LVNPWUE2VUprS1pvN2pvRnJiWUpOTHdEUVUwSlVOZXA0eE5ibUFXRlJmV3F4LVJBN3VnVTBuZ28xcGhLcVBZSkRMR2l5SnFzalpLMlNsalgxYl9UYlRaN3h5bXdNUDNfaUgyMm9pOHBGWHJzc0NkNlk2eGtxbVNrajBHczRodEFyWllkOXk3UnFCQ1BKT2luWHdtQ1Y1Rk56UQ?oc=5) — **Green Building Africa** · 01-01 11:01 · 국제감축 / Article 6 · NDC
 - [Saudi Arabia Lists 3,270 Hectares of Mangroves for Carbon Credits](https://news.google.com/rss/articles/CBMib0FVX3lxTE1TQjNEMW5Ycl9US05oMm5UaGd0Nzk0dFZ3OFNHNkFjNDBFODB3dVQtYVh4aUhrS0pyTzl3T040NFBxaUwzQTY0NWVTVlVKbl9OdFpreGxFeUFPdXV5Z1lXZWUyaGFEbGdfZTR6cUVDZw?oc=5) — **ESG News** · 01-01 05:39 · 자발적 탄소시장 / VCM
+- [Naeem Brokerage secures FRA's approval to trade in Egypt's carbon market](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1ZpbTZacGFmd2JYdHUxZEVWckk4YjVGUVJyVTgzYl9Qd0JzdnU4dTd3X2c3Sm9UeWxqWG16QmRrUjJsZWw2UFJSOEQxZlBjNkhrZGRIQVU0RFloWkFiSHJkRmpURmR0enJsZHZxVGUwLVNGNFRkeWg0cndMWC1xU01Jc0c1UU0tenQ2REVoVGVZS2g1TkUyU2ZjcDMxRml1SzRHY1p3Ny1aS2RLREFXOU1CVlNWc1puQUFz?oc=5) — **آراب فاينانس** · 12-31 21:00
 - [Carbon Market draws last-minute shoppers ahead of New Year](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYURVR2JYQTVDX050LTNUT2hjeGU2dGtHbGNFOXRNdjBIc2VvTGlTcUFnNDdvRFhFZ0oyVmJQME84cWZ1OXlvODVYUWw0QzU0UUt2Tm45TTVtZHhRMEg4Sk9yOVVNNWlOenNNcEZBa3hFMVM1eFdFYjJmMTJlaXh3dmE1LW9CaDBoblJ2V3h0RjBqMVE2clR2UGMtU1NPUk5LRFHSAacBQVVfeXFMTl95R3NQNkhVTENCZlNDSHNSS19ZWEMwYkJIMFJ4STZocXg4Q1VPcUZEWlVZWF9qQ1B0dXdpbzV2akZaaXFkWWt4WHdCZGZSWVpOMVJ0UHdUQ3F3c3BrNUVuWnVYbmlsVUpfUXQ1WFZyMGZ4SGt6ZzRTVWt5WHRjeXlkblQ4TmdyUkdVeTJnNkJGcVBrS1lVUnhPa21ETHRWYWNIWEpRYTg?oc=5) — **Cebu Daily News** · 12-31 18:49
 - [UK ETS For Maritime: New Guidance, A Linked UK-EU Carbon Market And A Proposed Fuel Regulation](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNekdrcDBiOE9NNFpYOUJXaUl0dFNQV24wRnUxWlhEenU5TS11akEzaUpvLVpWakR4ZW5lNS1iUGIxTWVzVHlNbjRTekRTYU1YanNLUFlEOXVraXYyc2xScEd5eWp0cTZzVHZwMVB1Z0sySmZDeEkySEN2RmhPbTUwT1NnbXRlaUx3NGFXTE5GdHctUVpwRjdRazhmMExEcm5IU3pYcmJYcFMySk40Z2Y3NTkzVGZ3Wlc2OWpkNWdMb3VSOEFHczZZdkY3S3ltTWFmR3ctSi1GQnVrWkN3YkdZdTlaZEhzMVNMcnBTOWhmTm9sZzJabWUyWmdhTGtTX0E?oc=5) — **Legal 500** · 12-31 17:42
 - [Malawi told to reform carbon trading laws](https://news.google.com/rss/articles/CBMicEFVX3lxTE1tWVRGTGgwNTJvSllibVBFME5BeXVOQnFxVXRPVjlSdTMxWnBpN3FCMzdQVENZSmduMXN2c0RBLVNLanlXOENiRFBXRU9wbDYyZlp0QXdjNlVOMlltcGZnOThoZVQwYkNiYjVDQzVWdjE?oc=5) — **Nation Online** · 12-31 15:18 · 국제감축 / Article 6
@@ -175,6 +176,8 @@ modified: 2027-01-01T11:49+09:00
 - [BS한양, 고흥 96㎽급 BESS 준공…상업운전 개시](https://www.newsian.co.kr/news/articleView.html?idxno=104244) — **뉴시안** · 12-31 13:20
   - ㈜BS한양(비에스한양)이 전남광주통합특별시 고흥군에 구축한 96㎽급 배터리에너지저장시스템(Battery... 31일 ㈜BS한양에 따르면, 고흥 BESS는 BS한양이 한국남부발전과 컨소시엄을 꾸려 2…
   - 관련 보도 1건: [파이낸셜뉴스](https://www.fnnews.com/news/202612311336129214)
+- [이영조의 중부발전, 커뮤니티솔라 사업 선정…전력망 병목 11곳 ESS로 푼다](http://www.paxetv.com/news/articleView.html?idxno=290730) — **팍스경제TV** · 01-01 11:56 · 전력망
+  - 전력망 접속 용량이 부족해 태양광을 연결하지 못하는 햇빛소득마을을 위해 배전선로에 에너지저장장치(ESS)를 설치하고, 마을 태양광을 통합발전소로 묶는 사업입니다. 중부발전은 에타솔라와 함께 충북 6…
 - [\[단독\] 美 ESS 화재 수질오염 소송 합의…운영사 1865만달러, LG화학 청구...](https://www.the-today.com/news/articleView.html?idxno=96023) — **https://www.the-today.com/** · 01-01 07:14
   - 미국 뉴욕주 이스트햄프턴의 배터리 에너지저장장치(ESS) 운영사 이스트햄프턴에너지스토리지센터(EHESC)가 서퍽카운티 수도공사(SCWA)에 1865만달러(1달러\=1338.90원 기준 약 249억70…
 - [\[신년사\] 배정효 한국ESS산업진흥회 회장](http://www.e2news.com/news/articleView.html?idxno=337504) — **이투뉴스** · 01-01 07:10
@@ -189,8 +192,6 @@ modified: 2027-01-01T11:49+09:00
   - 북미 전기차 수요가 둔화하는 가운데 에너지저장장치(ESS)용 배터리 생산을 확대하기 위한 전략으로 풀이된다. 삼성SDI는 지난달 30일 이사회를 열고 스텔란티스가 보유한 SPE 지분 49% 전량을…
 - [‘ESS 바람’ 탄 K배터리…‘본업’ 전기차에선 중국에 밀려 ‘후진’](https://www.khan.co.kr/article/202612311918005) — **경향신문** · 12-31 19:18
   - 인공지능(AI) 데이터센터발 에너지저장장치(ESS) 수요가 전기차 배터리 부진을 메웠다. 하지만 미국 보조금과 일회성 보상금을 걷어내면 체력은 아직 반쪽이고, 시장이 커지는 와중에 전기차 배터리 점…
-- [삼성SDI, 배터리 단독공장 더블로 간 이유...각형 ESS용 배터리 수주 자신감?](http://www.lkp.news/news/articleView.html?idxno=87806) — **리버티코리아포스트** · 12-31 16:24
-  - 제너럴모터스(GM)와의 합작 종료를 결정한 지 넉 달여 만에 스텔란티스 보유 지분까지 전량 인수하기로 하면서, 북미 배터리 사업의 무게추를 전기차에서 에너지저장장치(ESS)로 빠르게 옮기고 있다.…
 
 ### 해외 · 15건
 
@@ -200,6 +201,7 @@ modified: 2027-01-01T11:49+09:00
   - 관련 보도 1건: [Multibagg AI](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeF9GbUd5ZnlaSHVTVWFfVm1kMExCNFIzQ0JNckVPcEc3OUkwM3htd3RrMVZmVTlnb3hqREV1OW5sZ25HY3dpYVRmMExUTVhLcFpmV1d2cExMdWx4TENsdTNIUG4xdk9KLVM1a1VxWlRnNW5xTVdsellBWnZVX2dneGFqTmV5QUh1aXFQXw?oc=5)
 - [BS Hanyang Begins Commercial Operations at 96 MW Goheung BESS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81VUFYNkpvNzR4Z2F1WjIwVEVOQnVreG5wb2FwNzlNSVd2RlNNTzhmT1VDeVBIelRSVXVPTGNfZm9LOGZSR0tVYWM2VlN1S0p6UkxpZ1lhVVRESW43ZGN6NjJwNEY?oc=5) — **아시아경제** · 12-31 09:53
   - 관련 보도 1건: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGlEeUFkbzJnMzJ2bUY5N3V5bkZ5Q2tpUWhYVFhNNjN0SFZVU3ZCMkV4ZFg5dHlOUTRnOXRrcTVlcWZ3cHBzcUlZTDN1OEppSGRkbi0xaWNmendyY0VRbVU0dzBOaVI1UEpNWGl1QnFxUV94WVRZcEdRS1c5VnNFRmJ0M1VhV0ZGQ1VSdGhYS0VXaDltaHJmRkt2ZDE?oc=5)
+- [Newport Beach's Bimergen Energy's (BESS) Cash-Rich Arbitrage Play Unlocks Grid Revenue](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQjljeldQbnhWeUFJdGtucWI2eThTV3JLbzdYMTMwS25qNXAyWklnbWxZOF92T2VrVVBwbThpb21JelluZzc0M2loLUx0amU1bGw0QmQ0ZE5RMDk0NUNQMGp4OGxFdFEyOXJnLXp6ak5KN2VTOThjVEs0NWxJQ2t6XzVtS3JiV1ZhR2xBZWpyaUduRVlKd0RqSnBmeW5BNlhXYk1fa21GeVAxRy1PS1N6NlNJUFJCTThuZnRubWNiUzRlazRIcVZIWG5kQjRacm1SVktVMWxuX1JUeERnVjJHYjJ0SDFyTWR1MlJNNUZWSWNyVW9Kdlg4?oc=5) — **Streetwise Reports** · 01-01 11:01
 - [GK Energy Receives LOI From Jodhpur Discom For ₹188.44 Crore BESS Projects](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdWVfT005aDFRN2hGSHhKUGRzX2F3dGxfOEZnNnI5SUNuV1IyZDlsbVFTVzVxVzUzYm0zMVhKMWF6WHJxNTM4Vk5oUEdVUi1qUzNnaE9nY21PV1BpMXFYdFdSaWlVTW5oTmpnU1piOWdMdzRINW5TS0ZaMTduTlFDWDMtdGF3dHFQUlM5eUJFMG9rbkU3SW0zZGk1cTZRYm91?oc=5) — **Sahi** · 01-01 10:41
 - [2 stocks pass our battery storage screen. One is down 31.6%. It just won a Rs 2,410 cr order](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM2pCNkxmc1VtV0JWeVAwYm5kY3JjdlFBcTBRMVNmbS1nVUxrR3hnaTZoSlZXYXdWM1RRX1Z5b3NKaXV2NzQ4a1E1YlBWVW1KX3gzb3ZTdHdTcGEtTjNlLXRCTmlQTy1xVV92c2FwYVczOXgxXzZZRVhqR0RNdjBUNVBxWHFwd3luZkp6cERvNHg5TWV1SXFsVkM2RFY5UWNieTduQnRfOGZTUWV0N3p0R2lYV1o4VTVISmUzbk1ZRkI3UjFTU3dHN2NtdW5LRzdaeFlKc3kyTklHMF9QdGwzUjhVUDY5QdIB7AFBVV95cUxOS1VRbUlZSEFSUF9Xc2xPcm44eVI4U1FmRHhfY3BuTVBKSFU0TXZreUEyNGVyaU1TT0VFYnlQZlltWldWbU1xQzFQV21HTkNVaV9FeUhoVlh2Vk5GYW12NWwyQkVpLWxaY3cxbDZKR2M4alhWbGlueVlFTlNGa28yVGtsQk16ZGhLcFl6YlAzcGs0Wjh6WF93bmJMblVXbW11Q3d1dU00Zl9tdHVLWmoyT1RucmRXWFZuUmozYU5mNDFka2hjbWtUMDFQeTRtYjhqN0lTd1ZhTWFjeGdtVnI4SDlFcGdMYzFIVzh3aw?oc=5) — **The Financial Express** · 01-01 08:55
 - [How did Forrest Bess gain recognition again after his death?](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U5STdpRk50UEoybDJDUFdTWG5lN0lIT0w3d1FTRTljbTVueDBkWlZxc0FVNHBlczB2cC1aT1gyeElrX2x2Ujk2M1N5ZG5JNV81SnFIQ3Q0TU5BZnZOWGVBNGJXZ1lPSUs2NUdBM0RsYmdqaUstNVRnWC1Fd003NFpLV3ZtdHFqamZaNDV4WW96Wk1aQ1BnbUc1cGI?oc=5) — **Britannica** · 01-01 07:01
@@ -208,7 +210,6 @@ modified: 2027-01-01T11:49+09:00
 - [Temperature-driven cycling and module fuses cut BESS thermal event losses by about 95%](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMi1Qb0hkMkJLaDhTSVFBdDN5VmhmMlBiVHNpekpxSzRfdkpRTERWdWVMbnp1VnBIMG5vZk9oMjE3ay1IWTZfM3c1eUdvRG1JN2RNcmQ3cTN4ZnN0cWVIYXZsU1RqUUYwR2dZb3hwQjBaWldYel9hSG4zNGR4eEhBVW4zOXNDa041T2ljQjFhcEZLVGJVaDhqM3dRcFBZRGdFSS1XUG4wMW1XZG5aRlZNWWZFbmRRNlU1aVlfaVM3b3dUV2c?oc=5) — **pv magazine USA** · 01-01 02:17
 - [ContourGlobal secures four BESS projects in Terna’s Capacity Market](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaS05QUJidEY0ZTJ1dEtUNE9Qc3BJRkk5N3RFNURJZlJweXd1bGNpR1IzaU12cHBMYnY5YVBMOTRLeVRlazFqSVZCYkpTSG1uNzB6U0x5cm56dllaLXRVendTejJuMFJsMm8tV0dTNXphWnJlaUdDMlJWOU16QnpRc3V3Z3VtQkM4R1lDZ2tqMjVsT01yRHpBb3R1YlphTHZjOVNFMk9HcjJqTnQ4ejRRajhJOEFoN0xqclJVWQ?oc=5) — **Energy Global** · 01-01 01:05
 - [Parish Council Advances BESS Regulations, Adopts 2027 Budget](https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3U3Z2haYTBJdVBnaW5jQVZFQ1gtUGFnTHlTR1c0NUhoNWhDS2phNWFteHZrR1ZYMERYYVJ5MC1mVVZpTTlkX1RNSmFRclhBdmxyUEdVMHBYS0JKLUhRaFI5Njl6NVlkQ05GdzZfaGhEdzU4V3RtYmYxN1Ffa19BRFBRQl96Qk9oZm5rMHdseFItemJ6dk5EWU1GQzFiRFhDOXNiWEI3WURMNThsRWdSMVJGOG5MQVpPeUpUdXlHVQ?oc=5) — **NewsBreak: Local News & Alerts** · 12-31 23:18
-- [GK Energy Secures Rs 188.44 Crore Rajasthan BESS LoI](https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDIxaEV3bF8zWmNSZnRSSW5heHlqdGt1d0tITV9pQVR5NllpTmtmaGVsTjJ4R1JORk54eFJVckFRNy1SOTlzREtZeFFfbjFlSldyTW1aOGw5dUhKMkNlWTAtYUtHYU14NXIydjRLM0RWa21lOEltQy1GSmxoWTFpSw?oc=5) — **Multibagg AI** · 12-31 23:04
 
 ---
 
@@ -216,6 +217,7 @@ modified: 2027-01-01T11:49+09:00
 
 ### 국내 · 12건
 
+- [\[기고\] 재생에너지 시대, 전력망 안정화 해법 ‘E-STATCOM’](https://news.google.com/rss/articles/CBMibEFVX3lxTE03dEo1cENMdHB4Y2M2U1QyQS1HUnZuT0gzbXVhY0Fod0lXNTh0eGpoM3prZklHNHNXTWJ6UHcxWG5ZUGVUQnBVd3RHX2hNMUNzdmNGMDVSQ2piaXlPcHI3ZGlHbUZ0eF9vajhDRw?oc=5) — **투데이에너지** · 01-01 12:46
 - [변전소 하나 짓는 데 평균 6년2개월…기후장관 “획기적으로 줄이겠다”](https://www.segye.com/newsView/20270101504444?OutUrl=naver) — **세계일보** · 01-01 10:32
   - 걸림돌인 전력망 문제를 풀겠다는 방침을 내놨다. 김성환 기후에너지환경부 장관. 뉴시스 김 장관은 “가장... 계통은 발전소에서 만든 전기를 소비자에게 보내는 전력망을 뜻한다. 변전소는 전압을 바꿔…
 - [\[초점\] LS, AI발(發) '전력 슈퍼사이클' 속 글로벌 전력망 선점 본격화](https://www.energydaily.co.kr/news/articleView.html?idxno=206588) — **에너지데일리** · 01-01 08:26
@@ -236,13 +238,23 @@ modified: 2027-01-01T11:49+09:00
   - 이번 한전 경기본부 신축사옥 실증이 전력변환 손실 절감뿐 아니라 안전성과 구축 경제성까지 입증할 수 있을지가 직류 전력망의 건축물 적용 확대를 가늠할 기준이 될 전망이다. \[폴리뉴스 \]
 - [칠레 구리 생산 23년래 최저...공급부족에 AI데이터센터·전력망 구축 비용 증가 우려↑](https://www.livebiz.today/news/articleView.html?idxno=208286) — **생생비즈플러스** · 12-31 15:02
   - 및 전력망 구축 비용 증가에 대한 우려가 나오고 있다. 30일(현지시간) 스페인어권 매체인 인포바에와... 특히 데이터센터의 경우 구리를 내부에 직접 사용할 뿐만 아니라 전력망 인프라 구축에도 사용…
-- [AI 데이터센터·전력망 인허가 완화…입법조사처 “사후관리 강화”](https://news.google.com/rss/articles/CBMiakFVX3lxTFBMMHhMY0psWXQ2R3RjVDNQWFdOQ0sxT3JMcXpsRVJ6RmlHWUtnb0pVRDRNUmtITTBrY3lZVUstREM1U3VvRXV2ak1henE1OEpFODl3MkN2dWpFT0dhU1U3c2dGdXFSbjlZUXc?oc=5) — **https://www.sisaworld.kr/** · 12-31 14:20
+
+---
+
+## 메가특구특별법
+
+### 국내 · 2건
+
+- [\<특집\> 특구제도의 성과와 발전방향](http://www.ifs.or.kr/bbs/board.php?bo_table=research&wr_id=11437) — **ifs.or.kr** · 01-01 12:26
+  - 5극3특 초광역 메가특구 추진을 위한 혁신특구 개선방안. STEPI Insight 제362호. 세종: 과학기술정책연구원. ♣ 헤럴드경제. 2026. 與 박상혁, ‘초광역특구법’ 발의…“320개 규제…
+- [5극3특 국토정책을 위한 특구제도 개편방향](http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56169) — **ifs.or.kr** · 01-01 12:20
+  - 이들 문제를 해결하기 위한 논의 과정에서 2025년 초 대한상공회의소를 중심으로 메가특구 지정 필요성이 제기되었다. 메가특구를 특구제도 정비 수단으로 검토 대한상공회의소가 제안한 메가특구는 기업의.…
 
 ---
 
 ## 탈석탄
 
-### 국내 · 6건
+### 국내 · 7건
 
 - [김성환 “재생에너지·원전 조화…2040년 석탄발전 폐지 해법 담겠다”...](https://www.edaily.co.kr/News/Read?newsId=01531766648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article) — **이데일리** · 01-01 06:02
   - 김성환 기후에너지환경부 장관이 재생에너지와 원전의 조화를 통해 늘어나는 전력수요에 대응하고 2040년 석탄발전 폐지를 실현할 방안을 제12차 전력수급기본계획에 담겠다고 밝혔다. 전력망 부족 문제를…
@@ -254,6 +266,7 @@ modified: 2027-01-01T11:49+09:00
 - [2040년 탈석탄이라는데…하동화력 4기부터 폐지 연기 추진](https://www.greened.kr/news/articleView.html?idxno=359246) — **녹색경제신문** · 12-31 17:52
   - 태안발전본부. 한국서부발전 홈페이지 정부가 2040년까지 국내 석탄화력발전소의 상업운전을 모두 종료하기로 했지만, 대체 발전소 건설 일정이 늦어지면서 기존 석탄발전소의 폐지를 연기하는 방안이 추진되…
 - [美 원전 4배 확대 VS 韓 석탄발전 60기 폐지… 대체전원 확보 없는 탈석탄은 국가 산업경쟁력 위협](https://news.google.com/rss/articles/CBMia0FVX3lxTFB6VWJybUQ5MWJ0aHhucnBpZGdSNk5BclBFV19uR2xUc3R2T2NkQjYyZVF3c3BEakZQb0dtZG1tTVNERTFtY1dHOXRhcVo3OHRKYWhabU4wVUJkcWNqdWdEWmJFYklZOVVuUWZR?oc=5) — **독립신문** · 12-31 13:10
+- [‘탈석탄 속도전’에 갇힌 에너지 전환](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3YUlWVHN6TmtmMjRCdmNaNWV3TmJDM1VfS3JGelc4enJsQkE2MGpxX2RlcUZoWmtRdTJGRkdGUFU3dElpdl9uakFDaFlDTUFYa3dNT0RKdmJ4Z1dETnloZE5qNzFGUdIBakFVX3lxTE1nQ3hXTG1OS2tYRzg2LXdPdXY5TUFpOWdYN01PdUFNdTYyNHk3SUl5UTA5V0Zhc0N1aENZWXlPeHpwdVNDUWZWcmZNZXpFOU1xenJMLW1ieDY2Vm5iMmtFa2kzemt5QTdEMlE?oc=5) — **탄소중립투데이** · 12-31 08:54 · 에너지 전환 / energy transition
 
 ---
 
@@ -264,6 +277,8 @@ modified: 2027-01-01T11:49+09:00
 - [\[신년사\] 엄승용 보령시장 "에너지 전환 위기 넘어 '새로운 100년' 열겠다...](https://www.bzeronews.com/news/articleView.html?idxno=827536) — **공뉴스** · 12-31 13:06
   - 정부의 제3차 고속도로 건설계획에 반영된 보령\~대전 고속도로도 지역 발전의 주요 전환점으로 꼽았다.... 산업 전환에 필요한 전문인력 양성과 소상공인·농어업인 지원, AI를 활용한 민원 처리 간소화…
   - 관련 보도 1건: [굿모닝충청](https://www.goodmorningcc.com/news/articleView.html?idxno=458733)
+- [\[신년사\] 엄승용 보령시장 "발전공기업 통합본사 유치…에너지 전환 위기 극복"](https://www.ajunews.com/view/20270101121106147) — **아주경제** · 01-01 12:18
+  - 첫째, 에너지 전환의 위기를 새로운 성장의 기회로 바꾸겠습니다. 올해 상반기 발전공기업 통합본사 입지 결정을 앞두고 보령 유치에 모든 역량을 집중하겠습니다. 해상풍력과 수소, AI 데이터센터, 미래…
 - [\[신년사\]보령시, 2027년 에너지 전환·지역경제 회복 총력…시민 체감형...](https://www.dailyt.co.kr/article/view/dlt202612310013) — **데일리환경** · 01-01 09:32
   - 에너지 전환의 위기를 지속가능한 성장의 기회로 바꾸고 환경과 경제, 지역사회가 공존하는 도시로 발전할 수 있을지 보령시의 정책 실행력에 주목할 필요가 있다. 김미란 기자 Yulmeco612@gmai…
 - [\[신년사\] 윤희신 태안군수, 광역교통망 구축과 에너지 전환 대체산업 육성 강조](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YZWIwU042NDA2MHN4RFhRbzJEVWZsX0RMUFZZNUswalprREdnajdsZThwdldwX2dHQXFFNThTRXppcHdvMmI0SDBRd3ZIS25zNnNHMXNCdlphc25xLTdBdUxiWnU1bHE0WThQT3JkUXZvdnM?oc=5) — **충남일보** · 01-01 09:20
@@ -276,7 +291,6 @@ modified: 2027-01-01T11:49+09:00
 - [\[라이브in\] ‘전기를 먹는 하마’로 진화해야… 35년 집단에너지, 전환의 시험대 서다](https://news.google.com/rss/articles/CBMibkFVX3lxTFA1WS1EbXdNVHI4YmtnNjFHMWZwc2d4RmUxTjhkQjFsVXpaMkZfYmxaYXdZY3N4UDl5NEdzUkNyQUlkQV9xdmc3MExfWExuNmh0M1dxaWh5ZXJuWklWeWh4WW9wS3pLRE8tVWpnb3l3?oc=5) — **산업인뉴스** · 12-31 14:13
 - [Bahlil은 B50 및 PLTS 100 GWp가 2026년 에너지 전환에 사용될 것이라고 말했다.](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FZjRHVVpYSU1ndm11V2VnU3RxbmZIMHdqeGNLdVRyMW5wWlZQZ3dSenZJTzVEcTNXWEo3MUtmUWltUFo5LWlv?oc=5) — **VOI.ID** · 12-31 13:43
 - [이란 전쟁과 전기차에 힘입어 세계 에너지 전환 가속](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZVYtTUt2dzRWd1ZVRGQwUVk0LVZJbzBNa2Y4aTlhQUdYelBWMi1wNnliSjhSeXEwblV2N21RMC1lTDlIRUZxek5KaG8wV0hEV2UtX3BHZG9rX01sX3R6T0RsUnR1eHNKYmdYc1h6eGlsMUY3OG5UYmVXWmFVZXVtcHJaMXFwRkpON2dYNzBxemZTdGxtRkl5N3hLVnpkRURocXBhUENobXdXZlVKcUVPczlhSXN2NG5RTU1WLTBHSnRpWUdSMGlONFdjZ2VqX2xTeXJSSTlXNWs5Q3liV2p3dWh3N0RGRGZDbVhhc3B4VUp0dlRyUm1oUmJHWi1pOXFzX2VQRjRJemZlZ3V3YmxoV2FUTU41bVVKczlpZnZsNDNvdE0taUY5ampkNWpieXowR2tEOTAzcUQ3Zll2NG5tamJuZjFFVmdCajFubGh4bFZJSTRPZENYcVlDSEw?oc=5) — **IDNFinancials** · 12-31 13:30
-- [\[2027 기후·멸종숙제\] ⑤ 햇빛소득마을 90%는 '조건부'...마을 에너지전환 누가 어떻게?](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xSURzR1NiLWk4c3Mxc0YxWC1YS1JBQk1JcGpiaVFXWVY4RzFxRGg5THJ4NkFvSUUxWWFreDE0TjBXdU9FN0RHcGJ0YkdXNEt2U01BWFVTdEdPZXB5T3lJY0pBMWVMaHVWZFNLbElR0gFyQVVfeXFMT0hqSkRBUFFrM18waUJOb051TExKODFGbFJZYmllMWZweUZvVHhHQ2RLaVJBVGZwVzQyTUFGZ2pPallJemlYcmktWnFmWldjNGJDX3BGSDl4dXpkMnZxdl8xRU45OXNPaHowekc5d3ZjR0FR?oc=5) — **뉴스펭귄** · 12-31 08:45
 
 ### 해외 · 14건
 
