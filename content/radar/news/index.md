@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2027-01-01
-modified: 2027-01-01T10:51+09:00
+modified: 2027-01-01T11:03+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **01-01 10:51 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **01-01 11:03 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2027/01-01|01-01 클리핑]] — 기사 **140건** (국내 85 · 해외 55)
+> [!example] [[radar/news/2027/01-01|01-01 클리핑]] — 기사 **142건** (국내 86 · 해외 56)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -81,10 +81,11 @@ modified: 2027-01-01T10:51+09:00
 - [연내 완료한다더니…해 넘기는 기후부 청사진](http://www.hansbiz.co.kr/news/articleView.html?idxno=900273) — **한스경제** · 12-31 13:42
   - 국가 온실가스 감축목표(NDC)를 충족하면서도 첨단산업에 필요한 전력을 안정적으로 공급할 수 있는 발전원 구성을 마련해야 하기 때문이다. 전기본은 발전사업자의 신규 설비 투자와 기존 발전소 운영계획…
 
-### 해외 · 6건
+### 해외 · 7건
 
 - [Zanetor warns NDC against tolerating illegal mining for votes](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3pBdG1JdmxxZTJQSmVja1JxdUVpQk90NXU3U2hNakE0RDNPSEppNF9xZzRjWkpLSWlFV2Y4dVd2WFdHNU5CZmFnOGNRTlBReTBJQmhMaHlLUV9OTF9Zd1doOWllSDFQZk15OWlwelpQcHI2ZE5CZHZFU2xYTjZNVHJHN1d5ckVEazRCc0U2bDQ?oc=5) — **NewsGhana** · 01-01 06:18
 - [Kwetey warns NDC aspirants against premature presidential campaigns](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0tUbzFhbE0tMHhlWHF2dWt1QWJkVkZzY0xWTkM2d2NOTFdsR1RNdDBSQzlXSUhibldWYjctWFpWZG84THNjOWxMOHFQQ2M5bWx3Q0tKY1BpMU8wV2NyeHFRY1c5X1Ntb2JPdDBIalZ4bXBYRjN2dExNS0QtREQtUlU2blhISkVWY0ltcnVFbEV3d0wzdExvMw?oc=5) — **NewsGhana** · 01-01 05:07
+- [Oshana youth urged to lead climate action at national summit](https://news.google.com/rss/articles/CBMiV0FVX3lxTE92ZzlQSXQzRVBUeE1QaHZicXd2czBJYW1FNkpZZjVDV0ZzdGZCWW5DOUVTSlFNUnd4cGlDMVc1VmRoVWpiMTZLdncySDZwUFktOHhScF9sdw?oc=5) — **nbcnews.na** · 12-31 21:29
 - [Climate Crisis: An Opportunity for India to Lead](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXJJRy1qUWtxcEszTkdJcHJzYjctZHNYODNYdnNjVWF6Qk1fSDlCSl9Tb20zajhmYzUyczV5bW9NR0lta0lwaE4tX3pLM01lWWt6MURKTWQzaEFtOGJkT0pDMmNWZVNWR2U1QWxZMjVCT1lFR3RGRU5Od1VoQnpBckd2TGRhV295VHJ6b3JGUHhPb3dHeGxId3E2VUlhZXI0SXZ6T2o4bFRFRExZ?oc=5) — **Drishti IAS** · 12-31 17:51
 - [Nafiu Bala vs ADC, NDC vs PMP… political cases that sparked controversy in 2026](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3hndVp4dVRDTkJqM28wMTN0d3c5aGYyNFdxb1EyMDl4ZTk1WVJXN1E4SGNKSldTZmlwYmVTWkhFbjFpdXBrelpDLW9FdGtUbzBGR0VuUjlNSDNVSmwwcTNyMU04R1BvYWREaW9zbTJqUlNnQXJjRGVncWxpWWRuSHV4RUN0dDY3YkV2SmVoeFJtaFlETm5aYk15Rm1NNEFCM2YwNg?oc=5) — **TheCable** · 12-31 15:38
 - [Fiji’s climate commitments ambitious but unguaranteed](https://news.google.com/rss/articles/CBMijgFBVV95cUxPakNEZFd3TkY4UG5mNDVOS2FZUmxZWWlJc2VnWlo2UFE0YWJKQVA4TnlfTjUxVmh2VmlianN5UTJ5TW5FZ1FiNmgwVHNTNEkxSjdWWjB0NFV6Z2NTckhZN1d1eThRWWxGb0JiMmNKOGJwYmM1b0xOaWxhM0hVWVJJZTl0Qmd6b29OT2d4T2d3?oc=5) — **FBC News** · 12-31 12:53
@@ -93,6 +94,10 @@ modified: 2027-01-01T10:51+09:00
 ---
 
 ## CBAM
+
+### 국내 · 1건
+
+- [영국판 탄소국경세 오늘 발효…유럽 면제 속 한국 ‘이중 장벽’](https://news.google.com/rss/articles/CBMic0FVX3lxTE9PQjdaSTV3Y0NPN3M3enhqWFlDbnpiYk04ZTJSeUs3OTR0TjdNamtVMzc1Wnl5bHpiZzZSWDU2ZndGU2U0VU40VG9mTHJoSmZiUkVqNmt6UEZVZHh2Uy0yY2Z4Wm1lREhwcXBERUpuVzlRRzg?oc=5) — **ESG비즈니스리뷰** · 01-01 10:49
 
 ### 해외 · 9건
 
