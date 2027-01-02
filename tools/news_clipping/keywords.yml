@@ -21,70 +21,105 @@
 keywords:
   # 표시 이름(name)은 그대로 두고, 약어가 다른 뜻으로 잡히지 않게 검색어(ko/en)만 구체화했습니다.
   # Google 문법: 공백 = AND, OR 는 양옆 단어끼리 먼저 묶임  →  NDC 온실가스 OR 감축목표 = NDC AND (온실가스 OR 감축목표)
-  - name: 탄소시장 / carbon market
+  # 기사 하나가 여러 키워드에 걸리면 위에 있는 키워드 아래에 실립니다.
+
+  # --- 전력수요 · AI/데이터센터
+  - name: 데이터센터 에너지효율(PUE) / data center efficiency
     must_in: text
-    ko: '"탄소시장" OR "탄소 시장"'
-    naver: ['"탄소시장"']                 # 따옴표 없이 쓰면 네이버가 '탄소'+'시장'으로 쪼개 찾음
-    must: [탄소시장, 탄소 시장, 배출권, 크레딧, carbon]
-    en: '"carbon market" OR "carbon markets"'
+    ko: '데이터센터 PUE OR 에너지효율 OR "에너지 효율" OR 전력효율 OR 액침냉각'
+    naver: [데이터센터 PUE, 데이터센터 에너지효율, 데이터센터 전력효율, 데이터센터 액침냉각]
+    en: '"data center" OR "data centre" OR "data centers" OR "data centres" PUE OR "energy efficiency" OR "power usage effectiveness"'
+    must: [[데이터센터, 데이터 센터, data center, data centers, data centre, data centres], [PUE, 효율, 냉각, efficiency, efficient, power usage effectiveness]]
+  - name: 데이터센터 전력수요 / data center power demand
+    ko: '데이터센터 OR "데이터 센터" 전력수요 OR 전력 OR 전력소비 OR 전력망'
+    naver: [데이터센터 전력수요, 데이터센터 전력소비, 데이터센터 전력]
+    en: '"data center" OR "data centre" OR "data centers" OR "data centres" "electricity demand" OR "power demand" OR "energy demand" OR "electricity use"'
+    must: [[데이터센터, 데이터 센터, AI, data center, data centers, data centre, data centres], [전력, 전기, 에너지, power, electricity, energy, grid, grids]]
+  - name: 전력수급기본계획
+    must_in: text
+    ko: '전력수급기본계획 OR "전력수급 기본계획" OR 전기본'
+    naver: ['"전력수급기본계획"', '"전력수급 기본계획"', '"전기본"']
+    must: [전력수급기본계획, 전력수급 기본계획, 전기본]
+  - name: 수요반응(DR)
+    must_in: text
+    ko: '"수요반응" OR "전력 수요관리" OR "수요자원 거래시장" OR "플러스DR"'
+    naver: ['"수요반응"', '"전력 수요관리"', '"수요자원"', '"플러스DR"']
+    must: [수요반응, 수요관리, 수요자원, 플러스DR, 플러스 DR]
+  - name: 분산에너지
+    must_in: text
+    ko: '분산에너지 OR "분산 에너지" OR "분산형 전원"'
+    naver: ['"분산에너지"', '"분산형 전원"']
+    must: [분산에너지, 분산 에너지, 분산형 전원, 분산전원]
+  - name: 전기요금 개편
+    ko: '전기요금 개편 OR 개선 OR 인상 OR 지역별 OR 차등 OR 계시별'
+    naver: [전기요금 개편, 지역별 전기요금, 전기요금 차등, 산업용 전기요금]
+    must: [[전기요금, 전기 요금, 전기료, 요금제], [개편, 인상, 인하, 동결, 차등, 지역별, 계시별, 시간대, 산업용, 체계, 현실화, 누진]]   # 할인·납부 안내 기사 제외
+
+  # --- 국제감축
   - name: 국제감축 / Article 6
     must_in: text
-    ko: '국제감축 OR "파리협정 6조"'
-    naver: ['"국제감축"', '"파리협정 6조"']
+    ko: '국제감축 OR "파리협정 6조" OR "6.2조" OR "6.4조" OR ITMO'
+    naver: ['"국제감축"', '"파리협정 6조"', '"6.4조" 탄소', ITMO]
     en: '"Article 6" carbon OR ITMO OR ITMOs OR "Paris Agreement"'
-    must: [국제감축, 6조, 해외감축, 탄소, Article 6, ITMO, carbon, Paris]
-  - name: 배출권거래제 / ETS
-    ko: '배출권거래제 OR 탄소배출권'
-    naver: ['"배출권거래제"', '"탄소배출권"']
-    en: '"emissions trading" OR "EU ETS" OR "carbon allowances"'
-    must: [배출권, 탄소가격, ETS, emissions trading, allowance, carbon]
-  - name: NDC
-    ko: 'NDC 온실가스 OR 감축목표 OR 기후'          # 대만 국가발전위원회(NDC) 기사 제외
-    naver: [NDC 온실가스, 온실가스 감축목표]
-    en: 'NDC OR NDCs OR "nationally determined" climate OR emissions'   # 나이지리아 정당 NDC 제외
-    must: [NDC, 온실가스, 감축, 기후, climate, emission, nationally determined]
-  - name: CBAM
-    ko: CBAM
-    en: CBAM
-    naver: [CBAM, '"탄소국경조정"']
-    must: [CBAM, 탄소국경]
-  - name: 자발적 탄소시장 / VCM
+    must: [국제감축, 파리협정, 해외감축, Article 6, Article 6.2, Article 6.4, ITMO, ITMOs, PACM, Paris Agreement]
+
+  # --- 제2차 탄소중립·녹색성장 기본계획
+  - name: 탄소중립기본계획
     must_in: text
-    ko: '"자발적 탄소시장" OR 탄소크레딧 OR "탄소 크레딧"'
-    naver: ['"자발적 탄소시장"', '"탄소크레딧"', '"탄소 크레딧"']
-    en: '"voluntary carbon market" OR "voluntary carbon markets" OR "carbon credits"'
-    must: [탄소, 크레딧, carbon, credit, offset, VCM]
-  - name: AI 온실가스
-    ko: 'AI OR 인공지능 OR 데이터센터 온실가스 OR 탄소배출'
-    naver: [AI 온실가스, 데이터센터 탄소배출]
-    must: [AI, 인공지능, 데이터센터]
-  - name: ESS
-    ko: 'ESS 에너지저장 OR 배터리 OR 전력'
-    naver: [ESS 에너지저장, ESS 배터리]
-    en: '"battery energy storage" OR BESS OR "energy storage system"'
-    must: [ESS, 에너지저장, BESS, storage]   # 배터리/battery 는 뺐다 — EV·배터리 소재 산업 뉴스가 너무 많이 잡혀서
-  - name: 전력망
-    ko: 전력망
-    naver: ['"전력망"']
-    must: [전력망, 송전, 송배전, 계통, 그리드, HVDC, 변전]
-  - name: 메가특구특별법
-    ko: '메가특구특별법 OR 메가특구'
-    naver: ['"메가특구"']
-    must: [메가특구, 특구]
-  - name: 탈석탄
-    ko: 탈석탄
-    naver: ['"탈석탄"', '"석탄발전 폐지"']
-    must: [석탄]
-  - name: 에너지 전환 / energy transition
-    ko: '"에너지 전환" OR 에너지전환'
-    naver: ['"에너지전환"', '"에너지 전환"']
-    en: '"energy transition"'
-    must: [[에너지, 재생, energy, renewable], [전환, transition]]   # 두 그룹 다 있어야 함(단어 하나로는 안 잡히게)
+    ko: '"탄소중립 기본계획" OR 탄소중립기본계획 OR "탄소중립·녹색성장 기본계획" OR "탄소중립녹색성장 기본계획"'
+    naver: ['"탄소중립 기본계획"', '"탄소중립기본계획"', '"녹색성장 기본계획"']
+    must: [[탄소중립, 녹색성장, 탄녹], [기본계획]]
   - name: 냉매
     ko: '냉매 OR 수소불화탄소 OR "키갈리 개정서"'
     naver: ['"냉매"', '"수소불화탄소"', '"키갈리 개정서"']
     en: '"HFC phase-down" OR "HFC phasedown" OR "HFC phase down" OR "Kigali Amendment" OR hydrofluorocarbons'   # refrigerant 단독은 시장조사 스팸·제품 기사가 많아 제외
     must: [냉매, 수소불화탄소, 불화가스, 키갈리, HFC, HFCs, Kigali, refrigerant, refrigerants, hydrofluorocarbon, hydrofluorocarbons]
+
+  # --- 자동차
+  - name: 자동차 온실가스 배출기준 / vehicle emission standards
+    must_in: text
+    ko: '자동차 "온실가스 배출기준" OR "온실가스 기준" OR "배출허용기준" OR "평균연비"'
+    naver: [자동차 온실가스 배출기준, 자동차 온실가스 기준, 자동차 평균연비 기준]
+    en: '"vehicle emission standards" OR "vehicle emissions standards" OR "CO2 standards" OR "tailpipe emissions" OR "fuel economy standards"'
+    must: [[자동차, 승용차, 완성차, 차량, 상용차, car, cars, vehicle, vehicles, auto, automakers, tailpipe, truck, trucks, CAFE], [배출기준, 배출 기준, 배출허용기준, 온실가스 기준, 평균연비, 연비 기준, emission standard, emission standards, emissions standard, emissions standards, emission rules, emissions rules, CO2, tailpipe, fuel economy]]
+  - name: 내연기관차 판매중단 / ICE phase-out
+    must_in: text
+    ko: '내연기관차 OR 내연차 OR 내연기관 판매중단 OR "판매 중단" OR "판매 금지" OR 퇴출 OR 종식'
+    naver: [내연기관차 판매중단, 내연기관차 판매 금지, 내연차 퇴출]
+    en: '"combustion engine ban" OR "petrol car ban" OR "2035 car ban" OR "ICE phase-out" OR "ban on new petrol" OR "combustion engine phase-out"'
+    must: [[내연기관, 내연차, 휘발유차, 경유차, combustion, petrol, gasoline, diesel, ICE, car, cars], [판매중단, 판매 중단, 판매금지, 판매 금지, 퇴출, 종식, 금지, ban, bans, banning, phase-out, phaseout, phase out]]
+
+  # --- 배출권거래제 (EU ETS2 포함)
+  - name: 배출권거래제 / ETS
+    ko: '배출권거래제 OR 탄소배출권 OR ETS2'
+    naver: ['"배출권거래제"', '"탄소배출권"', ETS2]
+    en: '"emissions trading" OR "EU ETS" OR "ETS2" OR "carbon allowances"'
+    must: [배출권, 탄소가격, ETS, ETS2, ETS 2, emissions trading, allowance, allowances, carbon]
+
+  # --- 탄소예산 · NDC
+  - name: 탄소예산 / carbon budget
+    must_in: text
+    ko: '"탄소예산" OR "탄소 예산"'
+    naver: ['"탄소예산"', '"탄소 예산"']
+    en: '"carbon budget" OR "carbon budgets"'
+    must: [탄소예산, 탄소 예산, carbon budget, carbon budgets]
+  - name: 탄소중립기본법
+    must_in: text
+    ko: '탄소중립기본법 OR "탄소중립 기본법" OR "탄소중립·녹색성장 기본법"'
+    naver: ['"탄소중립기본법"', '"탄소중립 기본법"', '"녹색성장 기본법"']
+    must: [탄소중립기본법, 탄소중립 기본법, 녹색성장 기본법, 녹색성장기본법]
+  - name: NDC
+    ko: 'NDC 온실가스 OR 감축목표 OR 기후 OR 2035 OR 2040'          # 대만 국가발전위원회(NDC) 기사 제외
+    naver: [NDC 온실가스, 온실가스 감축목표, 2035 NDC, 2040 온실가스 감축]
+    en: 'NDC OR NDCs OR "nationally determined" climate OR emissions'   # 나이지리아 정당 NDC 제외
+    must: [NDC, 온실가스, 감축, 기후, climate, emission, emissions, nationally determined]
+
+  # --- 적응 · 불평등
+  - name: 기후적응·기후불평등
+    must_in: text
+    ko: '"기후적응" OR "기후위기 적응" OR "기후변화 적응" OR "기후불평등" OR "기후 불평등" OR "기후정의"'
+    naver: ['"기후적응"', '"기후위기 적응"', '"기후변화 적응"', '"기후불평등"', '"기후 불평등"', '"기후정의"']
+    must: [기후적응, 기후위기 적응, 기후변화 적응, 기후 적응, 기후불평등, 기후 불평등, 기후정의, 기후 정의]
 
 settings:
   page_title: News
