@@ -3,12 +3,12 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2027-01-02
-modified: 2027-01-02T11:09+09:00
+modified: 2027-01-02T11:43+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **01-02 11:09 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **01-02 11:43 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2027/01-02|01-02 클리핑]] — 기사 **98건** (국내 41 · 해외 57)
+> [!example] [[radar/news/2027/01-02|01-02 클리핑]] — 기사 **99건** (국내 42 · 해외 57)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
@@ -69,10 +69,11 @@ modified: 2027-01-02T11:09+09:00
 
 ## NDC
 
-### 국내 · 8건
+### 국내 · 9건
 
 - [\[신년사\] 김성환 기후부 장관 "2040년 석탄발전 폐지 해법 마련"](http://www.hansbiz.co.kr/news/articleView.html?idxno=900576) — **한스경제** · 01-02 10:00 · 탈석탄
   - ▲ 수송·건물·산업 전기화…화석연료 의존도 낮춘다 한국형 녹색대전환(K-GX) 전략을 중심으로 2035년 국가온실가스감축목표(NDC) 이행과 산업구조 개편에도 나선다. 내연차 전환지원금 지급 대상을…
+- [\[기후·멸종 콕콕\] “김성환 기후부 장관, 직무유기!”](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Qc094aklIcFFMdGpqSWxGMURGRE9YQzBfakZ5X2c1Tl9IY2J0bWE3VzBfRGdPVV9MN2R4dDZmR3NJTGpqMWNQckNZbHk1ZFhyb19WSVdPczBlZ3JIbFRBWmpTZDVEcW9qLTNzYllR0gFyQVVfeXFMT3dqMlpfM2Q1djdfV3JFYU1ES0hZTmpQbUJtallWOWJvb210YzZ1b1BBSGxGcERrcGozc0YzZVdzVlUzRDB6cHBKRm1vVGNVdmxfcjRNU3lmZS1aVHh4SDA0UU1UclhJRzVqdDFobDg4dExB?oc=5) — **뉴스펭귄** · 01-02 09:00
 - [매월 22일은 '경북 탄소제로의 날'…22개 시군 12개 기후행동](https://www.dailian.co.kr/news/view/1734816/?sc=Naver) — **데일리안** · 01-02 01:47
   - 도는 정부의 2035년 국가 온실가스 감축목표 강화에 맞춰 제2차 탄소중립·녹색성장 기본계획도 새로 수립한다. 강병정 도 기후환경국장은 "산업현장의 혁신과 도민 한 사람 한 사람의 작은 실천이 함께…
 - [흔들리는 기후 공조...2100년 2.8도 상승 경고](https://www.ytn.co.kr/_ln/0104_202701020129334201) — **YTN** · 01-02 01:29
