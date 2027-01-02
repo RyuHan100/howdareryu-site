@@ -3,24 +3,26 @@ title: "News"
 description: "키워드 기반 국내외 주요 기사·리포트 클리핑. 매일 자동 갱신."
 tags: [뉴스클리핑]
 date: 2027-01-02
-modified: 2027-01-02T11:43+09:00
+modified: 2027-01-02T12:42+09:00
 ---
-> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **01-02 11:43 KST**  
+> 출처: 네이버 뉴스 검색 · Google News 검색(국내 ko-KR · 해외 en-US) · 마지막 확인: **01-02 12:42 KST**  
 > 키워드: 탄소시장 / carbon market · 국제감축 / Article 6 · 배출권거래제 / ETS · NDC · CBAM · 자발적 탄소시장 / VCM · AI 온실가스 · ESS · 전력망 · 메가특구특별법 · 탈석탄 · 에너지 전환 / energy transition · 냉매
 
-> [!example] [[radar/news/2027/01-02|01-02 클리핑]] — 기사 **99건** (국내 42 · 해외 57)
+> [!example] [[radar/news/2027/01-02|01-02 클리핑]] — 기사 **105건** (국내 47 · 해외 58)
 > 비슷한 제목의 보도는 하나로 묶고 나머지는 '관련 보도'로 접었습니다. 한 번 실린 기사나 같은 제목의 기사는 다음 날 다시 나오지 않습니다.
 
 ## 📄 리포트·보고서
 
+- [\[VCM REPORT ⑤\] 탄소 1톤을 줄였다는 증거… 위성·AI·센서가 바꾸는 MRV 혁명](https://news.google.com/rss/articles/CBMibEFVX3lxTE1aeUpBbmZldGFhdFRydVVfSjFJcVFqYXlCNUdTWWlYMGJiRGh1WmFNM3BlUnY3NlJMUDRnbWc0WlhMV2tJNGF3R0YtUnc0dDlYdXVmOVBaZktBVmdzaUVxRDU2MDFzRThLZ3ktZA?oc=5) — **https://www.climatepol.com/** · 01-02 11:14 · 자발적 탄소시장 / VCM · AI 온실가스
 - [\[데이터센터 REPORT ⑫\] 데이터센터는 기후위기의 새로운 주범인가… 탄소배출·용수·냉각기술의 대전환](https://news.google.com/rss/articles/CBMibEFVX3lxTE83Nnp4cldVbHRPNjRxQzkzVUNEemdMREZ3eGFrR3VwVmM5a3p4TGhISGEzZk1EZXdmU1FpNjFEbms4LVRjam5ULWtyYkR1bHhfRjBoUDJmZUdYbEtJdlRabUV6UThUd1MtTWxMTQ?oc=5) — **https://www.climatepol.com/** · 01-01 19:43 · AI 온실가스
 
 ---
 
 ## 탄소시장 / carbon market
 
-### 국내 · 1건
+### 국내 · 2건
 
+- [中 탄소배출권 거래액 5조 원 육박…한국 탄소시장 활성화 과제](https://news.google.com/rss/articles/CBMibkFVX3lxTFBNbmVBY3Y5UVlYNW45QzJ1VGIwNlFWT0xTblJ5OWhxTXhRR1E0dHhrWXJQa282SWFJMGltVzh1RllHSHNvZ0ZHMEM2TFYzeGg4WTMwR05KWFlPaEpzSGtHalZpeVNFNXA3THQ0Mmx30gFyQVVfeXFMUDVQSEw3S25nWjNKM1BLT1BUTGZfUEZFRjlrMGVPbUs4SEcyclM1b1RPLVdvcXBmZDR3MC0tVW1PXzJXNlQtYkQtMzEyTmlaeW9CbXN0ZVJoOC02OWMyc3JtdmpHWHJnQ0JOOUs4bmdQWllB?oc=5) — **뉴스아이이에스** · 01-02 11:20 · 배출권거래제 / ETS
 - [COP31 합의 불발 이후…싱가포르가 제시하는 기후위기 해법](http://kor.theasian.asia/archives/428663) — **kor.theasian.asia** · 01-02 07:58 · NDC
   - 탄소세와 국제 탄소시장 연계싱가포르의 기후변화 대응 전략에서 핵심적인 역할을 하는 것은 탄소세와 국제 탄소배출권 시장을 연계하는 제도다. 탄소세 납부 대상...
 
@@ -60,8 +62,9 @@ modified: 2027-01-02T11:43+09:00
   - 기후에너지환경부가 지난달 29일 공개한 ‘3차 계획기간 배출권거래제 운영결과 보고서’에 따르면 493개 업체가 2025년분 정산을 마친 뒤 배출권 1억619만t을 4차 계획기간(2026∼2030년)…
 - [\[경제\] 中, 2026년 탄소배출권 거래액 5조원 육박...역대 최대](https://news.google.com/rss/articles/CBMibEFVX3lxTFBNNnRLODJ0X3RqdEs2Ykc5dVc0M3dtNWl2YlFacTdjSE5rMTl3d21ZYVdlck5sM2RLV2RvcnV4U1JEOW1DZGM5UEZFN2hYTWtkNDJfV3BDVk90NXM1UmZteGhJTFlkMXRZV1ZqedIBcEFVX3lxTE1kaUdJQWE5enNCYUNtbkhreEVLZElnVlZ3NnRtT1IxTEp3ZkNMWG1MR3ZVLVZLcmt5OXVIeFlidXJIT3Z1WlNyX0JlaTU1dWJiX0dwN2t5MkF0aU52cnNfSThYbzFxZ090ZXJ2ZTVjRUI?oc=5) — **내외뉴스통신** · 01-01 18:07
 
-### 해외 · 2건
+### 해외 · 3건
 
+- [What challenges make a global carbon-trading system difficult to enforce?](https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXVCWmdzTDRLdnRQbmgzbWk1Yk9XWXBkQl91bHNKYWhkeERlY01fQXd5ajNsYl9kRXYxN2R2aThjeDBiUzMyakdoSENoQkhrYUFqUGsyZWh6a05ZZ3k1aVZMRDNXZ1hvMWp6WllwdHdrZHpQZUZXRVZzdTA1Wk0zTXlGUGJHVWlVZ0ZJcE1CdHA4b2RRT285RTdpYkZpYUppTHJUN0EyVUZ4NXRRMy1n?oc=5) — **Britannica** · 01-02 10:12
 - [UK launches carbon border tax, raising industry concerns](https://news.google.com/rss/articles/CBMikAFBVV95cUxQT25SalRURmExWTBXenJtYjQ2MjUyeWRCcWY5QUhPY3BzUUh4WVMzQk5HTWdSX3lDblJoRUpaalJxbXFsQWxBenVvdmRnVGhhRXRTVDNOUkVGSGNxMGk2UUZrTVVuRjlJUW5LdEZyekVDV3Y5NkNqVTRGQUFOek9nWnR5aU5tY3dhc3hYZk5hQW4?oc=5) — **Johannesburg Sunday World** · 01-02 00:00
 - [UK carbon border mechanism starts, with payments due at end of May 2028](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFQ3X0VpOV9tdUtSLTRFOUEwQnBIZzJLdHZTOGtFaldDMVVGSjNsWVN5SlBzU2FsRGdfUmlJdEhvQk96b24wNFl4Wm9yTV9MbWpEVlVFcUtFb2Qyc1hYZHhwN2ZJZnJxSGEtZ3BoWFBIQnZuSG51Vm1nOWFTUFB0LXJKdFoyS0FocTdDR2FoeUZISHpjbzROOFQwSzRocjZPQXpsT0dZSQ?oc=5) — **dukagjini.com** · 01-01 17:28
 
@@ -69,8 +72,10 @@ modified: 2027-01-02T11:43+09:00
 
 ## NDC
 
-### 국내 · 9건
+### 국내 · 10건
 
+- [석탄발전 조기 폐지로 민간 손실보상 쟁점…기후부와 기싸움 ‘신호탄...](https://www.ekn.kr/web/view.php?key=20261231025060036) — **에너지경제신문** · 01-02 12:00 · 탈석탄
+  - 45기가와트(GW) 규모의 민간 석탄발전기 8기는 2040년 이후 폐지될 예정이었지만, 2040년 조기 폐지 목표가... 6차 전기본 논의 과정에서 온실가스 감축 필요성에도 2011년 9월 전국적으…
 - [\[신년사\] 김성환 기후부 장관 "2040년 석탄발전 폐지 해법 마련"](http://www.hansbiz.co.kr/news/articleView.html?idxno=900576) — **한스경제** · 01-02 10:00 · 탈석탄
   - ▲ 수송·건물·산업 전기화…화석연료 의존도 낮춘다 한국형 녹색대전환(K-GX) 전략을 중심으로 2035년 국가온실가스감축목표(NDC) 이행과 산업구조 개편에도 나선다. 내연차 전환지원금 지급 대상을…
 - [\[기후·멸종 콕콕\] “김성환 기후부 장관, 직무유기!”](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Qc094aklIcFFMdGpqSWxGMURGRE9YQzBfakZ5X2c1Tl9IY2J0bWE3VzBfRGdPVV9MN2R4dDZmR3NJTGpqMWNQckNZbHk1ZFhyb19WSVdPczBlZ3JIbFRBWmpTZDVEcW9qLTNzYllR0gFyQVVfeXFMT3dqMlpfM2Q1djdfV3JFYU1ES0hZTmpQbUJtallWOWJvb210YzZ1b1BBSGxGcERrcGozc0YzZVdzVlUzRDB6cHBKRm1vVGNVdmxfcjRNU3lmZS1aVHh4SDA0UU1UclhJRzVqdDFobDg4dExB?oc=5) — **뉴스펭귄** · 01-02 09:00
@@ -132,7 +137,7 @@ modified: 2027-01-02T11:43+09:00
 
 ## ESS
 
-### 국내 · 6건
+### 국내 · 7건
 
 - [\[2027 전망\] 올해도 ESS…K-배터리, 수익성 회복 시험대](https://daily.hankooki.com/news/articleView.html?idxno=1440708) — **데일리한국** · 01-02 08:00
   - 전기차 수요 부진이 장기화하는 가운데 에너지저장장치(ESS) 생산 확대를 통해 공장 가동률을 높인다. 다만 전기차 시장의 회복 속도가 더딘 데다 중국 업체들의 공세도 거세지고 있어 본격적인 실적 회…
@@ -143,6 +148,7 @@ modified: 2027-01-02T11:43+09:00
 - [中 배터리 수출 부가세 환급 폐지…한·중 ESS 수주전 새 변수](https://www.newsway.co.kr/news/view?ud=2026123015354138667) — **뉴스웨이** · 01-02 07:02
   - 중국이 새해부터 배터리 수출 부가가치세 환급을 폐지하면서 에너지저장장치(ESS) 시장에서 한·중 가격 격차가 좁혀질지 주목된다. 중국 현지에선 배터리 업체들이 올해 신규 입찰에 나서면서 늘어난 세…
 - [\[2027 신년 원자력 기획\] 햇빛과 바람이 일주일간 부족하다면… 독일 ESS 300만 대, 전국 전력수요의 41분 분량에 불과](https://news.google.com/rss/articles/CBMia0FVX3lxTFBaaDMyTVU3VzZFWDk0REU1R19hSVpZSFZydEIxQWlkY0JZeXB2cV8xZE9pcXdQOXp1c2NIQ3dMOUtEUUlMczlFWmNkYUNiUGhQM3FyTE82RVl5SnpqUVdqZjlxV1BuRGw2cG1Z?oc=5) — **독립신문** · 01-02 03:53
+- [중부발전, ESS로 햇빛소득마을 계통접속 물꼬 튼다](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWYktTanpOcEJLV20yU1dseVdlaERnaTBNdWJrcEFsaXZwejBIZDY0YW9XSS1uRWRmUzFRUkI0akY2c3ZwUnhJOWVWOHQtWTYyTmIxT2p5U3FFN2tPaTBGTFFuZUdkUQ?oc=5) — **인사이트N파워** · 01-01 18:36
 - [삼성SDI, 스타플러스에너지 잔여 지분 49% 인수 의결…ESS 전환 주목](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTNm9SUUZsOWN2a3kyZk9aak9jRGFORWhSQThYM1VUWEdrYWRZZXoyclNiSUl3ZlNhd2JWQ3ptenNKMmw3a2xvYUN2dw?oc=5) — **재경일보** · 01-01 16:52
 
 ### 해외 · 15건
@@ -187,8 +193,9 @@ modified: 2027-01-02T11:43+09:00
 
 ## 탈석탄
 
-### 국내 · 2건
+### 국내 · 3건
 
+- [정부, 2040년 탈석탄·신차 30% 전기차 전환 본격화…12차 전기본에 원전·재생에너지 해법 담아](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lMW4taGdUSndGSlk3d0dtajV3dEtOeHVrT1JYRmMxMUY2MGljaTBLQjh6MWY2Y2p6dl9WWE5rRk9pRi13Zm5YZXlfTkd4WnlGZEtwSzZhV3NteDVZaUxGUEZHSmZWRUXSAWtBVV95cUxNOS0xcHhlU0QyZVN6RXMtT1E1eFdNQ2xHdkZXdnlqSVdPeXhPN0R0c2hjckYtUmtnUXhRZE02RExQNDBITGVTZGFQU2F3M3NDMngtSVF4T25KWjBfSUJ6WFgxZk9CTzFpMFMyYw?oc=5) — **SDG뉴스** · 01-02 11:25
 - [문 닫는 석탄발전소, 직원 93명은 갈 곳 있는데 하청 83명은 아직 없다\[...](https://www.segye.com/newsView/20261231513353?OutUrl=naver) — **세계일보** · 01-02 05:07
   - 정부가 정한 탈석탄 시한은 2040년이다. 그러나 석탄발전소에서 일하던 사람들이 모두 옮겨 갈 자리는 아직 정해지지 않았다. 이 지부장은 “산업을 전환하려면 옮겨 갈 일자리가 있어야 한다”며 “재생…
 - [김성환 장관, 12차 전기본에 2040년 석탄발전 폐지 해법 명시](https://news.google.com/rss/articles/CBMia0FVX3lxTE9qUFpwMFNuS0ZoWGRoR212Z1FmMGxJd1BJSWUxMWhzamRiRDlTTEFjam9peWJmX0RDZ3A3d1FWamlCR2VDUVN6dHVFTVpNWDFnZ1NIY003THBmTDliMUhISVZwZkpNNllPWVIw?oc=5) — **Dosya Haber** · 12-31 20:12
